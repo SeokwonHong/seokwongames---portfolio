@@ -249,6 +249,43 @@ nav a.active {
     margin-bottom: 20px;
   }
 }
+
+.project-details {
+  width: min(940px, calc(100% - 40px));
+}
+
+@media (min-width: 801px) {
+  .project-details {
+    width: min(940px, calc(100% - 300px));
+  }
+}
+
+@media (min-width: 1480px) {
+  .project-details {
+    width: min(940px, calc(100% - 560px));
+  }
+}
+/*title alignment*/
+.project-details,
+.project-title-panel {
+  width: min(940px, calc(100% - 40px));
+}
+
+@media (min-width: 801px) {
+  .project-details,
+  .project-title-panel {
+    width: min(940px, calc(100% - 300px));
+  }
+}
+
+@media (min-width: 1480px) {
+  .project-details,
+  .project-title-panel {
+    width: min(940px, calc(100% - 560px));
+  }
+}
+
+
 /*Webgl Game*/
 .game-main {
   max-width: none;
@@ -298,6 +335,19 @@ nav a.active {
   outline: 2px solid #111;
   outline-offset: 4px;
 }
+/* project title*/
+.project-title-panel {
+  margin: 50px auto 0;
+}
+
+.project-title-panel h1 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+
 /* project inner pages*/
 
 .project-page {
