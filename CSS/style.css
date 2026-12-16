@@ -690,6 +690,19 @@ nav a.active {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+/* Wider HYDRA media galleries */
+
+@media (min-width: 801px) {
+  .project-section:has(> #media, > #festivals) {
+    margin-left: -260px;
+  }
+}
+
+@media (min-width: 1480px) {
+  .project-section:has(> #media, > #festivals) {
+    margin-inline: clamp(-360px, calc(500px - 50vw), -260px);
+  }
+}
 
 /*GPU Canvas*/
 .home-page {

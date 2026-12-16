@@ -51,7 +51,7 @@ async function generate(folder) {
           "-ss", "0.1",
           "-i", source,
           "-frames:v", "1",
-          "-vf", "scale=1280:720:force_original_aspect_ratio=decrease",
+          "-vf", "scale='round(min(1280,720*dar))':'round(min(720,1280/dar))',setsar=1",
           "-f", "image2pipe",
           "-vcodec", "png",
           "pipe:1"
