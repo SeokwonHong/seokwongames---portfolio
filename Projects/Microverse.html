@@ -64,84 +64,631 @@
   <main class="project-page">
 
       <section class="project-section">
-        <h2>Introduction</h2>
-        <p>
-          The project was originally inspired by cellular automata (CA), pioneered by John von Neumann and Stanisław Ulam.<br>
-          I was particularly interested in emergent systems and algorithms. The systems I researched included Particle Lenia by Alexander Mordvintsev, Lenia by Bert Chan, and Ant Colony Optimisation (ACO) by Marco Dorigo. The game I made prior to this project, Node-CUT, was another reason why I started this project because the game creates dynamic shapes using a binary tree algorithm, which led players to make dynamic decisions. I wanted to scale the system up this time, and an emergent system seemed like a good choice.<br>
-          My initial intention was to create a game in which players control thousands of viruses invading the immune system. However, playtesters did not find it fun because of its controls and core gameplay loop, which led me to create HYDRA.
-        </p>
-      </section>
+
+  <h2>Introduction</h2>
+
+  <p>
+    After developing my previous project,
+    <a href="Node-CUT.html">Node-CUT</a>, I became increasingly
+    interested in systemic game design and the potential of
+    computer algorithms as a foundation for gameplay mechanics.
+    I particularly enjoyed how a relatively simple binary tree
+    structure could continuously generate different situations
+    that required players to make dynamic decisions.
+  </p>
+
+  <p>
+    For my next project, I wanted to explore this approach
+    on a considerably larger scale.
+  </p>
+
+  <p>
+    I initially began researching various computational algorithms
+    and the visual characteristics they produced. Interestingly,
+    many of the simulations I encountered resembled microscopic
+    environments, with individual components forming structures
+    reminiscent of cells, microorganisms and biological ecosystems.
+    This inspired the name MICROVERSE, a combination of the words
+    micro and universe.
+  </p>
+
+  <p>
+    During this research, my games design lecturer, Richard,
+    encouraged me to explore emergent systems and cellular
+    automata. I was also introduced to The Sims as an example
+    of how relatively simple interactions between individual
+    components could generate complex and unpredictable
+    situations within a game.
+  </p>
+
+  <p>
+    My initial concept was to create a game in which players
+    could experience a microscopic ecosystem from within,
+    controlling viruses and interacting with an immune system.
+    This eventually developed into a broader investigation
+    into the relationship between emergence, player agency
+    and game design.
+  </p>
+
+</section>
 
 
-        <section class="project-section">
-          <h2>Emergent System</h2>
-          <p>
-            Dynamic patterns in emergent systems truly occur when a bottom-up structure is applied. A bottom-up structure is one in which the smallest components, such as atoms, and their interactions with other components create larger phenomena. This is well illustrated by Charles Darwin’s theory of natural selection, in which complex system-level behaviour arises from interactions among simple components. Steven Johnson also describes bottom-up systems through ant colonies and cities, where complex organisation emerges from numerous simple local interactions rather than central control. Many simulation games use this principle to provide players with endless decision-making opportunities. However, some players find it difficult to understand every feature to fully enjoy the freedom these games provide. Therefore, my goal in this project was to create an immediately understandable game with an emergent system, while retaining its main advantages: endless decision-making and visually appealing patterns.
-          </p>
-        </section>
+<section class="project-section">
+
+  <h2>Research and Inspiration</h2>
+
+  <p>
+    My research began with cellular automata (CA), pioneered
+    by John von Neumann and Stanisław Ulam, and gradually
+    expanded into artificial life simulations, including
+    Particle Life, Lenia by Bert Chan and Particle Lenia by
+    Alexander Mordvintsev, Eyvind Niklasson and Ettore Randazzo.
+  </p>
+
+  <p>
+    I was particularly fascinated by Lenia and Particle Lenia,
+    where relatively simple mathematical rules could generate
+    complex, persistent and seemingly living organisms.
+    Particle Lenia's energy-based approach to particle
+    interaction was especially interesting to me because
+    of how individual particles could collectively produce
+    coherent structures through their interaction with
+    a shared energy field.
+  </p>
+
+  <p>
+    What interested me most was the possibility of creating
+    something that appeared to possess its own behaviour
+    without explicitly programming the behaviour of the
+    entire organism.
+  </p>
+
+  <p>
+    I began wondering how these characteristics could be
+    incorporated into a playable game and what kind of
+    experience a player could have within such a system.
+  </p>
+
+</section>
 
 
-        <section class="project-section">
-          <h2>Building System</h2>
-          <p>
-            To successfully realise a bottom-up structure, I had to learn how to create thousands of particles because the greater the number of particles, the easier it is to observe patterns from a distance. Sphere-shaped particles are often used in simulations such as Particle Life because their physics are simpler to calculate based on their radius. I also studied optimisation, as thousands of particles need to detect other nearby particles. Without optimisation, each particle would need to check for collisions against every other particle continuously, which could easily overwhelm the system due to its O(N<sup>2</sup>) complexity.
-          </p>
+<section class="project-section">
 
-          <p>
-            I therefore implemented spatial hashing, which checks each particle’s position and assigns it to a hash grid cell. The system then checks that cell and its neighbouring cells for nearby particles. This significantly improved performance.
-          </p>
-        </section>
+  <h2>Emergent Systems</h2>
 
-          <figure class="project-figure">
-            <img
-              src="../images/spatialhash.png"
-              alt="Diagram explaining a spatial hash grid"
-              class="project-diagram"
-            >
-            <figcaption>
-              Spatial Hashing Optimisation. Figure created by the author.
-            </figcaption>
-          </figure>
+  <p>
+    Emergence describes a phenomenon in which interactions
+    between relatively simple components produce complex
+    collective behaviour at a larger scale.
+  </p>
 
-        <section class="project-section">
-          <h2>Dilemma: Consistent Game Logic vs the Nature of Emergence</h2>
-          <p>
-            The less developers intervene in the global rules hierarchy, the more emergent phenomena are likely to occur. In particle life, attraction and repulsion are normally used as local constraints. The Lennard-Jones potential is also widely used, which is basically attraction and repulsion, but with different magnitudes depending on the distance between the particles.
+  <p>
+    A typical example can be observed in ant colonies.
+    Individual ants follow relatively simple behavioural
+    rules and communicate through their local environment.
+    Through the accumulation of these interactions, the
+    colony can collectively organise itself and exhibit
+    behaviour that would be difficult to understand by
+    observing a single ant in isolation.
+  </p>
 
-            Local rules and global rules are also important for a playable game. Unlike in simulations, game developers set the meaning of each consequence. Meaning should be understandable and consistent. If the gameplay system is dynamic, players will not understand the conditions for winning the game. Behavioural psychology explains this as extinction. All consequences (stimuli) should be consistent unless otherwise intended.
-          </p>
+  <p>
+    This bottom-up approach became the foundation of
+    MICROVERSE. I wanted to establish a small number of
+    local rules and observe how increasingly complex
+    structures could emerge through the interaction
+    of thousands of individual agents.
+  </p>
 
-        </section>
+  <p>
+    From a game design perspective, I was particularly
+    interested in the possibility of generating continuously
+    changing situations without having to manually design
+    every individual scenario.
+  </p>
 
-          <figure class="project-figure">
-            <img
-              src="../images/emergencepyramid.png"
-              alt="Emergence pyramid showing local constraints, local rules and global guidance"
-              class="project-diagram"
-            >
-            <figcaption>
-              Emergence Pyramid - fewer global rules allow stronger emergent behaviour to occur. Figure created by the author.
-            </figcaption>
-          </figure>
-          
-
-        <section class="project-section">
-          <p>
-            However, as I addressed earlier, more global rules will produce fewer emergent phenomena. Fewer global rules will make the game unplayable, as its consequences have no meaning. Many playtesters saw my game as a fascinating system rather than a game.
-
-            That is why I started searching for emergent algorithms that could create global and predictable patterns, which led me to Ant Colony Optimisation (ACO).
-          </p>
-
-        </section>
-
-          
+</section>
 
 
-          <video controls muted playsinline class="project-video">
-          <source src="../videos/Microverse_pop.mp4" type="video/mp4">
-        </video>
+<section class="project-section">
+
+  <h2>Building the Simulation</h2>
+
+  <p>
+    To explore emergence on a large scale, I first had
+    to understand how computer simulations calculate
+    physical interactions between objects.
+  </p>
+
+  <p>
+    During my initial experiments, I found that using Unity's
+    built-in physics system for a large number of individually
+    simulated agents was computationally expensive for the
+    scale I wanted to achieve. I therefore began learning
+    the fundamentals of physics simulation while developing
+    my own simplified physics system.
+  </p>
+
+  <p>
+    I chose spherical particles because their interactions
+    could be calculated relatively efficiently using their
+    positions, radii and distances from one another.
+    I experimented with different combinations of attraction
+    and repulsion to observe how individual particles
+    organised themselves into larger structures.
+  </p>
 
 
+  <h4>Spatial Hashing and Optimisation</h4>
+
+  <p>
+    One of the first technical challenges I encountered
+    was detecting neighbouring particles efficiently.
+    With a conventional approach, every particle would
+    need to check its distance from every other particle,
+    resulting in a computational complexity of
+    O(N<sup>2</sup>).
+  </p>
+
+  <p>
+    For example, a simulation containing 100,000 particles
+    would require approximately five billion unique pairwise
+    comparisons during a single simulation step if every
+    possible pair were tested.
+  </p>
+
+  <p>
+    To address this issue, I implemented spatial hashing.
+    The simulation space is divided into grid cells, and
+    each particle is assigned to a cell based on its
+    current position. The system can then restrict its
+    search to nearby cells when calculating local interactions.
+  </p>
+
+  <figure class="project-figure">
+
+    <img class="project-diagram"
+         src="../images/spatialhash.png"
+         alt="Diagram explaining spatial hashing and neighbouring grid cells">
+
+    <figcaption>
+      Figure 1. Spatial hashing optimisation.<br>
+      Figure created by the author.
+    </figcaption>
+
+  </figure>
+
+  <p>
+    This significantly reduced the number of unnecessary
+    calculations and allowed me to experiment with much
+    larger populations of interacting particles.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Emergent Creatures</h2>
+
+  <p>
+    One of the most enjoyable parts of developing MICROVERSE
+    was discovering different forms of artificial creatures.
+    Small adjustments to the interaction rules could
+    dramatically change the appearance, movement and
+    collective behaviour of the entire population.
+  </p>
+
+  <p>
+    I began recording these phenomena as I discovered them.
+    Some structures maintained relatively stable shapes,
+    while others continuously reorganised themselves or
+    moved collectively through the environment.
+  </p>
+
+
+  <h4>01. Formation and Separation</h4>
+
+  <video controls muted loop playsinline
+         preload="none"
+         poster="../Media/MICROVERSE/_generated/8.mp4.preview.webp"
+         class="project-video">
+
+    <source src="../Media/MICROVERSE/8.mp4" type="video/mp4">
+
+  </video>
+
+  <p>
+    In this experiment, a circular structure gradually
+    separates into four smaller formations. I found it
+    particularly interesting how a relatively symmetrical
+    structure could emerge and reorganise itself through
+    the interactions of individual particles.
+  </p>
+
+
+  <h4>02. Collective Structures</h4>
+
+  <video controls muted loop playsinline
+         preload="none"
+         poster="../Media/MICROVERSE/_generated/14.mp4.preview.webp"
+         class="project-video">
+
+    <source src="../Media/MICROVERSE/14.mp4" type="video/mp4">
+
+  </video>
+
+  <p>
+    Here, multiple smaller circular formations collectively
+    create a larger structure. As individual formations
+    become disrupted, the overall structure gradually
+    changes its shape.
+  </p>
+
+  <p>
+    Observing this behaviour made me question where the
+    boundary between an individual organism and a collection
+    of organisms should be drawn.
+  </p>
+
+
+  <h4>03. Collective Movement</h4>
+
+  <video controls muted loop playsinline
+         preload="none"
+         poster="../Media/MICROVERSE/_generated/20.mp4.preview.webp"
+         class="project-video">
+
+    <source src="../Media/MICROVERSE/20.mp4" type="video/mp4">
+
+  </video>
+
+  <p>
+    In this experiment, a group of particles moves through
+    the environment while continuously changing its shape.
+    Despite the movement of individual particles, the group
+    maintains a recognisable collective identity.
+  </p>
+
+  <p>
+    Depending on the scale of observation, the same phenomenon
+    could be interpreted as hundreds of independent particles
+    or a single moving creature.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>The Role of the Player</h2>
+
+  <p>
+    As I continued experimenting with different forms of
+    emergent behaviour, I encountered what eventually became
+    the most challenging aspect of the entire project.
+  </p>
+
+  <p>
+    <strong>
+      What should the player be in an emergent system?
+    </strong>
+  </p>
+
+  <p>
+    In a conventional game, the distinction between the
+    player, other characters and the environment is often
+    relatively clear. However, in MICROVERSE, the distinction
+    between an individual object and a collective structure
+    depended heavily on the scale at which the system was
+    observed.
+  </p>
+
+  <p>
+    A collection of particles could form a creature, while
+    a collection of these creatures could form an even
+    larger organism. This raised the question of which
+    level of this hierarchy the player should occupy.
+  </p>
+
+
+  <h4>Controlling a Single Agent</h4>
+
+  <p>
+    My initial intention was to allow the player to experience
+    the system from the perspective of a single agent,
+    following the same fundamental rules as the surrounding
+    population.
+  </p>
+
+  <p>
+    However, when the simulation contained hundreds of
+    thousands of agents, the influence of an individual
+    player-controlled agent became almost negligible.
+    Although the player could interact with nearby particles,
+    the consequences of their actions were difficult to
+    distinguish from the collective behaviour of the
+    surrounding environment.
+  </p>
+
+
+  <h4>Introducing a Special Agent</h4>
+
+  <p>
+    To increase the player's influence, I experimented
+    with giving the player-controlled agent an exclusive
+    ability to reproduce. This allowed the player to
+    increase their population and gradually extend their
+    influence across the environment.
+  </p>
+
+  <p>
+    However, I felt uncomfortable with this approach.
+    Giving the player an exclusive biological capability
+    created an artificial distinction between the player
+    and the rest of the ecosystem, which conflicted with
+    my original intention of allowing players to experience
+    the system as one of its inhabitants.
+  </p>
+
+  <p>
+    Much of the development process was consequently spent
+    investigating the appropriate scale of player influence,
+    the magnitude of that influence and the relationship
+    between the player and the environment.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Emergence and Game Design</h2>
+
+  <p>
+    Interestingly, the characteristic that made MICROVERSE
+    so fascinating to experiment with also became one of
+    its greatest game design challenges.
+  </p>
+
+  <p>
+    Small adjustments to local interaction rules could
+    produce dramatically different global outcomes.
+    Even as the developer who established these rules,
+    I often struggled to predict how the system would
+    behave over an extended period of time.
+  </p>
+
+  <p>
+    This became particularly problematic when attempting
+    to establish consistent gameplay objectives, progression
+    systems and winning or losing conditions. If I could
+    not reliably anticipate the range of outcomes generated
+    by the simulation, it became difficult to design
+    challenges that players could understand and
+    strategically respond to.
+  </p>
+
+  <figure class="project-figure">
+
+    <img class="project-diagram"
+         src="../images/emergencepyramid.png"
+         alt="Hierarchy of local constraints, local rules and global rules">
+
+    <figcaption>
+      Figure 2. My conceptual model of the relationship
+      between local constraints, local rules and global guidance.<br>
+      Figure created by the author.
+    </figcaption>
+
+  </figure>
+
+  <p>
+    I began thinking about the system through three
+    different levels of design intervention.
+  </p>
+
+  <p>
+    <strong>Local Constraints</strong> - The fundamental
+    physical conditions under which particles operate,
+    including distance, collision and movement.
+  </p>
+
+  <p>
+    <strong>Local Rules</strong> - The behavioural rules
+    governing how individual agents interact with their
+    immediate surroundings.
+  </p>
+
+  <p>
+    <strong>Global Rules</strong> - The conditions and
+    objectives established by the game designer to guide
+    the overall experience.
+  </p>
+
+  <p>
+    In my experiments, introducing more direct control
+    over global outcomes generally made the system easier
+    to design around. However, excessive intervention
+    sometimes restricted the unexpected behaviours that
+    originally attracted me to emergent systems.
+  </p>
+
+  <p>
+    Conversely, allowing greater freedom at the local
+    level produced a wider variety of interesting phenomena,
+    but made it increasingly difficult to establish a
+    consistent gameplay experience.
+  </p>
+
+  <p>
+    The challenge was to determine which aspects of the
+    system should remain unpredictable and which aspects
+    needed to remain sufficiently consistent for players
+    to make meaningful decisions.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Playtesting and Findings</h2>
+
+  <p>
+    I conducted two playtesting sessions in which people
+    from outside the university were invited to experience
+    MICROVERSE and provide feedback.
+  </p>
+
+  <p>
+    Many participants found the simulation visually
+    interesting. However, several struggled to understand
+    what they were supposed to do, how they could influence
+    the environment and what determined whether they had
+    won or lost.
+  </p>
+
+  <p>
+    Another recurring piece of feedback was that players
+    wanted their actions to have a greater influence
+    over the system.
+  </p>
+
+  <p>
+    These observations highlighted two fundamental design
+    problems that I had encountered throughout development.
+  </p>
+
+
+  <h4>Clarity of Objectives</h4>
+
+  <p>
+    Although the simulation continuously generated visually
+    interesting situations, players struggled to interpret
+    their significance within the context of a game.
+    Establishing a clear objective required a more
+    understandable relationship between the state of
+    the environment and the player's goals.
+  </p>
+
+
+  <h4>Player Agency</h4>
+
+  <p>
+    The scale of the simulation made it difficult for
+    players to recognise the consequences of their own
+    actions. Even when their inputs affected the system,
+    these changes were often overshadowed by the behaviour
+    of the surrounding population.
+  </p>
+
+  <p>
+    The playtesting sessions made me realise that creating
+    an interesting system to observe and creating an
+    interesting system to interact with were two
+    considerably different design challenges.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>From MICROVERSE to HYDRA</h2>
+
+  <p>
+    Following these playtesting sessions, I began searching
+    for alternative algorithms capable of producing
+    recognisable collective patterns while maintaining
+    decentralised individual behaviour.
+  </p>
+
+  <p>
+    This led me to Ant Colony Optimisation (ACO), introduced
+    by Marco Dorigo, and the behavioural mechanisms through
+    which ants communicate indirectly by modifying their
+    surrounding environment.
+  </p>
+
+  <p>
+    I was particularly interested in pheromone-based
+    communication. Individual ants can deposit pheromones
+    along their paths, which subsequently influence the
+    movement of other ants. Through the accumulation of
+    these local interactions, recognisable collective
+    patterns can emerge across a much larger environment.
+  </p>
+
+  <video controls muted loop playsinline
+         preload="metadata"
+         class="project-video">
+
+    <source src="../videos/Microverse_antcolony.mp4"
+            type="video/mp4">
+
+  </video>
+
+  <p>
+    This introduced a different possibility for player
+    interaction. If autonomous agents could respond to
+    information stored within their environment, the
+    player could influence the entire population by
+    modifying that environment directly.
+  </p>
+
+  <p>
+    A single player action could therefore influence
+    thousands of agents simultaneously, while each agent
+    continued to operate according to its own local rules.
+  </p>
+
+  <p>
+    This idea became the foundation of my subsequent
+    project, <a href="HYDRA.html">HYDRA</a>, in which
+    players guide thousands of autonomous agents by
+    drawing pheromone trails across the environment.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Reflection</h2>
+
+  <p>
+    MICROVERSE began as an attempt to create a larger
+    and more complex systemic game following Node-CUT.
+    Throughout its development, my interest gradually
+    shifted towards understanding the relationship between
+    emergent behaviour and player agency.
+  </p>
+
+  <p>
+    One of the most valuable lessons I learnt was that
+    increasing the number of possible interactions within
+    a system does not necessarily increase the number of
+    meaningful decisions available to the player.
+  </p>
+
+  <p>
+    An emergent system can generate an enormous variety
+    of outcomes, but players still need to understand
+    how their actions contribute to those outcomes in
+    order to develop intentions, strategies and a sense
+    of control.
+  </p>
+
+  <p>
+    The technical knowledge I gained through developing
+    my own physics system, optimising particle interactions
+    and experimenting with collective behaviour, alongside
+    the design limitations I encountered, became fundamental
+    to the development of HYDRA.
+  </p>
+
+</section>
 
 
 
