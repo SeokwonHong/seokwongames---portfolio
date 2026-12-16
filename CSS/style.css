@@ -296,7 +296,7 @@ nav a.active {
 
 .game-container {
   width: 70%;
-  margin: 20px auto;
+  margin: 0px auto;
   aspect-ratio: 16 / 9;
   overflow: hidden;
 }
