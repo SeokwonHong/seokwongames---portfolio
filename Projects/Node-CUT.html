@@ -49,30 +49,308 @@
   <!--description-->
   <main class="project-page">
 
-    <section class="project-section">
-      <h2>Introduction</h2>
-      <p>
-        Node-Cut is a new form of binary-tree game in which the player decides which branch to cut. When a branch is cut, all connected sub-branches and enemies are also deleted.
-      </p>
-    </section>
+    <main class="project-page">
 
-    <section class="project-section">
-    <h2>How It Works</h2>
+  <section class="project-section">
+
+    <h2>Introduction</h2>
+
     <p>
-      The branches regularly divide into two, creating enemies and scores at the top of each branch. The player should cut the branches to prevent enemies from reaching the core. Sometimes, the player must sacrifice points to avoid losing a life. Moving to the right branches and cutting them strategically is required. Enemies and scores move down faster as time passes, matching the game’s difficulty to the player’s skill level.
+      Node-CUT was my first attempt at developing a systemic game
+      inspired by computer science. I was particularly fascinated
+      by the structure of binary trees, where each node can branch
+      into two child nodes, creating an increasingly complex
+      hierarchical structure through a relatively simple rule.
+    </p>
+
+    <p>
+      I became interested in how the hierarchical relationship
+      between parent and child nodes could be translated into
+      gameplay mechanics. This eventually led me to develop
+      Node-CUT, an endless game in which the player strategically
+      cuts branches of a randomly generated binary tree to prevent
+      enemies from reaching the bottom.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>Development Process</h2>
+
+    <p>
+      The most challenging part of the development process was
+      transforming an abstract mathematical structure into a
+      playable game.
+    </p>
+
+    <p>
+      I initially explored several different mechanics, including
+      a colour-based puzzle game in which colours could only
+      travel in one direction through the tree. While experimenting
+      with these ideas, I became increasingly interested in the
+      hierarchical dependency between nodes.
     </p>
 
     <figure class="project-figure">
-              <img
-                src="../images/binaryTree.png"
-                alt="Image of binary tree"
-                class="project-diagram"
-              >
-              <figcaption>
-                Binary tree. Created by the author.
-              </figcaption>
-            </figure>
 
+      <img class="project-video"
+           src="../images/nodedoddling.jpg"
+           alt="Early concept development of Node-CUT">
+
+      <figcaption>
+        Figure 1. Early exploration of tree-based game mechanics.
+      </figcaption>
+
+    </figure>
+
+    <p>
+      Eventually, I came up with the idea of allowing a single
+      player action on a parent node to affect all of its
+      descendants. By cutting one branch, the player could
+      simultaneously remove multiple connected branches and
+      everything travelling along them.
+    </p>
+
+    <p>
+      I also drew inspiration from the concept of greedy
+      algorithms, where decisions are made by selecting the
+      most favourable option available at each step. I wanted
+      players to continuously evaluate the value of different
+      nodes and determine which branch would be the most
+      beneficial to cut at any given moment.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>How It Works</h2>
+
+    <p>
+      The game continuously generates branches that divide into
+      two, forming a randomly generated binary tree. Enemies,
+      points and hearts appear along these branches and gradually
+      travel towards the core at the bottom of the tree.
+    </p>
+
+    <figure class="project-figure">
+
+      <img class="project-diagram"
+           src="../images/binaryTree.png"
+           alt="Binary tree structure used in Node-CUT">
+
+      <figcaption>
+        Figure 2. Binary tree structure.<br>
+        Figure created by the author.
+      </figcaption>
+
+    </figure>
+
+    <p>
+      The player navigates through the tree and cuts branches
+      to prevent enemies from reaching the core. Cutting a
+      parent node removes all of its descendants, including
+      any enemies and rewards travelling along those branches.
+    </p>
+
+    <p>
+      As the player's score increases, the speed at which
+      enemies and rewards descend also increases. Consequently,
+      the player has progressively less time to evaluate the
+      structure of the tree, make decisions and execute them.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>Accumulation of Decisions</h2>
+
+    <p>
+      One of the games I thought about during the development
+      of Node-CUT was Tetris (1984). I found it particularly
+      interesting how the consequences of individual decisions
+      gradually accumulate throughout the game.
+    </p>
+
+    <p>
+      A poorly placed block in Tetris does not necessarily
+      result in an immediate game over. However, it can create
+      difficulties several moves later. As these decisions
+      accumulate, players gradually construct the circumstances
+      that eventually lead to their own failure.
+    </p>
+
+    <p>
+      I believe this is one of the reasons why players may be
+      more inclined to attribute their failure to their own
+      decisions. They can visually recognise how their previous
+      actions contributed to their current situation.
+    </p>
+
+    <p>
+      I wanted to explore a similar relationship between
+      immediate decisions and their long-term consequences
+      in Node-CUT.
+    </p>
+
+    <p>
+      For example, cutting a branch close to the bottom of
+      the tree is often an effective way to eliminate a large
+      number of enemies with minimal effort. However, removing
+      such a large portion of the tree also reduces the distance
+      that newly generated enemies must travel before reaching
+      the core.
+    </p>
+
+    <p>
+      A decision that resolves an immediate threat can therefore
+      create a more challenging situation for the player
+      shortly afterwards.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>Strategic Sacrifice and Opportunity Cost</h2>
+
+    <p>
+      Another interesting mechanic that emerged from the
+      hierarchical structure of the binary tree was the
+      necessity of sacrificing rewards.
+    </p>
+
+    <p>
+      Since cutting a branch removes all of its descendants,
+      players may unintentionally or deliberately eliminate
+      points and hearts alongside enemies. This creates a
+      conflict between maximising the player's score and
+      ensuring their survival.
+    </p>
+
+    <p>
+      Sacrificing points is generally an affordable decision
+      because scoring opportunities are generated regularly.
+      However, hearts appear at unpredictable intervals and
+      can significantly influence the outcome of the game.
+      Players cannot anticipate how long they will have to
+      wait before another heart appears.
+    </p>
+
+    <p>
+      This creates situations where even sacrificing a heart
+      can become a strategically beneficial decision. For
+      example, if a branch contains a heart alongside several
+      enemies, attempting to preserve the heart could potentially
+      result in the player losing multiple lives.
+    </p>
+
+    <p>
+      Each decision therefore involves an opportunity cost.
+      Players must continuously evaluate the potential benefits
+      of preserving a branch against the consequences of
+      allowing its enemies to progress further down the tree.
+    </p>
+
+    <p>
+      As the game becomes faster, the amount of time available
+      to make these evaluations decreases, making the player's
+      ability to prioritise increasingly important.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>Game Design Limitations</h2>
+
+    <p>
+      One of the most significant limitations of Node-CUT
+      originated from the very characteristic of binary trees
+      that initially fascinated me.
+    </p>
+
+    <p>
+      As each node divides into two child nodes, the proportion
+      of the overall tree that can be affected by cutting an
+      individual node generally decreases with each additional
+      level.
+    </p>
+
+    <p>
+      For example, in a perfectly balanced binary tree, cutting
+      one of the two branches directly connected to the root
+      would remove half of the tree's outermost branches.
+      However, cutting a single branch five levels away from
+      the root would affect only one thirty-second of them.
+    </p>
+
+    <p>
+      This created a significant imbalance in the strategic
+      value of different positions within the tree. Nodes
+      located within the first few levels had considerable
+      influence over the game's outcome, while the influence
+      of individual nodes located five or six levels away
+      became almost negligible.
+    </p>
+
+    <p>
+      Furthermore, navigating towards distant nodes required
+      additional time. As the game progressed and the speed
+      increased, the potential benefit of reaching these nodes
+      became increasingly difficult to justify.
+    </p>
+
+    <p>
+      Consequently, players had little incentive to explore
+      the entire structure of the tree. Remaining within the
+      first three levels and repeatedly cutting nearby branches
+      often became an effective survival strategy.
+    </p>
+
+  </section>
+
+
+  <section class="project-section">
+
+    <h2>Reflection</h2>
+
+    <p>
+      Through the development of Node-CUT, I realised that
+      increasing the structural complexity of a game does
+      not necessarily increase the complexity of its
+      decision-making.
+    </p>
+
+    <p>
+      Although the binary tree could theoretically generate
+      an exponentially increasing number of branches, only a
+      small proportion of those branches remained strategically
+      relevant to the player.
+    </p>
+
+    <p>
+      This experience made me more conscious of the relationship
+      between mathematical systems, player incentives and
+      meaningful decision-making. It also encouraged me to
+      explore other computational systems capable of producing
+      more varied and emergent gameplay, eventually leading
+      to the development of
+      <a href="Microverse.html">MICROVERSE</a>.
+    </p>
+
+  </section>
+
+</main>
+
+    
 
 
   <footer>
