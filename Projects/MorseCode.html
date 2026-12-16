@@ -114,6 +114,31 @@
         The system identifies which letter, number or symbol is entered based on how long the player presses the switch. A long press is considered 1, and a short press is considered 0. The program then matches the 1–0 combination to the corresponding letter, number or symbol. This is how real-life Morse code works as well.
       </p>
 
+      <figure class="project-figure">
+
+      <img class="project-diagram"
+          style="width: 90%;"
+          src="../images/mosebinary.png"
+          alt="Binary tree representation of Morse code">
+
+      <figcaption>
+        Figure 1. Binary tree representation of Morse code.<br>
+        Figure created by the author.
+      </figcaption>
+
+    </figure>
+
+    <p>
+      Morse code can be visually represented as a binary tree,
+      where each dash (Dah) leads to the left branch and each
+      dot (Dit) leads to the right branch. Starting from the
+      root, each consecutive input narrows down the possible
+      letters, numbers or symbols.
+    </p>
+
+
+
+
       <pre><code class="language-csharp"> void LetterMaker(string OlRule)
         {
             alphabet = '\0';
@@ -183,11 +208,45 @@
     </section>
 
     <section class="project-section">
-      <h2>Further Work</h2>
-      <p>
-        Currently planning to visualise the hierarchy of letters in a binary tree.
-      </p>
-    </section>
+
+    <h2>Future Work</h2>
+
+    <p>
+      One of the limitations of the current system is its
+      sensitivity to the duration of each input. A slight
+      difference in timing can cause a dot to be interpreted
+      as a dash, resulting in an unintended letter being entered.
+    </p>
+
+    <p>
+      I became interested in how humans interpret incomplete
+      or inaccurate information when communicating. Even when
+      individual letters are unclear, we can often infer the
+      intended word from its surrounding context.
+    </p>
+
+    <p>
+      Based on this observation, I am planning to develop a
+      predictive input system that estimates the most likely
+      letter or symbol based on previously entered signals
+      and the context of the current word.
+    </p>
+
+    <p>
+      For example, if a player has already entered "HELL"
+      and the duration of their next signal is ambiguous,
+      the system could consider "O" a more likely candidate
+      based on the probability of completing the word "HELLO".
+    </p>
+
+    <p>
+      I would like to explore how combining the binary tree
+      structure of Morse code with probabilistic prediction
+      could make the system more tolerant of human error
+      while preserving the importance of timing in gameplay.
+    </p>
+
+  </section>
   </main>
 
 
