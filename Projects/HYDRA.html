@@ -77,17 +77,87 @@
 <main class="project-page">
 
   <section class="project-section">
-    <h2 id="introduction">Introduction</h2>
-    <p>
-      The game was originally inspired by Ant Colony Optimisation (ACO), introduced by Marco Dorigo.<br>
 
-      It is truly fascinating how a system could create such dynamic phenomena, and I saw another potential that dynamic phenomena could create dynamic decision-making for players. Sid Meier, the creator of Civilization, said that “A game is a series of interesting decisions”, which fits with algorithms with dynamic systems. The limitation of conventional simulation games is that, for some players, they feel too complicated to learn every game feature, even though the fun stems from that freedom of controlling a game as a system. That is why I started this project to create an easy-to-understand but dynamic and endless decision-making game.
-    </p>
-  </section>
+  <h2 id="introduction">Introduction</h2>
 
-  <section class="project-section">
-    <h2>Development Process</h2>
-    <iframe
+  <p>
+    HYDRA is an emergent drawing game in which players guide
+    a population of autonomous agents through a microscopic
+    ecosystem. The entire game is controlled through a single
+    interaction, drawing.
+  </p>
+
+  <p>
+    I have always been fascinated by the ability of computational
+    systems to generate complex and unpredictable phenomena
+    through relatively simple interactions. As a game designer,
+    I was particularly interested in whether these dynamic
+    phenomena could continuously generate meaningful decisions
+    for the player.
+  </p>
+
+  <p>
+    Many simulation games offer considerable freedom through
+    their complex systems. However, understanding these systems
+    and learning how to interact with them can require a
+    significant investment of time. My intention with HYDRA
+    was to create an immediately accessible game that retained
+    the strategic possibilities and visual characteristics
+    of an emergent system.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Gameplay and Objectives</h2>
+
+  <p>
+    The game begins with a single blue agent. Players draw
+    paths across the environment to guide the agent towards
+    food, allowing it to reproduce and gradually establish
+    a larger population.
+  </p>
+
+  <p>
+    Three primary components interact within the ecosystem.
+  </p>
+
+  <p>
+    <strong>Blue Agents</strong> - The population influenced
+    by the player. Blue agents reproduce by consuming green
+    food particles and die if they fail to feed within
+    a fixed period of time.
+  </p>
+
+  <p>
+    <strong>Green Particles</strong> - Clusters of food that
+    provide resources for the blue population. Consuming
+    these particles increases the player's score.
+  </p>
+
+  <p>
+    <strong>Red Agents</strong> - Predators that consume blue
+    agents to survive and reproduce. Like blue agents,
+    they eventually starve if they fail to feed.
+  </p>
+
+  <p>
+    The objective is to achieve the highest possible score
+    by collecting food while preventing the extinction of
+    the blue population. The game ends when the last blue
+    agent dies.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Development Process</h2>
+
+  <iframe
     class="project-youtube"
     src="https://www.youtube.com/embed/paK8MffJz14"
     title="HYDRA Presentation"
@@ -95,86 +165,686 @@
     allow="encrypted-media; picture-in-picture"
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen>
-</iframe>
-    <p>
-      I started the project with MICROVERSE, where I gained the fundamental knowledge of low-level physics and optimisation and the way an emergent system works. However, from the playtesting, players did not find it fun to play because the execution of decisions players made did not quite influence the game's outcome. According to HCI theory, feedback is important to increase player motivation, but because the player in MICROVERSE had to play as one of thousands of automated agents, there was no space for players to make meaningful decisions. At the same time, I could not make the player's influence greater than other automated agents, as it was directly against the philosophy of emergence. Moreover, with a conventional particle life system, agents can only detect nearby agents because of the optimisation issue, which further limited the player's influence.<br><br>
-
-      To resolve this game design issue, I had to apply a distinctive algorithm on top of the particle life I had built, which was an ant colony algorithm. Each agent leaves the so-called ‘pheromone’ on the grid-based field, and the other wandering agents can detect that pheromone and steer their direction based on that. That way, agents can now detect agents in a greater field, unlike conventional particle life.
-    </p>
-  </section>
-
-  <section class="project-section">
-    <h2>Pheromone-Based Control</h2>
-    <p>
-      To control thousands of agents, I invented the distinctive system where the player can spray pheromone on the field, which enables other agents to follow it. This way, I could make thousands of agents really responsive, which could increase player motivation based on good feedback according to Self-Determination Theory (SDT) and HCI theory, while resolving the optimisation issue thanks to array-based grid calculation.
-    </p>
-  </section>
-
-  <video controls muted playsinline class="project-video">
-  <source src="../videos/HYDRA_drawing_video.mp4" type="video/mp4">
-</video>
-
-  <section class="project-section">
-    <h2>Behavioural Studies and Game Design Intention</h2>
-    <p>
-      The application of conventional behavioural psychologies in games alone cannot fully address why a game is fun, as a game is a medium of multiple layers. Moreover, considering all psychology studies before having a rigid system does not often work well because it could limit creativity, and most psychology implementation and analysis work mainly during and after development. However, I still believe applying and analysing behavioural psychology studies in games is good practice, as I personally believe behaviour could be controlled and measured.
-    </p>
-
-    <h4>Skinner's Operant Conditioning</h4>
-    <p>
-      Based on Skinner's operant conditioning, the player's behaviour is often reinforced when a reward is given (Positive Reinforcement) and punishment is taken away (Negative Reinforcement). The player will likely be motivated when they reproduce themselves by eating food (Positive Reinforcement), and when enemies disappear by starving to death (Negative Reinforcement). Even though there is no extra UI that pops up every time the player gets rewards, the reward and frustration system is directly embedded inside the system I have made. I think Tetris is well designed for this, as people play it again and again not because they like the fancy UI effects, but mainly because of the fundamental reward and punishment structure directly embedded inside the block-stacking process.
-    </p>
-
-    <h4>Dynamic Difficulty Adjustment (DDA) and Flow Channel</h4>
-    <p>
-      Dynamic Difficulty Adjustment (DDA) is systematically implemented in my game. If there are many blue agents in the field (the player is good at playing the game), there is more chance that red agents eat blues and reproduce themselves, but if there are only a few blue agents (which means the player is bad at playing the game or could not thrive because the red enemies are surrounding them), a fewer number of red enemies will appear because they could not eat blues in time and disappear. This made the tension consistent no matter how skilful the player is, and the game difficulty dynamically changes, which keeps them in flow, which happens when the player's skill and game challenges correspond.
-    </p>
-
-    <h4>Self-Determination Theory (SDT) – Competence, Autonomy, Relatedness</h4>
-    <p>
-      I considered following all three factors that can possibly motivate players with Self-Determination Theory (SDT) – Competence, Autonomy and Relatedness.
-    </p>
-
-    <p>
-      Competence – When players feel they are getting better every time they play the game, they are likely to play it again. For this, I intentionally designed the system to be as responsive as possible to the player's input, so that the player can feel that failure stems from the player's direct execution. Moreover, the player must set a tactic every time to thrive longer.
-    </p>
-
-    <p>
-      Autonomy – When players genuinely think they can control the system with no limitations, they will likely play again. With a drawing gesture, the player can guide blue agents dynamically however the player wants, which promises players freedom. And its control is not rigid like pressing a keyboard button with scripted behaviour, but requires a higher dimension of decision-making.
-    </p>
-
-    <p>
-      Relatedness – Relatedness means feeling socially connected, valued or part of a group. Sometimes Relatedness is ignored in non-multiplayer games, but I put the score panel so that it pops up every time the game is over, so that players can compare their scores with others, and this worked surprisingly well during the many playtests at showcases and festivals. They took photos of the best scores they had achieved and showed them off to other players.
-    </p>
-
-    <h4>Outcome Uncertainty, High Stakes, and the Near-Miss Effect</h4>
-    <p>
-      When there is only one blue agent left, the value of that agent increases severely, and miscontrol could lead to a game over. It is uncertain whether the player can reach the food or not, and when they fail to reach the food, the near-miss effect works and creates positive frustration (negative frustration prevents players from continuing to play the game, mainly because of a falsely designed system, like latency or a bug), where the player is likely to play the game again.
-    </p>
-  </section>
-
-  <section class="project-section">
-  <h2>Feedback and Limitations</h2>
+  </iframe>
 
   <p>
-    As the developer of HYDRA, I think the biggest design mistake is its contradictory reward system. The best tactic is to keep the number of blue agents as low as possible to create fewer enemies. If the player gets greedy and creates too many blue agents, the game difficulty skyrockets, and they soon die. In other words, the act of reproducing is rewarding, but the outcome is punishing. This could create frustration because of the mismatch between expectation and outcome, especially when players die after believing that having more blue agents is good. However, it ironically created Dynamic Difficulty Adjustment (DDA), which motivated players at the same time.
+    HYDRA originated from my previous project,
+    <a href="Microverse.html">MICROVERSE</a>, where I explored
+    artificial life, particle simulation and emergent behaviour.
+    One of the greatest challenges I encountered during its
+    development was determining the appropriate scale of
+    player interaction within an autonomous system.
   </p>
 
   <p>
-    Laurence Oldham, former Design Lead at Frontier Developments, pointed out that I should add more “layers” to the game. Because the agents connect to each other, he expected players to make certain shapes or surround enemies strategically, instead of simply avoiding them. Moreover, I should consider designing an achievement system rather than relying only on the score panel. He also advised me to add a more progressive tutorial system before moving players into the main gameplay.
+    Following this research, I became interested in Ant
+    Colony Optimisation (ACO), introduced by Marco Dorigo,
+    particularly the mechanism through which ants communicate
+    indirectly by depositing pheromones within their environment.
   </p>
 
   <p>
-    After receiving this feedback, I played Jurassic World Evolution 3 by Frontier Developments, and I could understand how the game applied those ideas: small consecutive missions with visible progression, followed by allowing players to build whatever they want. I personally entered a state of “flow”, playing it for 30 hours in a row with great excitement.
+    This inspired me to develop a system in which players
+    could influence the behaviour of thousands of autonomous
+    agents by modifying the information available within
+    their surrounding environment.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Drawing as a Game Mechanic</h2>
+
+  <p>
+    I consider drawing to be one of the most intuitive ways
+    of interacting with a computer. A drawing gesture allows
+    people to freely express direction, distance, curvature
+    and spatial intention through a single continuous action.
   </p>
 
   <p>
-    Ricky Haggett, founder of Hollow Ponds, advised me to improve the feedback system. For example, when the player eats the green food, it could make a “pop-pop” sound. I could also consider adjusting the pitch of the painting sound based on the cursor’s position on the screen. He also pointed out that I should explain more clearly what the enemies do.
+    Since the behaviour of HYDRA's ecosystem was already
+    relatively unfamiliar and difficult to predict, I wanted
+    the method of interaction to be as simple as possible.
+    Players should be able to begin interacting with the
+    system without having to memorise complicated controls
+    or understand its underlying algorithm.
+  </p>
+
+
+  <h4>Pheromone-Based Control</h4>
+
+  <p>
+    I implemented a grid-based pheromone field that stores
+    spatial information within the environment. Individual
+    agents detect nearby pheromone concentrations and adjust
+    their movement accordingly.
   </p>
 
   <p>
-    After receiving his feedback, I played one of his games, Hohokum, which was a perfect example of excellent feedback and communication. I could immediately understand what to do without any textual explanation, and I felt deeply satisfied when I realised that I could interact with every object in the game because of its precisely designed visual and sound feedback.
+    Players can deposit pheromones directly onto this field
+    by drawing across the screen. Blue agents respond to
+    these trails and collectively move along the paths
+    created by the player. Without player intervention,
+    agents continue to wander independently.
   </p>
+
+  <video controls muted loop playsinline
+         class="project-video">
+
+    <source src="../videos/HYDRA_drawing_video.mp4"
+            type="video/mp4">
+
+  </video>
+
+  <p>
+    I also intentionally increased the movement speed of
+    agents when travelling along player-generated trails.
+    If agents travelled at the same speed regardless of
+    player intervention, the practical benefit of drawing
+    would be considerably smaller.
+  </p>
+
+  <p>
+    By increasing their speed, drawing became a way of
+    influencing both the direction and efficiency of
+    collective movement. This gave players a greater
+    opportunity to respond to immediate threats and reach
+    food before their agents starved.
+  </p>
+
+
+  <h4>Responsiveness and Emergence</h4>
+
+  <p>
+    One of the interesting design challenges was determining
+    how precisely the agents should respond to the player's
+    drawing.
+  </p>
+
+  <p>
+    If agents followed every movement of the cursor perfectly,
+    their autonomous behaviour would have little influence
+    on gameplay. Emergence could become primarily an aesthetic
+    characteristic of the game.
+  </p>
+
+  <p>
+    Conversely, if agents responded too slowly or unpredictably,
+    players could struggle to recognise the relationship
+    between their intentions and the resulting movement.
+    Failure could consequently feel arbitrary.
+  </p>
+
+  <p>
+    I wanted players to retain enough control to understand
+    how their own decisions contributed to their success
+    or failure, while preserving the organic movement and
+    unpredictability of the individual agents.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>The Changing Scale of Player Agency</h2>
+
+  <p>
+    One of the most interesting discoveries I made during
+    the development of HYDRA was how it addressed a question
+    that I had struggled with throughout MICROVERSE.
+  </p>
+
+  <p>
+    <strong>
+      At which level of an emergent system should the
+      player interact?
+    </strong>
+  </p>
+
+  <p>
+    In MICROVERSE, I struggled to determine whether the
+    player should control an individual agent, a collective
+    organism or the entire environment.
+  </p>
+
+  <p>
+    HYDRA allowed the player to experience multiple scales
+    of interaction within a single playthrough.
+  </p>
+
+
+  <h4>Individual Behaviour</h4>
+
+  <p>
+    At the beginning of the game, the player guides a single
+    blue agent towards food. At this stage, the relationship
+    between the player's drawing and the movement of the
+    agent is relatively direct and immediately understandable.
+  </p>
+
+
+  <h4>Collective Behaviour</h4>
+
+  <p>
+    As the agent consumes food and reproduces, the player
+    gradually begins influencing a group of agents. Individual
+    agents occupy different positions and respond to their
+    local surroundings, causing the population to develop
+    increasingly complex collective movement.
+  </p>
+
+
+  <h4>Population-Level Behaviour</h4>
+
+  <p>
+    As the population continues to expand, the player's
+    decisions begin influencing the broader ecosystem.
+    The distribution of food, the movement of predators
+    and the survival of the population become increasingly
+    important considerations.
+  </p>
+
+  <p>
+    However, this transition is reversible. When predators
+    consume a significant proportion of the population,
+    players may suddenly return to managing a small group
+    or even a single remaining agent.
+  </p>
+
+  <p>
+    What I found particularly interesting was that the
+    player's physical interaction remained identical
+    throughout these transitions. The same drawing gesture
+    could guide an individual agent at one moment and
+    influence the behaviour of an entire population
+    at another.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Predator-Prey Dynamics</h2>
+
+  <p>
+    I was interested in how ecological relationships could
+    be incorporated into game design, particularly the
+    relationship between population growth, resource
+    availability and survival.
+  </p>
+
+  <p>
+    Taking inspiration from the feeding behaviour and survival
+    requirements of organisms such as sardines, I introduced
+    a system in which both predator and prey populations
+    must continuously consume resources to survive.
+  </p>
+
+  <p>
+    Blue agents consume green food particles to reproduce,
+    while red agents consume blue agents. Each agent operates
+    under an individual starvation timer, allowing population
+    changes to emerge through local interactions.
+  </p>
+
+
+  <h4>Population Growth</h4>
+
+  <p>
+    As the player collects more food, the blue population
+    increases. A larger population creates more potential
+    feeding opportunities for red agents, allowing predators
+    to survive and reproduce more frequently when they
+    successfully encounter prey.
+  </p>
+
+
+  <h4>Population Decline</h4>
+
+  <p>
+    As the red population increases, predation places greater
+    pressure on the blue population. If the number of blue
+    agents decreases significantly, predators may struggle
+    to locate sufficient prey and eventually starve.
+  </p>
+
+
+  <h4>Population Recovery</h4>
+
+  <p>
+    A declining predator population can provide the remaining
+    blue agents with an opportunity to recover. However,
+    recovery still depends on the player's ability to locate
+    food and avoid the remaining predators before starvation
+    occurs.
+  </p>
+
+  <p>
+    Through these interactions, the difficulty of the game
+    can fluctuate without explicitly calculating the player's
+    skill level or manually adjusting the number of enemies
+    at predetermined intervals.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>The Paradox of Reproduction</h2>
+
+  <p>
+    One of the most significant design limitations I discovered
+    in HYDRA emerged from the relationship between reproduction
+    and the scoring system.
+  </p>
+
+  <p>
+    Since collecting food is the only way to increase the
+    player's score, players are continuously encouraged to
+    consume as much food as possible. However, consuming
+    food also increases the blue population, potentially
+    creating favourable conditions for predator reproduction.
+  </p>
+
+  <p>
+    Consequently, the very action that rewards the player
+    can also contribute to their eventual failure.
+  </p>
+
+  <p>
+    During playtesting, some players assumed that maintaining
+    a larger population would necessarily improve their chances
+    of survival. They attempted to collect as much food as
+    possible, only to experience a rapid increase in predators
+    followed by the collapse of their own population.
+  </p>
+
+  <p>
+    This introduced an interesting strategic dilemma.
+    Maintaining a smaller population could reduce feeding
+    opportunities for predators, but it also left the player
+    more vulnerable to extinction. Expanding the population
+    increased the player's score while potentially introducing
+    greater pressure from predators.
+  </p>
+
+  <p>
+    The difficulty was communicating this relationship
+    to players. The benefits of consuming food were immediately
+    visible, while the potential consequences of population
+    growth often became apparent considerably later.
+  </p>
+
+  <p>
+    I began questioning whether this contradiction should
+    be treated as a balancing problem or developed further
+    into an intentional strategic mechanic.
+  </p>
+
+
+  <h4>Future Investigation</h4>
+
+  <p>
+    I am particularly interested in investigating whether
+    an optimal relationship exists between population size,
+    food consumption and predator pressure.
+  </p>
+
+  <p>
+    For example, players with a small population might
+    prioritise reproduction and immediate survival, while
+    players with a large population might benefit from
+    avoiding densely populated areas and controlling
+    their rate of expansion.
+  </p>
+
+  <p>
+    In future development, I would like to record population
+    changes, food consumption, player movement and survival
+    duration throughout individual playthroughs. Comparing
+    these variables could help me understand how players
+    adapt their behaviour to different ecological conditions
+    and whether particular strategies consistently produce
+    higher scores.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Player Motivation and Feedback</h2>
+
+  <p>
+    Throughout development, I became increasingly interested
+    in how the behaviour of the ecosystem itself could
+    communicate the consequences of player interaction.
+  </p>
+
+  <p>
+    When players successfully guide their agents towards
+    food, they can immediately observe their population
+    expanding. Similarly, encountering predators produces
+    a visible reduction in the size of the population.
+    These changes provide visual feedback through the
+    behaviour of the agents themselves.
+  </p>
+
+
+  <h4>Competence and Autonomy</h4>
+
+  <p>
+    I considered aspects of Self-Determination Theory (SDT),
+    particularly competence and autonomy, when reflecting
+    on the player's interaction with HYDRA.
+  </p>
+
+  <p>
+    The freedom to draw different paths allows players
+    to develop their own approaches to navigation, feeding
+    and predator avoidance. As players become more familiar
+    with the movement of the population, they can gradually
+    improve their ability to anticipate and influence its
+    collective behaviour.
+  </p>
+
+  <p>
+    I wanted this gradual understanding of the system to
+    provide a sense of mastery, even though the controls
+    themselves remain simple throughout the game.
+  </p>
+
+
+  <h4>The Last Remaining Agent</h4>
+
+  <p>
+    An interesting change in the significance of individual
+    agents occurs as the population decreases.
+  </p>
+
+  <p>
+    When hundreds of blue agents are present, losing a
+    single agent has relatively little impact on the overall
+    experience. However, when only one agent remains, its
+    survival determines the outcome of the entire game.
+  </p>
+
+  <p>
+    The same drawing gesture consequently carries a
+    considerably different level of risk. Successfully
+    reaching a cluster of food can restore the population,
+    while a small mistake can result in immediate extinction.
+  </p>
+
+  <p>
+    This relationship between potential recovery, uncertainty
+    and frustration is also something I explored through
+    my <a href="Thesis.html">undergraduate thesis</a> on
+    frustration as a motivational structure in video games.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Exploring Alternative Input Devices</h2>
+
+  <p>
+    While preparing for the London College of Communication
+    graduation showcase, I began considering alternative
+    methods of interacting with HYDRA.
+  </p>
+
+  <p>
+    Since the entire game is controlled through drawing,
+    I felt that a Wacom pen display could provide a more
+    intuitive relationship between the player's physical
+    gestures and the movement of the agents.
+  </p>
+
+  <video controls muted loop playsinline
+         preload="none"
+         poster="../Media/HYDRA/HYDRA_festivals/_generated/12.mp4.preview.webp"
+         class="project-video">
+
+    <source src="../Media/HYDRA/HYDRA_festivals/12.mp4"
+            type="video/mp4">
+
+  </video>
+
+  <p>
+    Using a mouse requires players to translate their hand
+    movements across a desk into cursor movements on a
+    separate screen. With a pen display, players can draw
+    directly onto the environment in which the agents
+    are moving.
+  </p>
+
+  <p>
+    Many visitors responded particularly positively to
+    this interaction. From observing people play, I felt
+    that physically drawing directly onto the display
+    encouraged a greater level of engagement with the
+    movement of the population.
+  </p>
+
+  <p>
+    This experience made me reconsider the role of input
+    devices in game design. Although the underlying rules,
+    objectives and simulation remained largely unchanged,
+    the physical method of interaction appeared to influence
+    how players experienced the game.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Public Playtesting and Exhibitions</h2>
+
+  <p>
+    Exhibiting HYDRA at the LCC graduation showcase,
+    Gamebridge and Aesthetica Short Film Festival provided
+    valuable opportunities to observe how people interacted
+    with the game outside a conventional development and
+    playtesting environment.
+  </p>
+
+  <p>
+    I was particularly interested in observing how visitors
+    interpreted the game without being familiar with its
+    underlying algorithms or development process.
+  </p>
+
+
+  <h4>Social Interaction Around a Single-Player Game</h4>
+
+  <p>
+    One of the most memorable observations from these
+    exhibitions was the amount of social interaction that
+    occurred around a relatively simple single-player game.
+  </p>
+
+  <p>
+    I originally implemented a score panel that appeared
+    at the end of each playthrough so that players could
+    compare their results. During exhibitions, I observed
+    players taking photographs of their scores and sharing
+    them with friends. Some visitors subsequently brought
+    other people over to experience the game themselves.
+  </p>
+
+  <p>
+    The physical exhibition environment allowed individual
+    playthroughs to become shared experiences. A score
+    achieved by one player could become a personal objective
+    for another, creating an informal competitive environment
+    without requiring a dedicated multiplayer system.
+  </p>
+
+  <p>
+    This was particularly interesting to me because it
+    demonstrated how the social context surrounding a game
+    could contribute to the player's experience beyond
+    the mechanics implemented within the game itself.
+  </p>
+
+
+  <h4>Communicating Starvation</h4>
+
+  <p>
+    One of the recurring problems I observed during
+    playtesting was that many players did not understand
+    the starvation mechanic.
+  </p>
+
+  <p>
+    Some players assumed that their agents would survive
+    indefinitely as long as they avoided predators.
+    Consequently, they struggled to understand why their
+    population was decreasing even when no enemies were
+    nearby.
+  </p>
+
+  <p>
+    Although starvation was an important component of the
+    ecosystem, its underlying conditions were insufficiently
+    communicated to players.
+  </p>
+
+  <p>
+    In future development, I would like to explore visual
+    and auditory feedback that communicates the remaining
+    energy of individual agents. Changes in colour,
+    brightness or movement could indicate an approaching
+    starvation state and allow players to respond before
+    losing their population.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Professional Feedback</h2>
+
+  <h4>Strategic Depth and Progression</h4>
+
+  <p>
+    Laurence Oldham, former Design Lead at Frontier
+    Developments, suggested introducing additional layers
+    of gameplay to HYDRA.
+  </p>
+
+  <p>
+    Since the agents collectively form connected structures,
+    he anticipated opportunities for players to create
+    particular shapes or strategically surround enemies.
+    He also suggested introducing an achievement system
+    and a more progressive tutorial to provide players
+    with a clearer sense of progression.
+  </p>
+
+  <p>
+    Following this feedback, I explored Jurassic World
+    Evolution 3 by Frontier Developments. I was particularly
+    interested in how the game gradually introduces its
+    systems through smaller objectives before providing
+    players with greater freedom to experiment independently.
+  </p>
+
+  <p>
+    This encouraged me to consider how HYDRA could introduce
+    its ecological relationships through a sequence of
+    accessible challenges while preserving the freedom
+    of its drawing mechanic.
+  </p>
+
+
+  <h4>Visual and Auditory Feedback</h4>
+
+  <p>
+    Ricky Haggett, founder of Hollow Ponds, encouraged me
+    to improve the feedback provided through player
+    interaction.
+  </p>
+
+  <p>
+    His suggestions included introducing individual popping
+    sounds when agents consume food and adjusting the pitch
+    of the drawing sound according to the cursor's position
+    on the screen. He also highlighted the importance of
+    communicating enemy behaviour more clearly.
+  </p>
+
+  <p>
+    Following his feedback, I played Hohokum and became
+    particularly interested in how its visual and auditory
+    responses encouraged exploration. Interacting with
+    different objects was satisfying in itself, and I
+    could gradually understand their behaviours through
+    experimentation with minimal textual explanation.
+  </p>
+
+  <p>
+    I would like to explore a similar approach in HYDRA,
+    where players can develop an understanding of the
+    ecosystem through the sensory consequences of their
+    own interactions.
+  </p>
+
+</section>
+
+
+<section class="project-section">
+
+  <h2>Reflection</h2>
+
+  <p>
+    The development of HYDRA gradually changed my
+    understanding of what it means to control an
+    emergent system.
+  </p>
+
+  <p>
+    Throughout MICROVERSE, I spent considerable time
+    attempting to determine how powerful an individual
+    player-controlled agent should be. HYDRA approached
+    this problem by allowing the player to influence
+    the environment shared by the entire population.
+  </p>
+
+  <p>
+    This made it possible for a single gesture to influence
+    behaviour across multiple scales, from the movement
+    of an individual agent to the survival of an entire
+    population.
+  </p>
+
+  <p>
+    I also discovered that some of the most interesting
+    gameplay decisions emerged from relationships between
+    systems that I had initially designed independently.
+    The relationship between reproduction, scoring,
+    starvation and predation became particularly significant
+    in shaping the player's experience.
+  </p>
+
+  <p>
+    Moving forward, I am interested in exploring how simple
+    methods of interaction can allow players to understand,
+    influence and develop strategies within increasingly
+    complex autonomous systems.
+  </p>
+
 </section>
 
 
