@@ -374,5 +374,13 @@
     "thumbAvif": "_generated/44.mp4.thumb.avif",
     "thumbWebp": "_generated/44.mp4.thumb.webp",
     "preview": "_generated/44.mp4.preview.webp"
+  },
+  {
+    "src": "45.mp4",
+    "type": "video",
+    "title": "45",
+    "thumbAvif": "_generated/45.mp4.thumb.avif",
+    "thumbWebp": "_generated/45.mp4.thumb.webp",
+    "preview": "_generated/45.mp4.preview.webp"
   }
 ]
