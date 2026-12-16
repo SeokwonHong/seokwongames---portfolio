@@ -285,11 +285,144 @@
     </p>
 
     <p>
-      For example, in a perfectly balanced binary tree, cutting
-      one of the two branches directly connected to the root
-      would remove half of the tree's outermost branches.
-      However, cutting a single branch five levels away from
-      the root would affect only one thirty-second of them.
+      To understand this limitation mathematically, I considered
+      a perfect binary tree and calculated the percentage of
+      outermost branches that could be removed by cutting a
+      single branch at each level.
+    </p>
+
+    <!-- Exponential decay graph -->
+
+    <figure class="project-figure">
+
+      <svg viewBox="0 0 540 300"
+          role="img"
+          aria-label="Percentage of endpoints removed decreases
+          from 50 percent at level 1 to 1.5625 percent at level 6"
+          style="width: 90%; max-width: 650px;
+                  display: block; margin: 30px auto;">
+
+        <!-- Horizontal grid lines -->
+        <g stroke="#ddd" stroke-width="1">
+          <line x1="65" y1="30" x2="505" y2="30"/>
+          <line x1="65" y1="70" x2="505" y2="70"/>
+          <line x1="65" y1="110" x2="505" y2="110"/>
+          <line x1="65" y1="150" x2="505" y2="150"/>
+          <line x1="65" y1="190" x2="505" y2="190"/>
+        </g>
+
+        <!-- Axes -->
+        <g stroke="black" stroke-width="1.5">
+          <line x1="65" y1="20" x2="65" y2="230"/>
+          <line x1="65" y1="230" x2="505" y2="230"/>
+        </g>
+
+        <!-- Y-axis labels -->
+        <g font-size="14" text-anchor="end" fill="#555">
+          <text x="53" y="35">50%</text>
+          <text x="53" y="75">40%</text>
+          <text x="53" y="115">30%</text>
+          <text x="53" y="155">20%</text>
+          <text x="53" y="195">10%</text>
+          <text x="53" y="235">0%</text>
+        </g>
+
+        <!-- Data line -->
+        <polyline
+          points="85,30 165,130 245,180 325,205 405,217.5 485,223.75"
+          fill="none"
+          stroke="black"
+          stroke-width="2.5"
+          stroke-linejoin="round"/>
+
+        <!-- Data points -->
+        <g fill="black">
+          <circle cx="85" cy="30" r="4.5"/>
+          <circle cx="165" cy="130" r="4.5"/>
+          <circle cx="245" cy="180" r="4.5"/>
+          <circle cx="325" cy="205" r="4.5"/>
+          <circle cx="405" cy="217.5" r="4.5"/>
+          <circle cx="485" cy="223.75" r="4.5"/>
+        </g>
+
+        <!-- Percentage labels -->
+        <g font-size="13" text-anchor="middle" font-weight="bold">
+          <text x="85" y="16">50%</text>
+          <text x="165" y="115">25%</text>
+          <text x="245" y="165">12.5%</text>
+          <text x="325" y="190">6.25%</text>
+          <text x="405" y="202">3.125%</text>
+          <text x="485" y="208">1.5625%</text>
+        </g>
+
+        <!-- X-axis labels -->
+        <g font-size="14" text-anchor="middle">
+          <text x="85" y="252">1</text>
+          <text x="165" y="252">2</text>
+          <text x="245" y="252">3</text>
+          <text x="325" y="252">4</text>
+          <text x="405" y="252">5</text>
+          <text x="485" y="252">6</text>
+          <text x="285" y="282">Depth from the root</text>
+        </g>
+
+      </svg>
+
+      <figcaption>
+        Figure 3. Exponential decrease in the percentage of
+        endpoints removed by a single cut in a perfect binary tree.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- Mathematical formula -->
+
+    <p>
+      This relationship can be expressed mathematically as follows.
+    </p>
+
+    <math display="block" style="font-size: 28px; margin: 35px 0;">
+
+      <mi>P</mi>
+      <mo>(</mo>
+      <mi>d</mi>
+      <mo>)</mo>
+      <mo>=</mo>
+
+      <mfrac>
+        <mn>1</mn>
+        <msup>
+          <mn>2</mn>
+          <mi>d</mi>
+        </msup>
+      </mfrac>
+
+      <mo>×</mo>
+      <mn>100</mn>
+
+    </math>
+
+    <p>
+      Where <em>d</em> represents the depth of a node from the
+      root and <em>P(d)</em> represents the percentage of the
+      tree's endpoints removed by a single cut.
+    </p>
+
+    <p>
+      Every additional level halves the proportion of endpoints
+      affected by the player's decision. For example, cutting a
+      branch at the first level removes 50% of the endpoints,
+      whereas cutting a branch at the sixth level removes
+      approximately 1.56%.
+    </p>
+
+    <p>
+      Although the actual strategic value of each node depends
+      on the randomly generated structure of the tree and the
+      distribution of enemies and rewards, this mathematical
+      relationship helped me understand why travelling towards
+      distant nodes became increasingly difficult to justify.
     </p>
 
     <p>
