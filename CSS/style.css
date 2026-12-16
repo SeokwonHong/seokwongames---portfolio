@@ -700,7 +700,7 @@ nav a.active {
 
 @media (min-width: 1480px) {
   .project-section:has(> #media, > #festivals) {
-    margin-inline: clamp(-360px, calc(500px - 50vw), -260px);
+    margin-inline: clamp(-430px, calc(500px - 50vw), -260px);
   }
 }
 
