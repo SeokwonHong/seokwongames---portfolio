@@ -30,9 +30,10 @@
 
     <article class="project-card">
       <a href="Projects/HYDRA.html">
-        <video autoplay muted loop playsinline>
-          <source src="videos/HYDRA_video.mp4" type="video/mp4">
-          Your browser does not support video.
+        <video muted loop playsinline preload="none"
+              poster="videos/_previews/hydra.webp"
+              data-src="videos/_previews/hydra.mp4"
+              aria-label="HYDRA gameplay">
         </video>
       </a>
     <div class="project-title-row">
@@ -51,9 +52,11 @@
     </article>
     <article class="project-card">
       <a href="Projects/Microverse.html">
-          <video autoplay muted loop playsinline>
-            <source src="videos/MICROVERSE_video.mp4" type="video/mp4">
-          </video>
+      <video muted loop playsinline preload="none"
+            poster="videos/_previews/microverse.webp"
+            data-src="videos/_previews/microverse.mp4"
+            aria-label="MICROVERSE gameplay">
+      </video>
       </a>
       <h2>MICROVERSE</h2>
       <p>2025</p>
@@ -77,8 +80,10 @@
     
     <article class="project-card">
       <a href="Projects/Node-CUT.html">
-          <video autoplay muted loop playsinline>
-            <source src="videos/Node-CUT_video.mp4" type="video/mp4">
+          <video muted loop playsinline preload="none"
+                poster="videos/_previews/nodecut.webp"
+                data-src="videos/_previews/nodecut.mp4"
+                aria-label="Node-CUT gameplay">
           </video>
        </a>
       <h2>Node-CUT</h2>
@@ -90,8 +95,10 @@
 
     <article class="project-card">
       <a href="Projects/MorseCode.html">
-          <video autoplay muted loop playsinline>
-            <source src="videos/Morse code_video.mp4" type="video/mp4">
+          <video muted loop playsinline preload="none"
+                poster="videos/_previews/morse.webp"
+                data-src="videos/_previews/morse.mp4"
+                aria-label="Morse Code gameplay">
           </video>
       </a>
       <h2>Morse code</h2>
@@ -103,9 +110,10 @@
 
    <article class="project-card">
   <a href="Projects/ArtandDesign.html">
-    <video autoplay muted loop playsinline>
-      <source src="videos/swimmingParticle.mp4"
-              type="video/mp4">
+    <video muted loop playsinline preload="none"
+          poster="videos/_previews/swimmer.webp"
+          data-src="videos/_previews/swimmer.mp4"
+          aria-label="Particle Swimmer">
     </video>
   </a>
 
@@ -157,6 +165,60 @@
   });
 </script>
 
+
+<script>
+  const projectVideos = document.querySelectorAll(
+    ".project-card video[data-src]"
+  );
+
+  function loadVideo(video) {
+    if (video.hasAttribute("src")) return;
+
+    video.muted = true;
+    video.preload = "auto";
+    video.src = video.dataset.src;
+    video.load();
+  }
+
+  // Prepare videos before they enter the screen
+  const loadObserver = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          loadVideo(entry.target);
+          loadObserver.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      rootMargin: "200px 0px"
+    }
+  );
+
+  // Play visible videos and pause hidden ones
+  const playObserver = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        const video = entry.target;
+
+        if (entry.isIntersecting) {
+          loadVideo(video);
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    },
+    {
+      threshold: 0
+    }
+  );
+
+  projectVideos.forEach(video => {
+    loadObserver.observe(video);
+    playObserver.observe(video);
+  });
+</script>
 </body>
 
 </html>
