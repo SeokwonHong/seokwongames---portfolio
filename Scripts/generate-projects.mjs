@@ -12,7 +12,6 @@ const output = join(root, "_previews");
 
 await mkdir(output, { recursive: true });
 
-// Project videos
 const projects = [
   ["HYDRA_video.mp4", "hydra"],
   ["MICROVERSE_video.mp4", "microverse"],
@@ -21,51 +20,33 @@ const projects = [
   ["swimmingParticle.mp4", "swimmer"]
 ];
 
-// Quality settings
-const width = 1280;
-const quality = 21;
-const duration = 10;
-const start = 0;
-
 for (const [filename, name] of projects) {
 
   const input = join(root, filename);
-
   const video = join(output, `${name}.mp4`);
   const poster = join(output, `${name}.webp`);
 
-  const scale = `scale=${width}:-2:flags=lanczos`;
-
-  const filter = name === "microverse"
-    ? `fps=25,${scale}`
-    : scale;
-
-  // Generate WebP poster
+  // High-quality WebP thumbnail
   execFileSync(ffmpeg, [
     "-y",
     "-v", "error",
     "-ss", "2",
     "-i", input,
     "-frames:v", "1",
-    "-vf", scale,
+    "-vf", "scale=1280:-2:flags=lanczos",
     "-c:v", "libwebp",
-    "-quality", "84",
+    "-quality", "90",
     poster
   ], { windowsHide: true });
 
-  // Generate optimised video
+  // Preserve original video quality and duration
   execFileSync(ffmpeg, [
     "-y",
     "-v", "error",
-    "-ss", String(start),
     "-i", input,
-    "-t", String(duration),
+    "-map", "0:v:0",
+    "-c:v", "copy",
     "-an",
-    "-vf", filter,
-    "-c:v", "libx264",
-    "-preset", "slow",
-    "-crf", String(quality),
-    "-pix_fmt", "yuv420p",
     "-movflags", "+faststart",
     video
   ], { windowsHide: true });
