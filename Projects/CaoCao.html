@@ -16,6 +16,32 @@
 
   <!-- Sticky contents panel -->
   <script src="../JS/contents.js" defer></script>
+
+  <style>
+  .painting-process {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 800px;
+    margin: 35px auto;
+  }
+
+  .painting-process img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 7 / 10;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  @media (max-width: 600px) {
+    .painting-process {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+  }
+</style>
+
 </head>
 
 <body>
@@ -65,7 +91,7 @@
 
 <figure class="project-figure">
   <img class="project-diagram"
-       src="../images/jojo.webp"
+       src="../images/caocao/jojo.webp"
        alt="Oil portrait of Cao Cao"
        style="width: 85%; max-width: 600px;">
 </figure>
@@ -85,7 +111,7 @@
   <!-- Original illustration -->
   <figure style="margin: 0;">
 
-    <img src="../images/threekingdoms3.png"
+    <img src="../images/caocao/threekingdoms3.png"
          alt="Historical illustration of Cao Cao"
          loading="lazy"
          style="width: 100%;
@@ -105,7 +131,7 @@
   <!-- Oil painting -->
   <figure style="margin: 0;">
 
-    <img src="../images/jojo.webp"
+    <img src="../images/caocao/jojo.webp"
          alt="Oil painting of Cao Cao by Seokwon Hong"
          loading="lazy"
          style="width: 100%;
@@ -124,55 +150,7 @@
 
 </div>
 
-<!-- Sun Quan and Liu Bei -->
 
-<div style="display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            max-width: 550px;
-            margin: 40px auto;">
-
-  <!-- Sun Quan -->
-  <figure style="margin: 0;">
-
-    <img src="../images/threekingdoms1.png"
-         alt="Historical illustration of Sun Quan"
-         loading="lazy"
-         style="width: 100%;
-                height: auto;
-                border-radius: 8px;
-                display: block;">
-
-    <figcaption style="text-align: center;
-                       font-size: 14px;
-                       color: #666;
-                       margin-top: 12px;">
-      Sun Quan (孫權)
-    </figcaption>
-
-  </figure>
-
-  <!-- Liu Bei -->
-  <figure style="margin: 0;">
-
-    <img src="../images/threekingdoms2.png"
-         alt="Historical illustration of Liu Bei"
-         loading="lazy"
-         style="width: 100%;
-                height: auto;
-                border-radius: 8px;
-                display: block;">
-
-    <figcaption style="text-align: center;
-                       font-size: 14px;
-                       color: #666;
-                       margin-top: 12px;">
-      Liu Bei (劉備)
-    </figcaption>
-
-  </figure>
-
-</div>
 
  
 
@@ -238,6 +216,114 @@
 
 </section>
 
+
+<!-- Painting Process -->
+
+<section class="project-section">
+
+  <h2>Painting Process</h2>
+
+  <div class="painting-process">
+
+    <img src="../images/caocao/caopaint1.png"
+         alt="Stage 1 – Initial sketch"
+         loading="lazy">
+
+    <img src="../images/caocao/caopaint2.png"
+         alt="Stage 2 – Establishing tonal values"
+         loading="lazy">
+
+    <img src="../images/caocao/caopaint3.png"
+         alt="Stage 3 – Developing colour and contrast"
+         loading="lazy">
+
+    <img src="../images/caocao/caopaint4.png"
+         alt="Stage 4 – Developing facial details"
+         loading="lazy">
+
+    <img src="../images/caocao/caopaint5.png"
+         alt="Stage 5 – Refining colours and clothing"
+         loading="lazy">
+
+    <img src="../images/caocao/jojo.webp"
+         alt="Completed oil painting of Cao Cao"
+         loading="lazy">
+
+  </div>
+
+</section>
+
+
+<!-- Future Work -->
+
+<section class="project-section">
+
+  <h2>Future Work</h2>
+
+  <p>
+    The portrait of Cao Cao is the first in a series of
+    three oil paintings for my father's books. I plan to
+    paint Sun Quan (孫權) and Liu Bei (劉備), the other
+    two prominent figures associated with the Three
+    Kingdoms period, for the covers of his subsequent books.
+  </p>
+
+  <!-- Sun Quan and Liu Bei -->
+
+<div style="display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            max-width: 550px;
+            margin: 40px auto;">
+
+  <!-- Sun Quan -->
+  <figure style="margin: 0;">
+
+    <img src="../images/caocao/threekingdoms1.png"
+         alt="Historical illustration of Sun Quan"
+         loading="lazy"
+         style="width: 100%;
+                height: auto;
+                border-radius: 8px;
+                display: block;">
+
+    <figcaption style="text-align: center;
+                       font-size: 14px;
+                       color: #666;
+                       margin-top: 12px;">
+      Sun Quan (孫權)
+    </figcaption>
+
+  </figure>
+
+  <!-- Liu Bei -->
+  <figure style="margin: 0;">
+
+    <img src="../images/caocao/threekingdoms2.png"
+         alt="Historical illustration of Liu Bei"
+         loading="lazy"
+         style="width: 100%;
+                height: auto;
+                border-radius: 8px;
+                display: block;">
+
+    <figcaption style="text-align: center;
+                       font-size: 14px;
+                       color: #666;
+                       margin-top: 12px;">
+      Liu Bei (劉備)
+    </figcaption>
+
+  </figure>
+
+</div>
+
+  <p>
+    As with Cao Cao, I intend to use the illustrations
+    from <em>Sancai Tuhui</em> as historical references.
+  </p>
+
+</section>
 
   </main>
 
