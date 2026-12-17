@@ -1,32 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Art & Design</title>
-  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <title>Art &amp; Design | Seokwon Hong</title>
 
+  <meta name="description"
+    content="Selected works in computational art, painting, illustration and visual research.">
+
+  <link rel="icon" href="../images/favicon.png">
   <link rel="stylesheet" href="../CSS/style.css">
 
-  <!--Sticky contents panel-->
+  <!-- Sticky contents panel -->
   <script src="../JS/contents.js" defer></script>
 </head>
 
+<body>
+
+  <header>
+    <nav>
+      <a href="../index.html">MAIN</a>
+      <a href="../PROJECTS.html">PROJECTS</a>
+      <a href="../ABOUT.html">ABOUT</a>
+    </nav>
+  </header>
 
 
+  <!-- Title and description -->
+
+  <div class="project-title-panel">
+
+    <h1 id="title">Art &amp; Design</h1>
+
+    <p style="font-size: 20px; color: #666; margin-top: 12px;">
+      Selected works in computational art, painting,
+      illustration and visual research.
+    </p>
+
+  </div>
 
 
+  <!-- Artworks -->
+
+  <main class="project-page" aria-labelledby="title">
 
 
+    <!-- Particle Swimmer -->
+
+<section class="project-section" style="margin-bottom: 100px;">
+
+  <h2>Particle Swimmer</h2>
+
+  <p style="font-size: 14px; color: #777; margin-bottom: 30px;">
+    2026 &nbsp; / &nbsp; Computational Art
+    &nbsp; / &nbsp; JavaScript, WebGPU
+  </p>
+
+  <video class="project-video"
+         autoplay muted loop playsinline controls
+         poster="../videos/_previews/swimmer.webp"
+         style="width: 100%; max-width: 900px;">
+
+    <source src="../videos/swimmingParticle.mp4"
+            type="video/mp4">
+
+  </video>
+
+  <p>
+    Particle Swimmer is a computational artwork exploring
+    the representation of human movement through thousands
+    of individual particles.
+  </p>
+
+</section>
 
 
+<!-- Portrait of Cao Cao -->
+
+<section class="project-section" style="margin-bottom: 100px;">
+
+  <h2>Portrait of Cao Cao</h2>
+
+  <p style="font-size: 14px; color: #777; margin-bottom: 30px;">
+    2025 &nbsp; / &nbsp; Oil Painting
+    &nbsp; / &nbsp; Book Cover Illustration
+  </p>
+
+  <figure class="project-figure">
+
+    <img class="project-diagram"
+         src="../images/jojo.webp"
+         alt="Oil portrait of Cao Cao"
+         loading="lazy"
+         style="width: 75%; max-width: 550px;">
+
+  </figure>
+
+  <p>
+    I created this oil painting for the cover of my
+    father's book. The portrait was based on a historical
+    illustration of Cao Cao (曹操).
+  </p>
+
+  <p>
+    As the original illustration was monochromatic,
+    I had to interpret the colours of his clothing,
+    the material of the fabric and the lighting
+    across his face.
+  </p>
+
+</section>
+
+
+  </main>
 
 
   <footer>
     <p>© 2026 Seokwon Hong</p>
   </footer>
+
+
+  <!-- Transition animation -->
 
   <script>
     window.addEventListener("DOMContentLoaded", () => {
@@ -34,5 +130,5 @@
     });
   </script>
 
-
+</body>
 </html>
