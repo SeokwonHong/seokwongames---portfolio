@@ -15,9 +15,24 @@
 
   <!-- Sticky contents panel -->
   <script src="../JS/contents.js" defer></script>
+
+  <style>
+  .project-details {
+    margin-bottom: 0;
+  }
+
+  .project-page {
+    padding-top: 0;
+  }
+
+  .article-contents {
+    margin-top: 0;
+  }
+</style>
+
 </head>
 
-<body>
+<body data-swimming-page>
 
   <header>
     <nav>
@@ -73,24 +88,49 @@
   </div>
 
 
-  <!-- Article -->
-
-  <main class="project-page" aria-labelledby="title">
 
 
     <!-- Main animation -->
 
-    <video class="project-video"
-           autoplay muted loop playsinline controls
-           poster="../videos/_previews/swimmer.webp"
-           style="width: 100%; max-width: 900px;">
+    <!-- Interactive Particle Swimmer -->
 
-      <source src="../videos/swimmingParticle.mp4"
-              type="video/mp4">
+    <!-- Interactive Particle Swimmer -->
 
-    </video>
+    <div id="swimmer-panel"
+        style="position: relative;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                overflow: hidden;">
+
+    <canvas id="gpuCanvas"
+            width="600"
+            height="250">
+    </canvas>
+
+    <canvas id="textPreview"
+            width="2200"
+            height="900"
+            hidden>
+    </canvas>
+
+    </div>
+
+    <script>
+    function resizeSwimmerPanel() {
+        const header = document.querySelector("header");
+        const panel = document.getElementById("swimmer-panel");
+
+        panel.style.height =
+        `calc(100dvh - ${header.getBoundingClientRect().height}px)`;
+    }
+
+    resizeSwimmerPanel();
+    window.addEventListener("resize", resizeSwimmerPanel);
+    </script>
 
 
+    <main class="project-page" aria-labelledby="title">
     <!-- Introduction -->
 
     <section class="project-section">
@@ -181,6 +221,7 @@
       document.body.classList.add("page-loaded");
     });
   </script>
-
+  
+<script type="module" src="../JS/main.js"></script>
 </body>
 </html>
