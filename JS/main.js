@@ -32,7 +32,7 @@ async function main()
     const size = Number(canvas.dataset.particleSize);
 
     const particleCount = Number.isSafeInteger(count) && count > 0 ? count : defaultCount;
-    const particleDiameter = Number.isFinite(size) && size > 0 ? size : 10;
+    let particleDiameter = Number.isFinite(size) && size > 0 ? size : 10;
     const mouseRadiusPx = 130;
     const slider = document.getElementById("particleSlider");
     const particleValue = document.getElementById("particleValue");
@@ -55,18 +55,40 @@ async function main()
         usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
     }) : null;
 
-    function resizeCanvas() {
-        const width = Math.max(1, canvas.clientWidth);
-        const height = Math.max(1, canvas.clientHeight);
-        canvas.width = width;
-        canvas.height = height;
-
+        function updateParticleSize() {
         if (particleSizeBuffer) {
-            device.queue.writeBuffer(particleSizeBuffer, 0, new Float32Array([
-                particleDiameter / width,
-                particleDiameter / height,
-            ]));
+            device.queue.writeBuffer(
+                particleSizeBuffer,
+                0,
+                new Float32Array([
+                    particleDiameter / canvas.width,
+                    particleDiameter / canvas.height,
+                ])
+            );
         }
+    }
+
+    function resizeCanvas() {
+        canvas.width = Math.max(1, canvas.clientWidth);
+        canvas.height = Math.max(1, canvas.clientHeight);
+
+        updateParticleSize();
+    }
+
+    // Particle size slider
+
+    const sizeSlider = document.getElementById("particleSizeSlider");
+    const sizeValue = document.getElementById("particleSizeValue");
+
+    if (sizeSlider) {
+        const updateSize = () => {
+            particleDiameter = sizeSlider.valueAsNumber;
+            sizeValue.value = particleDiameter;
+            updateParticleSize();
+        };
+
+        sizeSlider.addEventListener("input", updateSize);
+        updateSize();
     }
     const swimmingPage = document.body.hasAttribute("data-swimming-page");
     const savedParticleCount = 3500;
@@ -110,7 +132,7 @@ async function main()
 
         deltaTime = Math.min(deltaTime, 0.033);
 
-        renderer.render(deltaTime, visibleCount);
+        renderer.render(deltaTime, visibleCount, particleDiameter);
 
         requestAnimationFrame(update);
     }

@@ -94,7 +94,6 @@
 
     <!-- Interactive Particle Swimmer -->
 
-    <!-- Interactive Particle Swimmer -->
 
     <div id="swimmer-panel"
         style="position: relative;
@@ -118,15 +117,22 @@
 
     </div>
 
-        <div style="display: flex;
+  
+    <!-- Particle Controls -->
+
+    <div style="display: grid;
+                grid-template-columns: 55px minmax(0, 500px) 45px;
                 align-items: center;
                 justify-content: center;
-                gap: 16px;
+                gap: 18px 16px;
                 margin: 15px auto 40px;
+                padding: 0 20px;
                 font-size: 14px;
                 font-weight: 600;">
 
-    <label for="particleSlider">1</label>
+    <!-- Particle Count -->
+
+    <label for="particleSlider">Count</label>
 
     <input type="range"
             id="particleSlider"
@@ -134,14 +140,31 @@
             max="3500"
             value="3000"
             step="1"
-            style="width: min(500px, 65vw);
-                transform: scaleY(1.3);
-                accent-color: #333;
-                cursor: pointer;">
+            style="width: 100%;
+                    transform: scaleY(1.3);
+                    accent-color: #333;
+                    cursor: pointer;">
 
     <output id="particleValue"
-            for="particleSlider"
-            style="width: 40px;">3500</output>
+            for="particleSlider">3000</output>
+
+    <!-- Particle Size -->
+
+    <label for="particleSizeSlider">Size</label>
+
+    <input type="range"
+            id="particleSizeSlider"
+            min="1"
+            max="13"
+            value="10"
+            step="1"
+            style="width: 100%;
+                    transform: scaleY(1.3);
+                    accent-color: #333;
+                    cursor: pointer;">
+
+    <output id="particleSizeValue"
+            for="particleSizeSlider">10</output>
 
     </div>
 
@@ -281,6 +304,16 @@
     and observe how their perception of the swimmer
     changes.
     </p>
+
+    </section>
+
+    <!-- Reflection -->
+
+    <section class="project-section">
+
+      <h2>Gunnar Johansson (1973) - Biological Motion</h2>
+
+      <!-- Add reflection here -->
 
     </section>
 

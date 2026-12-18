@@ -1,4 +1,4 @@
-export function createCanvas2DRenderer(canvas, input, particles, targets, diameter,mouseRadiusPx) {
+export function createCanvas2DRenderer(canvas, input, particles, targets, defaultDiameter, mouseRadiusPx) {
     const context = canvas.getContext("2d");
     if (!context) throw new Error("Could not create Canvas 2D context");
 
