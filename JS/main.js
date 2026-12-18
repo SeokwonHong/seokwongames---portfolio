@@ -34,6 +34,20 @@ async function main()
     const particleCount = Number.isSafeInteger(count) && count > 0 ? count : defaultCount;
     const particleDiameter = Number.isFinite(size) && size > 0 ? size : 10;
     const mouseRadiusPx = 130;
+    const slider = document.getElementById("particleSlider");
+    const particleValue = document.getElementById("particleValue");
+
+    let visibleCount = particleCount;
+
+    if (slider) {
+        const updateCount = () => {
+            visibleCount = Math.min(slider.valueAsNumber, particleCount);
+            particleValue.value = visibleCount;
+        };
+
+        slider.addEventListener("input", updateCount);
+        updateCount();
+    }
 
     const canvasFormat = gpuContext ? navigator.gpu.getPreferredCanvasFormat() : null;
     const particleSizeBuffer = gpuContext ? device.createBuffer({
@@ -96,7 +110,7 @@ async function main()
 
         deltaTime = Math.min(deltaTime, 0.033);
 
-        renderer.render(deltaTime);
+        renderer.render(deltaTime, visibleCount);
 
         requestAnimationFrame(update);
     }
@@ -273,7 +287,7 @@ const computeBindGroup = device.createBindGroup({
 
         renderPass.setPipeline(particleRendererPipeline);
         renderPass.setBindGroup(0, particleBindGroup);
-        renderPass.draw(4, particleCount);
+        renderPass.draw(4, visibleCount);
         renderPass.end();
         device.queue.submit([encoder.finish()]);
     }
@@ -541,7 +555,9 @@ async function playSwimming() {
             const localPose = pose < firstChunkPoses ? pose : pose - firstChunkPoses;
 
             points = Array.from({ length: particleCount }, (_, i) => {
-                const id = Math.floor(i * savedParticleCount / particleCount);
+                const id = slider
+                    ? (i * 2161) % savedParticleCount
+                    : Math.floor(i * savedParticleCount / particleCount);
                 const offset = (localPose * savedParticleCount + id) * 4;
                 return [
                     chunk.getUint16(offset, true),

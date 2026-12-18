@@ -2,7 +2,7 @@ export function createCanvas2DRenderer(canvas, input, particles, targets, diamet
     const context = canvas.getContext("2d");
     if (!context) throw new Error("Could not create Canvas 2D context");
 
-    return function render(deltaTime) {
+    return function render(deltaTime, visibleCount = particles.length / 4) {
         const { width, height } = canvas;
         const aspect = width / height;
         const radius = diameter / 2;
@@ -52,6 +52,7 @@ export function createCanvas2DRenderer(canvas, input, particles, targets, diamet
             particles[i + 3] = vy;
 
             const px = (x + 1) * width / 2;
+            if (i >= visibleCount * 4) continue;    
             const py = (1 - y) * height / 2;
             context.moveTo(px + radius, py);
             context.arc(px, py, radius, 0, 2 * Math.PI);
