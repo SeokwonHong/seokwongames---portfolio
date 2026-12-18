@@ -347,6 +347,12 @@ nav a.active {
   line-height: 1.15;
 }
 
+.project-title-panel > p {
+  font-size: 20px;
+  color: #666;
+  margin-top: 12px;
+}
+
 
 /* project inner pages*/
 
