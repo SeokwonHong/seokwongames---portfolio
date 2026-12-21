@@ -18,13 +18,28 @@
   <script src="../JS/contents.js" defer></script>
 
   <style>
-  .painting-process {
+ .painting-process {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
     max-width: 800px;
     margin: 35px auto;
-  }
+}
+
+#face-lightbox[open] {
+    display: grid;
+    place-items: center;
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: 85dvh;
+}
+
+#face-enlarged {
+    display: block;
+    margin: auto;
+    object-fit: contain;
+}
 
   .painting-process img {
     display: block;
@@ -101,7 +116,7 @@
 
 <!-- Portrait comparison -->
 
-<div style="display: grid;
+<div id="history-gallery" style="display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px;
             max-width: 550px;
@@ -186,7 +201,7 @@
 
 <figure class="project-figure">
 
-  <div style="display: grid;
+  <div id="face-gallery" style="display: grid;
               grid-template-columns: repeat(5, minmax(0, 1fr));
               gap: 12px;
               max-width: 1000px;
@@ -321,7 +336,7 @@
 
   <!-- Sun Quan and Liu Bei -->
 
-<div style="display: grid;
+<div id="future-gallery" style="display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px;
             max-width: 550px;
@@ -391,6 +406,89 @@
       document.body.classList.add("page-loaded");
     });
   </script>
+
+<!-- Facial Features Lightbox -->
+
+<dialog id="face-lightbox" class="media-lightbox"
+        style="width: fit-content;
+               aspect-ratio: auto;
+               background: transparent;">
+
+    <img id="face-enlarged"
+         alt=""
+         style="height: 85dvh;
+                max-width: 90vw;
+                object-fit: contain;
+                border-radius: 8px;">
+
+    <div class="lightbox-toolbar" style="inset: 0 4%;">
+        <button type="button" id="face-prev"
+                aria-label="Previous image">‹</button>
+        <button type="button" id="face-next"
+                aria-label="Next image">›</button>
+    </div>
+
+</dialog>
+
+<script>
+{
+    let images = [];
+    const dialog = document.getElementById("face-lightbox");
+    const enlarged = document.getElementById("face-enlarged");
+
+    let current = 0;
+
+    function showImage(index) {
+        current = (index + images.length) % images.length;
+        enlarged.src = images[current].src;
+        enlarged.alt = images[current].alt;
+
+        if (!dialog.open) dialog.showModal();
+    }
+
+        document.querySelectorAll(
+        "#face-gallery, #history-gallery, .painting-process, #future-gallery"
+    ).forEach(gallery => {
+
+        const galleryImages = gallery.querySelectorAll("img");
+
+        galleryImages.forEach((img, index) => {
+            img.style.cursor = "zoom-in";
+            img.tabIndex = 0;
+            img.setAttribute("role", "button");
+
+            function openImage() {
+                images = galleryImages;
+                showImage(index);
+            }
+
+            img.onclick = openImage;
+
+            img.onkeydown = (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openImage();
+                }
+            };
+        });
+    });
+
+    document.getElementById("face-prev").onclick =
+        () => showImage(current - 1);
+
+    document.getElementById("face-next").onclick =
+        () => showImage(current + 1);
+
+    dialog.onclick = (event) => {
+        if (event.target === dialog) dialog.close();
+    };
+
+    dialog.onkeydown = (event) => {
+        if (event.key === "ArrowLeft") showImage(current - 1);
+        if (event.key === "ArrowRight") showImage(current + 1);
+    };
+}
+</script>
 
 </body>
 </html>

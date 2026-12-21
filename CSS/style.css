@@ -445,7 +445,10 @@ nav a.active {
   cursor: pointer;
 }
 
-
+#face-gallery {
+    align-items: center;
+    justify-items: center;
+}
 
 /*contents*/
 .article-layout {
