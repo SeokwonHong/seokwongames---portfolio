@@ -480,64 +480,63 @@
 
 </dialog>
 
-<script>
+<script type="module">
 {
-    const sheets = Array.from({ length: 13 }, (_, i) => i + 1);
+    const folder = "../images/Gargoyles/Sheets/";
+
+    const response = await fetch(folder + "gallery.json");
+    const sheets = await response.json();
 
     const gallery = document.getElementById("sheet-gallery");
     const counter = document.getElementById("sheet-counter");
     const dialog = document.getElementById("sheet-lightbox");
     const enlarged = document.getElementById("sheet-enlarged");
 
-    const perPage = 1;
-    const totalPages = Math.ceil(sheets.length / perPage);
-
     let page = 0;
     let current = 0;
 
-    function imagePath(number) {
-        const n = String(number).padStart(2, "0");
-        return `../images/Gargoyles/Sheets/Contact Sheet ${n}.png`;
+    const img = document.createElement("img");
+    img.decoding = "async";
+    gallery.appendChild(img);
+
+    function preloadNext(index) {
+        const next = (index + 1) % sheets.length;
+        const preview = new Image();
+
+        preview.fetchPriority = "low";
+        preview.src = folder + sheets[next].preview;
     }
 
     function renderGallery() {
-        gallery.replaceChildren();
+        img.onload = () => preloadNext(page);
 
-        const start = page * perPage;
+        img.src = folder + sheets[page].preview;
+        img.alt = sheets[page].title;
 
-        sheets.slice(start, start + perPage)
-            .forEach((number, index) => {
-
-                const img = document.createElement("img");
-
-                img.src = imagePath(number);
-                img.alt = `Contact Sheet ${number}`;
-                img.loading = "lazy";
-
-                img.onclick = () => showImage(start + index);
-
-                gallery.appendChild(img);
-            });
-
-        counter.textContent = `${page + 1} / ${totalPages}`;
+        counter.textContent =
+            `${page + 1} / ${sheets.length}`;
     }
 
     function showImage(index) {
         current = (index + sheets.length) % sheets.length;
 
-        enlarged.src = imagePath(sheets[current]);
-        enlarged.alt = `Contact Sheet ${sheets[current]}`;
+        enlarged.src = folder + sheets[current].preview;
+        enlarged.alt = sheets[current].title;
 
         if (!dialog.open) dialog.showModal();
+
+        preloadNext(current);
     }
 
+    img.onclick = () => showImage(page);
+
     document.getElementById("sheet-prev").onclick = () => {
-        page = (page - 1 + totalPages) % totalPages;
+        page = (page - 1 + sheets.length) % sheets.length;
         renderGallery();
     };
 
     document.getElementById("sheet-next").onclick = () => {
-        page = (page + 1) % totalPages;
+        page = (page + 1) % sheets.length;
         renderGallery();
     };
 

@@ -107,10 +107,23 @@ async function generate(folder) {
   console.log(`${folder}: ${items.length} items prepared`);
 }
 
-await mkdir(root, { recursive: true });
+if (process.argv.includes("--sheets")) {
 
-for (const project of await readdir(root, { withFileTypes: true })) {
-  if (project.isDirectory() && project.name !== "_generated") {
-    await generate(join(root, project.name));
+  const sheetsFolder = fileURLToPath(
+    new URL("../images/Gargoyles/Sheets/", import.meta.url)
+  );
+
+  await generate(sheetsFolder);
+
+} else {
+
+  await mkdir(root, { recursive: true });
+
+  for (const project of await readdir(root, {
+    withFileTypes: true
+  })) {
+    if (project.isDirectory() && project.name !== "_generated") {
+      await generate(join(root, project.name));
+    }
   }
 }
