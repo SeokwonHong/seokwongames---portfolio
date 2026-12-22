@@ -449,7 +449,77 @@ nav a.active {
     align-items: center;
     justify-items: center;
 }
+#sheet-gallery {
+    width: 100%;
+    min-width: 0;
+}
 
+#sheet-gallery img {
+    width: 100%;
+    height: 85dvh;
+    object-fit: contain;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+.sheet-controls {
+    display: grid;
+    grid-template-columns: 50px minmax(0, 1fr) 50px;
+    align-items: center;
+    gap: 15px;
+    max-width: 940px;
+    margin: 35px auto 15px;
+}
+
+.sheet-controls button {
+    border: none;
+    background: transparent;
+    font-size: 48px;
+    cursor: pointer;
+    color: #333;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.sheet-controls button:hover {
+    color: #aaa;
+}
+
+#sheet-counter {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 600px) {
+    .sheet-controls {
+        grid-template-columns: 30px minmax(0, 1fr) 30px;
+        gap: 5px;
+    }
+
+    #sheet-gallery img {
+        height: auto;
+    }
+}
+#sheet-lightbox {
+    border: none;
+    padding: 0;
+    background: transparent;
+    margin: auto;
+    overflow: visible;
+}
+
+#sheet-lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+#sheet-enlarged {
+    height: 85dvh;
+    max-width: 90vw;
+    object-fit: contain;
+    border-radius: 8px;
+}
 /*contents*/
 .article-layout {
   display: grid;

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Gargoyles and Grotesques | Seokwon Hong</title>
+
+  <meta name="description"
+        content="Primary research into gargoyles and grotesques
+                 through photography and observational drawing.">
+
+  <link rel="icon" href="../images/favicon.png">
+  <link rel="stylesheet" href="../CSS/style.css">
+
+  <!-- Sticky contents panel -->
+  <script src="../JS/contents.js" defer></script>
+
+  <style>
+
+    .research-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin: 35px auto;
+    }
+
+    .research-gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .research-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="../index.html">MAIN</a>
+      <a href="../PROJECTS.html">PROJECTS</a>
+      <a href="../ABOUT.html">ABOUT</a>
+    </nav>
+  </header>
+
+
+  <!-- Title -->
+
+  <div class="project-title-panel">
+
+    <h1 id="title">Gargoyles and Grotesques</h1>
+
+    <p>
+      Primary research through photography
+      and observational drawing.
+    </p>
+
+  </div>
+
+
+  <!-- Project details -->
+
+  <div class="project-details">
+
+    <div class="detail-item">
+      <div class="detail-heading">Year</div>
+      <div class="detail-content">2021</div>
+    </div>
+
+    <div class="detail-item">
+      <div class="detail-heading">Medium</div>
+      <div class="detail-content">
+        Photography<br>
+        Illustration
+      </div>
+    </div>
+
+    <div class="detail-item">
+      <div class="detail-heading">Research Method</div>
+      <div class="detail-content">
+        Field Research<br>
+        Direct Observation<br>
+        Visual Analysis
+      </div>
+    </div>
+
+  </div>
+
+
+  <main class="project-page" aria-labelledby="title">
+
+    <!-- Introduction -->
+
+    <section class="project-section">
+
+      <h2>Introduction</h2>
+
+      <p>
+        What makes an imaginary creature believable?
+      </p>
+
+      <p>
+        This project explores the forms of gargoyles
+        and grotesques through my own photographs
+        and observational drawings.
+      </p>
+
+    </section>
+
+
+    <!-- Field Research -->
+
+    <section class="project-section">
+
+      <h2>Field Research</h2>
+
+      <p>
+        <!-- Describe where you visited and why. -->
+      </p>
+
+      <!-- Contact Sheet Gallery -->
+
+        <div class="sheet-controls">
+
+        <button id="sheet-prev" aria-label="Previous sheet">‹</button>
+
+        <div id="sheet-gallery"></div>
+
+        <button id="sheet-next" aria-label="Next sheet">›</button>
+
+    </div>
+
+    <div id="sheet-counter"></div>
+
+    </section>
+
+
+    <!-- Observational Drawings -->
+
+    <section class="project-section">
+
+      <h2>Observational Drawings</h2>
+
+      <p>
+        <!-- Explain your drawing process and observations. -->
+      </p>
+
+        <div style="display: flex;
+                flex-direction: column;
+                gap: 35px;
+                max-width: 940px;
+                margin: 35px auto;">
+
+        <img src="../images/Gargoyles/GargoylesPanel.webp"
+            alt="Observational drawing 1"
+            loading="lazy"
+            style="width: 100%; border-radius: 8px;">
+
+        <img src="../images/Gargoyles/Gargoyles Drawing2.png"
+            alt="Observational drawing 2"
+            loading="lazy"
+            style="width: 100%; border-radius: 8px;">
+
+        <img src="../images/Gargoyles/Gargoyles Drawing3.png"
+            alt="Observational drawing 3"
+            loading="lazy"
+            style="width: 100%; border-radius: 8px;">
+
+    </div>
+
+    </section>
+
+
+  </main>
+
+
+  <footer>
+    <p>© 2026 Seokwon Hong</p>
+  </footer>
+
+
+  <!-- Transition animation -->
+
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      document.body.classList.add("page-loaded");
+    });
+  </script>
+<!-- Contact Sheet Lightbox -->
+
+<dialog id="sheet-lightbox">
+
+    <img id="sheet-enlarged" alt="Enlarged contact sheet">
+
+    <div class="lightbox-toolbar" style="inset: 0 4%;">
+        <button id="image-prev" aria-label="Previous image">‹</button>
+        <button id="image-next" aria-label="Next image">›</button>
+    </div>
+
+</dialog>
+
+<script>
+{
+    const sheets = Array.from({ length: 13 }, (_, i) => i + 1);
+
+    const gallery = document.getElementById("sheet-gallery");
+    const counter = document.getElementById("sheet-counter");
+    const dialog = document.getElementById("sheet-lightbox");
+    const enlarged = document.getElementById("sheet-enlarged");
+
+    const perPage = 1;
+    const totalPages = Math.ceil(sheets.length / perPage);
+
+    let page = 0;
+    let current = 0;
+
+    function imagePath(number) {
+        const n = String(number).padStart(2, "0");
+        return `../images/Gargoyles/Sheets/Contact Sheet ${n}.png`;
+    }
+
+    function renderGallery() {
+        gallery.replaceChildren();
+
+        const start = page * perPage;
+
+        sheets.slice(start, start + perPage)
+            .forEach((number, index) => {
+
+                const img = document.createElement("img");
+
+                img.src = imagePath(number);
+                img.alt = `Contact Sheet ${number}`;
+                img.loading = "lazy";
+
+                img.onclick = () => showImage(start + index);
+
+                gallery.appendChild(img);
+            });
+
+        counter.textContent = `${page + 1} / ${totalPages}`;
+    }
+
+    function showImage(index) {
+        current = (index + sheets.length) % sheets.length;
+
+        enlarged.src = imagePath(sheets[current]);
+        enlarged.alt = `Contact Sheet ${sheets[current]}`;
+
+        if (!dialog.open) dialog.showModal();
+    }
+
+    document.getElementById("sheet-prev").onclick = () => {
+        page = (page - 1 + totalPages) % totalPages;
+        renderGallery();
+    };
+
+    document.getElementById("sheet-next").onclick = () => {
+        page = (page + 1) % totalPages;
+        renderGallery();
+    };
+
+    document.getElementById("image-prev").onclick =
+        () => showImage(current - 1);
+
+    document.getElementById("image-next").onclick =
+        () => showImage(current + 1);
+
+    dialog.onclick = (event) => {
+        if (event.target === dialog) dialog.close();
+    };
+
+    dialog.onkeydown = (event) => {
+        if (event.key === "ArrowLeft") showImage(current - 1);
+        if (event.key === "ArrowRight") showImage(current + 1);
+    };
+
+    renderGallery();
+}
+</script>
+</body>
+
+</html>
