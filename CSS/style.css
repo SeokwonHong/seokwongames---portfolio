@@ -421,7 +421,7 @@ nav a.active {
 /* project inner pages - figure */
 .project-figure {
   margin: 40px auto;
-  text-align: centre;
+  text-align: center;
 }
 
 .project-diagram {
@@ -433,11 +433,12 @@ nav a.active {
   border-radius: 6px;
 }
 
-.project-figure figcaption {
-  margin-top: 10px;
-  font-size: 1.1rem;
-  line-height: 1.5;
-  text-align: center;
+.project-page figcaption {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555;
+    text-align: center;
 }
 
 /*cursor*/
