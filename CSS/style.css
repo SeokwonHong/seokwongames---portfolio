@@ -783,7 +783,31 @@ nav a.active {
     margin-inline: clamp(-430px, calc(500px - 50vw), -260px);
   }
 }
+/* Toriyama Sekien's Books */
 
+#sekien-books {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 40px 0;
+}
+
+#sekien-books figure {
+  margin: 0;
+}
+
+#sekien-books img {
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  object-fit: contain;
+}
+
+#sekien-books figcaption {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+}
 /*GPU Canvas*/
 .home-page {
   display: grid;

@@ -45,6 +45,52 @@
         (百鬼夜行絵巻) and the illustrations of
         Toriyama Sekien (鳥山石燕).
       </p>
+
+      <!-- Toriyama Sekien's Books -->
+
+        <div id="sekien-books"></div>
+
+        <script>
+        const books = [
+            {
+            image: "book1.png",
+            title: "Gazu Hyakki Yagyō",
+            year: 1776
+            },
+            {
+            image: "book2.png",
+            title: "Konjaku Gazu Zoku Hyakki",
+            year: 1779
+            },
+            {
+            image: "book3.png",
+            title: "Konjaku Hyakki Shūi",
+            year: 1781
+            },
+            {
+            image: "book4.png",
+            title: "Gazu Hyakki Tsurezure Bukuro",
+            year: 1784
+            }
+        ];
+
+        const bookGallery = document.getElementById("sekien-books");
+
+        books.forEach(book => {
+
+            bookGallery.insertAdjacentHTML("beforeend", `
+            <figure>
+                <img src="../images/Yokei/${book.image}"
+                    alt="${book.title}"
+                    loading="lazy">
+
+                <figcaption>${book.year}</figcaption>
+            </figure>
+            `);
+
+        });
+        </script>
+
     </section>
 
    <!-- Yōkai Gallery -->
