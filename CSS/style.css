@@ -791,7 +791,14 @@ nav a.active {
   gap: 16px;
   margin: 40px 0;
 }
+#sekien-books img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
 
+#sekien-books a:hover img {
+  transform: scale(1.04);
+}
 #sekien-books figure {
   margin: 0;
 }
