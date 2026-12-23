@@ -51,131 +51,127 @@
 
 <div id="yokai-gallery"></div>
 
-    <script>
-    const yokai = [
-        {
-        name: "Kutsutsura",
-        japanese: "沓頬",
-        description: ""
-        },
-        {
-        name: "Koto Furunushi & Biwa Bokuboku",
-        japanese: "琴古主・琵琶牧々",
-        description: ""
-        },
-        {
-        name: "Nyoi Jizai",
-        japanese: "如意自在",
-        description: ""
-        },
-        {
-        name: "Boroboroton",
-        japanese: "暮露暮露団",
-        description: ""
-        },
-        {
-        name: "Hone Karakasa",
-        japanese: "骨傘",
-        description: ""
-        },
-        {
-        name: "Yarikechō, Koinryō & Zenfushō",
-        japanese: "鎗毛長・虎隠良・禅釜尚",
-        description: ""
-        },
-        {
-        name: "Fukuro Mujina",
-        japanese: "袋狢",
-        description: ""
-        },
-        {
-        name: "Aonyōbō",
-        japanese: "青女房",
-        description: ""
-        },
-        {
-        name: "Kamioni",
-        japanese: "髪鬼",
-        description: ""
-        },
-        {
-        name: "Chirizuka Kaiō",
-        japanese: "塵塚怪王",
-        description: ""
-        },
-        {
-        name: "Gotokuneko",
-        japanese: "五徳猫",
-        description: ""
-        },
-        {
-        name: "Kurayarō",
-        japanese: "鞍野郎",
-        description: ""
-        },
-        {
-        name: "Furuutsubo",
-        japanese: "古空穂",
-        description: ""
-        },
-        {
-        name: "Narigama",
-        japanese: "鳴釜",
-        description: ""
-        },
-        {
-        name: "Nyūbachibō & Hyōtan Kozō",
-        japanese: "乳鉢坊・瓢箪小僧",
-        description: ""
-        },
-        {
-        name: "Fuguruma Yōhi",
-        japanese: "文車妖妃",
-        description: ""
-        }
-    ];
+<script>
+  const yokai = [
+    {
+      name: "Kutsutsura",
+      japanese: "沓頬",
+      description: ""
+    },
+    {
+      name: "Koto Furunushi & Biwa Bokuboku",
+      japanese: "琴古主・琵琶牧々",
+      description: ""
+    },
+    {
+      name: "Nyoi Jizai",
+      japanese: "如意自在",
+      description: ""
+    },
+    {
+      name: "Boroboroton",
+      japanese: "暮露暮露団",
+      description: ""
+    },
+    {
+      name: "Hone Karakasa",
+      japanese: "骨傘",
+      description: ""
+    },
+    {
+      name: "Yarikechō, Koinryō & Zenfushō",
+      japanese: "鎗毛長・虎隠良・禅釜尚",
+      description: ""
+    },
+    {
+      name: "Fukuro Mujina",
+      japanese: "袋狢",
+      description: ""
+    },
+    {
+      name: "Aonyōbō",
+      japanese: "青女房",
+      description: ""
+    },
+    {
+      name: "Kamioni",
+      japanese: "髪鬼",
+      description: ""
+    },
+    {
+      name: "Chirizuka Kaiō",
+      japanese: "塵塚怪王",
+      description: ""
+    },
+    {
+      name: "Gotokuneko",
+      japanese: "五徳猫",
+      description: ""
+    },
+    {
+      name: "Kurayarō",
+      japanese: "鞍野郎",
+      description: ""
+    },
+    {
+      name: "Furuutsubo",
+      japanese: "古空穂",
+      description: ""
+    },
+    {
+      name: "Narigama",
+      japanese: "鳴釜",
+      description: ""
+    },
+    {
+      name: "Nyūbachibō & Hyōtan Kozō",
+      japanese: "乳鉢坊・瓢箪小僧",
+      description: ""
+    },
+    {
+      name: "Fuguruma Yōhi",
+      japanese: "文車妖妃",
+      description: ""
+    }
+  ];
 
-    const gallery = document.getElementById("yokai-gallery");
+  const gallery = document.getElementById("yokai-gallery");
 
-    yokai.forEach((item, index) => {
+  yokai.forEach((item, index) => {
 
-        const number = index + 1;
-        const label = String(number).padStart(2, "0");
+    const number = index + 1;
+    const label = String(number).padStart(2, "0");
 
-        gallery.insertAdjacentHTML("beforeend", `
+    gallery.insertAdjacentHTML("beforeend", `
 
-        <section class="project-section">
+      <section class="project-section">
 
-            <h2 id="yokai-${label}">
-            ${label}. ${item.name}
-            </h2>
+        <h2 id="yokai-${label}">
+          ${label}. ${item.name} (${item.japanese})
+        </h2>
 
-            <p lang="ja" style="color: #777; font-size: 18px;">
-            ${item.japanese}
-            </p>
+        <figure class="project-figure">
 
-            <figure class="project-figure">
+          <img src="../images/Yokei/${number}.png"
+               alt="${item.name} illustration comparison"
+               loading="lazy"
+               decoding="async"
+               style="width: 100%; height: auto;">
 
-            <img src="../images/Yokei/${number}.png"
-                alt="${item.name} illustration comparison"
-                loading="lazy"
-                decoding="async"
-                style="width: 100%; height: auto;">
+          <figcaption>
+            Left — Hyakki Yagyō Emaki<br>
+            Right — Toriyama Sekien
+          </figcaption>
 
-            <figcaption>
-                Left — Hyakki Yagyō Emaki<br>
-                Right — Toriyama Sekien
-            </figcaption>
+        </figure>
 
-            </figure>
+        <p>${item.description}</p>
 
-            <p>${item.description}</p>
+      </section>
 
-        </section>
-
-        `);
-    });
-    </script>
+    `);
+  });
+</script>
 
   </main>
 
