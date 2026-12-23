@@ -74,6 +74,110 @@
         Toriyama Sekien (鳥山石燕).
       </p>
 
+      <!-- Hyakki Yagyo Emaki Interactive Scroll -->
+
+<figure class="yokai-scroll">
+
+  <div id="scroll-viewer"></div>
+
+  <figcaption>
+    Hyakki Yagyō Emaki (百鬼夜行絵巻), 16th century<br>
+    Attributed to Tosa Mitsunobu (土佐光信)<br>
+    Daitoku-ji Temple, Kyoto, Japan<br>
+
+    <a href="https://scrolls.uchicago.edu/view-scroll/7"
+       target="_blank"
+       rel="noopener noreferrer">
+      Image source — University of Chicago ↗
+    </a>
+  </figcaption>
+
+</figure>
+
+<script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
+
+<script>
+  const scrollViewer = OpenSeadragon({
+
+    id: "scroll-viewer",
+
+    prefixUrl:
+      "https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/images/",
+
+    tileSources: {
+      Image: {
+        xmlns: "http://schemas.microsoft.com/deepzoom/2008",
+
+        Url: "https://scrolls.uchicago.edu/sites/default/files/scrolls/7137966_files/",
+
+        Format: "jpeg",
+        Overlap: "1",
+        TileSize: "254",
+
+        Size: {
+          Width: "63978",
+          Height: "2816"
+        }
+      }
+    },
+
+    showNavigator: true,
+    navigatorPosition: "TOP_RIGHT",
+    navigatorWidth: "50%",
+    navigatorHeight: "35px",
+    navigatorAutoFade: true,
+
+    showNavigationControl: true,
+    showZoomControl: true,
+    showHomeControl: true,
+    showFullPageControl: true,
+
+    visibilityRatio: 1,
+    constrainDuringPan: true,
+
+    animationTime: 0.6,
+    springStiffness: 8,
+
+    zoomPerScroll: 1.15,
+    zoomPerClick: 1.5,
+
+    homeFillsViewer: true,
+    minZoomImageRatio: 1,
+    maxZoomPixelRatio: 2,
+
+    gestureSettingsMouse: {
+      clickToZoom: false,
+      dblClickToZoom: true
+    }
+
+  });
+
+  // Start from the right-hand side
+
+  function resetScroll() {
+
+    const viewport = scrollViewer.viewport;
+
+    const height = 2816 / 63978;
+    const width = height * viewport.getAspectRatio();
+
+    const bounds = new OpenSeadragon.Rect(
+      1 - width,
+      0,
+      width,
+      height
+    );
+
+    viewport.fitBounds(bounds, true);
+
+  }
+
+  scrollViewer.addHandler("open", resetScroll);
+
+  scrollViewer.addHandler("home", resetScroll);
+
+</script>
+
     <!-- Toriyama Sekien's Books -->
 
 <div id="sekien-books"></div>
