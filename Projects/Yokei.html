@@ -266,14 +266,57 @@
 
 <script>
   const yokai = [
-    {
+   {
       name: "Shōgorō",
       japanese: "鉦五郎",
+
+      
+      original: `
+        金の鶏は淀屋辰五郎が家のたからなりしよし。<br>
+        此かねも鉦五郎と言へるからは、金にてやありけんと、
+        夢のうちにおもひぬ。
+      `,
+
+      translation: `
+        It is said that a golden rooster was the treasure
+        of Yodoya Tatsugorō’s household.
+        Since this gong is called Shōgorō, might it too
+        have been made of gold?
+        So I thought in my dream.
+      `,
+
+        source: "画図百器徒然袋 (1784)",
+      sourceLink: "https://kokusho.nijl.ac.jp/biblio/100288200/14?ln=ja",
+      transcriptionLink: "https://app.honkoku.org/transcription/B0CD281653ACA7A5059CAEBF29A1AE4A/12",
+
       description: ""
     },
-    {
+        {
       name: "Hossumori",
       japanese: "払子守",
+
+      original: `
+        趙州無の則に、狗子にさへ仏性ありやと。<br>
+        まして傳燈をかゝぐる坐禅の床に、
+        九年が間うちふつたる払子の精は、
+        結加趺坐の相をもあらはすべしと、
+        夢のうちにおもひぬ。
+      `,
+
+      translation: `
+        In the Zen kōan of Jōshū’s Mu, it is asked
+        whether even a dog possesses Buddha-nature.
+        Surely, then, the spirit of a fly whisk
+        wielded for nine years in a meditation hall
+        where the lamp of Buddhist teaching is passed on
+        might assume the full lotus position.
+        So I thought in my dream.
+      `,
+
+      source: "画図百器徒然袋 (1784)",
+      sourceLink: "https://kokusho.nijl.ac.jp/biblio/100288200/14?ln=ja",
+      transcriptionLink: "https://app.honkoku.org/transcription/B0CD281653ACA7A5059CAEBF29A1AE4A/12",
+
       description: ""
     },
     {
@@ -398,7 +441,35 @@
 
         </figure>
 
-        <p>${item.description}</p>
+        <div class="yokai-text">
+
+        <p class="yokai-original" lang="ja">${item.original || ""}</p>
+
+        <p class="yokai-translation" lang="en">${item.translation || ""}</p>
+
+        ${item.source ? `
+        <div class="yokai-source">
+
+          <a href="${item.sourceLink}"
+            target="_blank"
+            rel="noopener noreferrer">
+            Toriyama Sekien — ${item.source} ↗
+          </a>
+
+          ${item.transcriptionLink ? `
+            <a href="${item.transcriptionLink}"
+              target="_blank"
+              rel="noopener noreferrer">
+              Japanese transcription ↗
+            </a>
+          ` : ""}
+
+        </div>
+      ` : ""}
+
+        <p class="yokai-description">${item.description || ""}</p>
+
+</div>
 
       </section>
 

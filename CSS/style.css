@@ -917,6 +917,49 @@ body:has(.about-monster) {
 .book-credits a:hover {
   color: black;
 }
+/* Yōkai illustration text */
+
+.yokai-text {
+  max-width: 800px;
+  margin: 30px auto;
+}
+
+/* Original Japanese */
+
+.yokai-text .yokai-original {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 18px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+/* English translation */
+
+.yokai-text .yokai-translation {
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Personal commentary */
+
+.yokai-text .yokai-description {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Hide empty entries */
+
+.yokai-text p:empty {
+  display: none;
+}
+
+.yokai-text:not(:has(p:not(:empty))) {
+  display: none;
+}
+
+
 /* Mobile */
 
 @media (max-width: 768px) {
