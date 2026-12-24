@@ -101,7 +101,38 @@ nav a.active {
   width: 125px;
   height: auto;
   pointer-events: none;
+
+  transform: translateX(100%);
 }
+
+body.page-loaded .about-monster {
+  animation: monsterPeek 1.5s ease-out 0s forwards;
+}
+
+
+@keyframes monsterPeek {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+body:has(.about-monster) {
+  overflow-x: clip;
+}
+
+@media (max-width: 1200px) {
+  .about-monster {
+    display: none;
+  }
+}
+
+
+
+
 
 @media (max-width: 1200px) {
   .about-monster {
