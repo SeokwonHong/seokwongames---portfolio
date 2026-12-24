@@ -94,6 +94,21 @@ nav a.active {
 
 /* ABOUT */
 
+.about-monster {
+  position: absolute;
+  top: 100px;
+  right: 0;
+  width: 125px;
+  height: auto;
+  pointer-events: none;
+}
+
+@media (max-width: 1200px) {
+  .about-monster {
+    display: none;
+  }
+}
+
 .about-section {
   display: flex;
   align-items: center;
