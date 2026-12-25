@@ -942,6 +942,98 @@ body:has(.about-monster) {
   margin-bottom: 30px;
 }
 
+
+
+/* A Scholar's Perspective */
+
+.scholar-commentary {
+  max-width: 800px;
+  margin: 35px auto 60px;
+}
+
+.scholar-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.scholar-heading h3 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.scholar-heading p {
+  font-size: 20px;
+  letter-spacing: 4px;
+  margin: 0;
+  text-align: center;
+}
+
+.scholar-credit {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #000;
+  margin-bottom: 35px;
+}
+
+.scholar-credit strong {
+  font-size: 17px;
+  color: #222;
+}
+
+.scholar-text p {
+  font-size: 18px;
+  line-height: 1.85;
+  margin: 0 0 22px;
+  text-align: left;
+}
+
+/* Original Korean text */
+
+.scholar-original {
+  margin-top: 30px;
+  padding: 18px 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.scholar-original summary {
+  cursor: pointer;
+  font-size: 16px;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+.scholar-original summary:hover {
+  color: #000;
+}
+
+.scholar-original .scholar-text {
+  margin-top: 30px;
+}
+
+.scholar-text[lang="ko"] {
+  word-break: keep-all;
+}
+
+.scholar-text[lang="ko"] p {
+  line-height: 2;
+}
+
+@media (max-width: 600px) {
+  .scholar-text p {
+    font-size: 16px;
+  }
+
+  .scholar-heading h3 {
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin: 0 0 12px;
+}
+}
 /* Personal commentary */
 
 .yokai-text .yokai-description {
