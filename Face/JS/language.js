@@ -14,8 +14,6 @@ const englishNote = note.innerHTML;
 
 function refreshText() {
 
-    function refreshText() {
-
   // Project title
 
   const title = lang.title ?? "Depicting\nCharacteristics";
@@ -25,11 +23,8 @@ function refreshText() {
   document.title = title.replace(/\n/g, " ");
 
 
-  // Existing code continues here
+  // Start button
 
-  byId("startButton").textContent =
-    (lang.start ?? "Start") + " →";
-    
   byId("startButton").textContent =
     (lang.start ?? "Start") + " →";
 

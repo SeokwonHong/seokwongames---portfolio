@@ -1,0 +1,648 @@
+{
+  "title": "Retratar la\npersonalidad",
+  "start": "Comenzar",
+  "retry": "Volver a intentar",
+  "result": "Tu retrato",
+  "pause": "Pausar",
+  "play": "Reproducir",
+  "intro": "Un retrato generado a partir de tu personalidad, utilizando las ilustraciones faciales del Sancai Tuhui (三才圖會, 1609).",
+  "wait": "Tu retrato comenzará a aparecer después de responder cuatro preguntas.",
+  "source": "Sancai Tuhui (三才圖會, 1609) · El cuerpo humano, volumen VII",
+  "open": "Ver la ilustración original",
+
+  "answers": [
+    "Totalmente de acuerdo",
+    "De acuerdo",
+    "Ni de acuerdo ni en desacuerdo",
+    "En desacuerdo",
+    "Totalmente en desacuerdo"
+  ],
+
+  "questions": [
+    "Disfruto compartiendo lo que tengo con los demás.",
+    "Me resulta difícil regalar mis pertenencias.",
+    "Estoy dispuesto a correr riesgos aunque el resultado sea incierto.",
+    "Evito las situaciones que me hacen sentir incómodo.",
+    "Reconozco mis errores incluso cuando nadie se da cuenta de ellos.",
+    "Me saltaría alguna norma si eso me beneficiara.",
+    "Disfruto resolviendo problemas complicados.",
+    "Reconozco rápidamente patrones que otras personas pasan por alto.",
+    "Apoyo a mis amigos incluso en los momentos difíciles.",
+    "Abandono fácilmente mis compromisos cuando aparecen mejores oportunidades.",
+    "Tengo un fuerte deseo de lograr algo extraordinario.",
+    "Estoy satisfecho con mis logros actuales y rara vez busco conseguir más.",
+    "Me preocupa ver sufrir a una persona desconocida.",
+    "Los problemas de los demás rara vez me preocupan.",
+    "Mantengo la calma cuando alguien me provoca deliberadamente.",
+    "A menudo actúo por impulso y después me arrepiento.",
+    "Termino lo que empiezo, incluso cuando se vuelve aburrido.",
+    "Suelo dejar las tareas para el último momento.",
+    "Cuando trabajo en grupo, asumo el liderazgo de forma natural.",
+    "Prefiero que otras personas tomen las decisiones importantes.",
+    "Puedo permitirme cómodamente las cosas que necesito.",
+    "Ocupo una posición respetada dentro de mi comunidad."
+  ],
+
+  "features": {
+
+    "eyebrows4": {
+      "name": "Cejas de fantasma",
+      "description": "Las cejas ásperas que caen pesadamente sobre los ojos indican un corazón poco bondadoso. La persona aparenta practicar la bondad y la justicia, pero en secreto alberga malas intenciones. Tiene poco interés en los oficios honrados y piensa constantemente en mantenerse mediante el robo."
+    },
+
+    "eyebrows3": {
+      "name": "Cejas dispersas",
+      "description": "A lo largo de la vida, la riqueza aumenta y disminuye repetidamente. Hay suficiente dinero para cubrir las necesidades cotidianas, pero queda poco para ahorrar. La persona parece amistosa por fuera, aunque interiormente es distante. Su fortuna fluctúa y nunca llega a sentirse satisfecha."
+    },
+
+    "eyebrows2": {
+      "name": "Cejas pálidas y finas",
+      "description": "Cejas cortas y poco pobladas acompañadas de ojos alargados. Durante la juventud, la persona aparenta poseer más riqueza de la que realmente tiene. Incluso con otros rasgos favorables, la prosperidad no dura. Un espíritu apagado y una vitalidad turbia anuncian una muerte lejos del hogar."
+    },
+
+    "eyebrows1": {
+      "name": "Cejas de escoba",
+      "description": "Las cejas comienzan de manera ordenada y se abren gradualmente hacia los extremos. Los hermanos sienten poco afecto entre sí y albergan celos y engaños. Uno o dos de ellos podrían quedarse sin descendencia. En la vejez, la riqueza disminuye."
+    },
+
+    "eyebrows8": {
+      "name": "Cejas de cuchillo afilado",
+      "description": "Las cejas ásperas y amenazantes indican un corazón astuto y peligroso. La persona finge ser amable cuando conoce a los demás. Es obstinada, ambiciosa y violenta. Su conducta puede acabar provocando un castigo e incluso su muerte."
+    },
+
+    "eyebrows7": {
+      "name": "Cejas en forma de ocho",
+      "description": "Los extremos interiores son poco poblados, mientras que los exteriores descienden sobre la región asociada al matrimonio. Incluso después de varios matrimonios, resulta difícil mantener una unión duradera. Hay suficiente riqueza para toda la vida, pero finalmente la persona tendrá que depender de un hijo adoptivo."
+    },
+
+    "eyebrows6": {
+      "name": "Cejas de arhat",
+      "description": "Estas cejas se consideraban especialmente desfavorables. El matrimonio y los hijos llegan tarde, y la juventud está llena de dificultades. Solo después de tomar una concubina en la madurez podría la persona tener un hijo varón. La esposa principal permanece sin hijos y sobreviene la soledad."
+    },
+
+    "eyebrows5": {
+      "name": "Cejas de dragón",
+      "description": "Cejas elegantes y curvas, con pelos relativamente escasos. Seis o siete hermanos podrían llegar a ocupar cargos en la corte imperial. Ambos padres disfrutan de una vida larga y honorable. La persona sobresale entre los demás y se convierte en alguien excepcional."
+    },
+
+    "eyebrows12": {
+      "name": "Cejas de hoja de sauce",
+      "description": "Las cejas son algo ásperas, aunque conservan cierta elegancia. Las relaciones con los familiares son distantes y los hijos llegan tarde. La persona es leal y digna de confianza con sus amigos. Con el apoyo de personas influyentes, alcanza la prosperidad y la fama."
+    },
+
+    "eyebrows11": {
+      "name": "Cejas de espada",
+      "description": "Cejas largas y elegantes que recuerdan el contorno de un bosque montañoso. La persona posee autoridad, inteligencia y capacidad para aconsejar a un gobernante. Aunque nazca en la pobreza, pronto alcanza una posición honorable. Sus descendientes continúan prosperando."
+    },
+
+    "eyebrows10": {
+      "name": "Cejas de león",
+      "description": "Las cejas gruesas y ásperas son favorables cuando están acompañadas de ojos prominentes. El éxito llega relativamente tarde. Si las tres divisiones del rostro armonizan con la apariencia de un león, la riqueza y los honores serán especialmente grandes durante la vejez."
+    },
+
+    "eyebrows9": {
+      "name": "Cejas ordenadas al inicio y dispersas al final",
+      "description": "Las cejas comienzan bien definidas y se vuelven menos pobladas hacia los extremos, sin perder su elegancia. Durante la juventud, la fama y la riqueza son modestas. En la madurez y la vejez aumentan tanto la reputación como la prosperidad. Los logros de la persona honran a su familia."
+    },
+
+    "eyebrows16": {
+      "name": "Cejas ligeras y refinadas",
+      "description": "Cejas elegantes, curvas y largas, ligeramente despobladas en los extremos. La persona asciende rápidamente y obtiene reconocimiento en la capital imperial. Disfruta de prosperidad y de relaciones armoniosas con sus hermanos. Sus amistades conservan la sinceridad de los primeros días."
+    },
+
+    "eyebrows15": {
+      "name": "Cejas cortas y refinadas",
+      "description": "Las cejas cortas y elegantes indican longevidad. Dos miembros destacados de la familia podrían alcanzar juntos el éxito académico. La persona siempre cumple las promesas hechas a sus amigos. Sus hijos también poseen lealtad, respeto por sus padres, bondad e integridad."
+    },
+
+    "eyebrows14": {
+      "name": "Cejas en espiral",
+      "description": "Las cejas que recuerdan la espiral de una concha son muy poco frecuentes. Resultan especialmente apropiadas para quienes ejercen el poder. Se consideraban desfavorables para las personas comunes, pero especialmente adecuadas para los oficiales militares heroicos."
+    },
+
+    "eyebrows13": {
+      "name": "Cejas rectas",
+      "description": "Los pelos están bien definidos y distribuidos uniformemente de principio a fin. La persona disfruta de una riqueza, un prestigio y una longevidad extraordinarios. Supera los exámenes imperiales a una edad temprana. Los esposos se respetan mutuamente hasta que sus cabellos se vuelven blancos."
+    },
+
+    "eyebrows20": {
+      "name": "Cejas de gusano de seda en reposo",
+      "description": "Las cejas que forman una curva elegante indican una mente ingeniosa. La persona sabe adaptarse a las circunstancias y resulta agradable a los demás. Podría obtener el primer puesto en los exámenes imperiales durante su juventud. Sin embargo, puede faltar afecto entre los hermanos."
+    },
+
+    "eyebrows19": {
+      "name": "Cejas de luna creciente",
+      "description": "Las cejas bien definidas y los ojos elegantes son especialmente favorables. Es aún mejor cuando los extremos de las cejas se extienden hacia las sienes. Los hermanos viven en armonía y disfrutan de riqueza y prestigio. La persona acaba superando los exámenes imperiales y sirviendo en la corte."
+    },
+
+    "eyebrows18": {
+      "name": "Cejas de tigre",
+      "description": "Aunque estas cejas son ásperas, poseen una autoridad natural. La persona es valiente, ambiciosa y capaz de grandes logros. Incluso sin una gran fortuna, acaba alcanzando una posición elevada. Disfruta de una vida larga, aunque sus hermanos podrían sufrir desgracias."
+    },
+
+    "eyebrows17": {
+      "name": "Cejas de escoba pequeña",
+      "description": "Las cejas parecen gruesas y grandes, aunque cada pelo es fino. Se extienden hacia las sienes sin resecarse en los extremos. Los hermanos se distancian y toman caminos opuestos. Las desgracias entre los familiares cercanos resultan difíciles de evitar."
+    },
+
+    "eyebrows24": {
+      "name": "Cejas anchas y cortas",
+      "description": "Cejas cortas y elegantes, con pelos bien definidos y extremos ligeramente amarillentos. Resulta especialmente favorable que los pelos interiores crezcan hacia arriba. El dinero entra y sale, lo que dificulta el ahorro. La persona tiene hijos talentosos, un matrimonio armonioso y hermanos capaces."
+    },
+
+    "eyebrows23": {
+      "name": "Cejas elegantes",
+      "description": "Cejas largas y delicadas que se extienden hacia las sienes y la línea del cabello. La persona es inteligente y supera los exámenes imperiales a una edad temprana. Los hermanos menores son respetuosos y los mayores, afectuosos. La familia adquiere una buena reputación."
+    },
+
+    "eyebrows22": {
+      "name": "Cejas interrumpidas",
+      "description": "Cejas pálidas o amarillentas, con pelos enredados o interrupciones en su crecimiento. Los hermanos se distancian o sufren desgracias. La riqueza aumenta y disminuye repetidamente. La madre fallece primero y el padre la sigue después."
+    },
+
+    "eyebrows21": {
+      "name": "Cejas cruzadas",
+      "description": "Estas cejas se consideraban especialmente desafortunadas. La persona podría ser encarcelada durante la madurez o la vejez. La familia cae en la ruina, afectando tanto a los hermanos mayores como a los menores. Los padres terminan separados, uno en el oeste y el otro en el este."
+    },
+
+
+    "eye4": {
+      "name": "Ojos de dragón",
+      "description": "El blanco y el negro de los ojos se distinguen claramente, y la mirada posee un brillo extraordinario. Los ojos son grandes y alargados, con una vitalidad contenida en su interior. Anuncian una riqueza y un prestigio excepcionales. La persona podría llegar a servir como consejera de un emperador sabio."
+    },
+
+    "eye3": {
+      "name": "Ojos de fénix",
+      "description": "Los ojos largos y elegantes indican una nobleza natural. Su brillo es refinado y su espíritu, claro. La persona es inteligente y sabia, alcanza la fama y obtiene reconocimiento oficial. Sobresale incluso entre las personas más talentosas."
+    },
+
+    "eye2": {
+      "name": "Ojos de mono",
+      "description": "Las pupilas oscuras se orientan hacia arriba y el contorno de los ojos se eleva de forma pronunciada. La mirada se mueve con agilidad y precisión. Si todos estos rasgos están presentes, la persona disfruta de auténtica riqueza y prestigio. Le gusta la fruta y suele bajar la cabeza al sentarse."
+    },
+
+    "eye1": {
+      "name": "Ojos de tortuga",
+      "description": "Las pupilas redondas esconden un espíritu refinado. Sobre los ojos aparecen varias líneas delicadas. La persona disfruta de paz, salud, longevidad y alimentos abundantes. Estas bendiciones se extienden también a sus descendientes."
+    },
+
+    "eye8": {
+      "name": "Ojos de elefante",
+      "description": "Los contornos superiores e inferiores de los ojos son elegantes. Los ojos son estrechos y alargados. La persona es bondadosa y amable. La riqueza y los honores llegan en el momento adecuado, seguidos de una vida larga y tranquila."
+    },
+
+    "eye7": {
+      "name": "Ojos de urraca",
+      "description": "Sobre los ojos aparecen líneas elegantes y alargadas. La persona es honrada, fiable y leal durante toda su vida. Sus primeros éxitos pueden parecer modestos, pero su prosperidad aumenta con el paso de los años."
+    },
+
+    "eye6": {
+      "name": "Ojos de león",
+      "description": "Los ojos grandes e imponentes acompañan a un temperamento algo indómito. Las cejas ásperas añaden dignidad a esta apariencia. La persona evita tanto la codicia excesiva como la crueldad al gobernar. Practica un gobierno benevolente y disfruta de riqueza, salud y longevidad."
+    },
+
+    "eye5": {
+      "name": "Ojos de tigre",
+      "description": "Ojos grandes con iris de un tono amarillo dorado pálido. Las pupilas pueden ser cortas o redondas. La persona posee una voluntad firme y un carácter serio y estable. Disfruta de riqueza y prestigio durante toda su vida, aunque sus hijos podrían sufrir desgracias."
+    },
+
+    "eye12": {
+      "name": "Ojos de buey",
+      "description": "Los ojos son grandes y redondos. La mirada parece algo imprecisa tanto al observar objetos cercanos como lejanos. La persona acumula una enorme riqueza. Su vida es larga y su prosperidad continúa hasta la muerte."
+    },
+
+    "eye11": {
+      "name": "Ojos de pavo real",
+      "description": "Los contornos son claros y las pupilas oscuras y brillantes. La parte coloreada del ojo es mayor que la blanca. La persona tiene un carácter fuerte e intenso, pero valora la limpieza y la integridad personal. Su prosperidad dura toda la vida y su nombre llega a ser ampliamente conocido."
+    },
+
+    "eye10": {
+      "name": "Ojos de pato mandarín",
+      "description": "Los ojos son elegantes, húmedos y ligeramente rojizos. Son redondos, algo prominentes y poseen un encanto romántico. Los esposos disfrutan de amor y armonía. Sin embargo, una gran riqueza y posición social podrían favorecer los excesos sexuales."
+    },
+
+    "eye9": {
+      "name": "Ojos de fénix cantor",
+      "description": "Los contornos superiores se elevan de manera pronunciada. La persona mantiene una mirada firme mientras oculta su fuerza interior. Durante la madurez conoce a personas influyentes. Trae gloria a sus antepasados y transforma la fortuna de su familia."
+    },
+
+    "eye16": {
+      "name": "Ojos de fénix dormido",
+      "description": "La mirada es horizontal y directa. La sonrisa es suave y la apariencia naturalmente refinada. La persona es tolerante y generosa con los demás. Su riqueza y su prestigio son dignos de admiración."
+    },
+
+    "eye15": {
+      "name": "Ojos de fénix auspicioso",
+      "description": "Ambos ojos son claros y sus extremos están bien equilibrados. Sus contornos son largos y elegantes, con la insinuación de una ligera sonrisa. La mirada posee una luminosidad serena y constante. La reputación literaria de la persona llega hasta las más altas instituciones de la corte imperial."
+    },
+
+    "eye14": {
+      "name": "Ojos de ganso salvaje",
+      "description": "Las pupilas recuerdan a la laca negra con reflejos dorados. Tanto el contorno superior como el inferior son alargados. La persona se convierte en un funcionario respetuoso y sereno. Sus hermanos también alcanzan una reputación distinguida."
+    },
+
+    "eye13": {
+      "name": "Ojos de yin y yang",
+      "description": "Los dos ojos tienen distinto tamaño y apariencia. Aunque son brillantes, miran a los demás de reojo. La persona dice una cosa mientras piensa otra y carece de sinceridad. Acumula riqueza mediante estrategias astutas y gasta poco."
+    },
+
+    "eye20": {
+      "name": "Ojos con forma de grulla",
+      "description": "Los contornos superiores se extienden elegantemente hacia las sienes. El blanco y el negro de los ojos están claramente diferenciados. La persona mira de frente y resulta agradable de forma natural. Posee una amplia comprensión de las cosas y alcanza una posición honorable."
+    },
+
+    "eye19": {
+      "name": "Ojos de ganso",
+      "description": "Varias líneas elegantes se extienden hacia las sienes. La mirada es clara y su vitalidad, duradera. La parte oscura del ojo es mayor que la blanca. La persona tiene buen corazón y disfruta de una prosperidad duradera y una vejez tranquila."
+    },
+
+    "eye18": {
+      "name": "Ojos de flor de melocotón",
+      "description": "Estos ojos se consideraban desfavorables tanto para hombres como para mujeres. La persona sonríe a todos los que conoce y sus ojos poseen un brillo húmedo y cautivador. Sus párpados parecen húmedos y suele mirar de reojo. Dedica su vida al placer, la diversión y los encuentros románticos."
+    },
+
+    "eye17": {
+      "name": "Ojos de embriaguez",
+      "description": "Los tonos rojos y amarillos se mezclan en los ojos y producen un brillo inestable. La persona parece estar ebria o desorientada. El texto relaciona estos ojos con los excesos sexuales en las mujeres y la muerte prematura en los hombres. Incluso los monjes budistas y los sacerdotes taoístas podrían perder el control de sus deseos."
+    },
+
+    "eye24": {
+      "name": "Ojos de grulla",
+      "description": "Los ojos son elegantes y expresivos, con una clara distinción entre el blanco y el negro. Su vitalidad interior permanece oculta. La persona posee grandes ambiciones y alcanza la fama. Con el tiempo, podría convertirse en un alto ministro."
+    },
+
+    "eye23": {
+      "name": "Ojos de oveja",
+      "description": "Las pupilas son pálidas y ligeramente amarillentas. La mirada carece de claridad y los ojos parecen cubiertos por un fino velo. Incluso si existen riquezas heredadas, la persona no consigue disfrutarlas. La pobreza llega durante la madurez y la vejez."
+    },
+
+    "eye22": {
+      "name": "Ojos de pez",
+      "description": "Los ojos sobresalen y tienen un aspecto apagado y acuoso. La mirada parece vagar entre objetos cercanos y lejanos. Estos ojos se asociaban con una muerte prematura. El poema advierte especialmente sobre la posibilidad de morir durante la primera infancia."
+    },
+
+    "eye21": {
+      "name": "Ojos de caballo",
+      "description": "Los párpados son anchos y triangulares, y las pupilas quedan expuestas. Incluso sin tristeza, la zona debajo de los ojos permanece húmeda. Un rostro delgado y una piel tensa hacen que esta apariencia sea menos favorable. La persona atraviesa dificultades relacionadas con su esposa y sus hijos y pasa la vida trabajando sin descanso."
+    },
+
+    "eye28": {
+      "name": "Ojos de cerdo",
+      "description": "El blanco de los ojos es turbio, las pupilas están expuestas y las partes oscuras aparecen borrosas. Los párpados son gruesos y flácidos. La persona posee un temperamento violento y feroz. Incluso la riqueza y el prestigio resultan insuficientes para protegerla del castigo por delitos graves."
+    },
+
+    "eye27": {
+      "name": "Ojos de serpiente",
+      "description": "Se decía que el corazón de esta persona era tan venenoso como una serpiente. Los ojos son rojizos, redondos y prominentes, con finas marcas rojas. La persona es extremadamente astuta y engañosa, como los lobos y los tigres. El poema llega a describir a un hijo que golpea a su propio padre."
+    },
+
+    "eye26": {
+      "name": "Ojos de paloma",
+      "description": "Los ojos son amarillos, pequeños, redondos y prominentes. La persona sacude la cabeza, mueve las rodillas y se sienta de lado. Tanto hombres como mujeres con estos ojos se asociaban con los excesos sexuales. Muestran poca sinceridad y una gran tendencia al engaño."
+    },
+
+    "eye25": {
+      "name": "Ojos del ave Luan",
+      "description": "La punta de la nariz es grande y redonda, mientras que los ojos son ligeramente alargados. La persona camina deprisa y habla de manera agradable. Alcanza una posición distinguida, permanece cerca del gobernante y recibe responsabilidades importantes. El poema compara el favor que recibe en la corte con el del célebre loro blanco conocido como la Doncella Vestida de Nieve."
+    },
+
+    "eye32": {
+      "name": "Ojos de lobo",
+      "description": "Las pupilas son amarillas y la mirada parece casi enloquecida. La persona es codiciosa, mezquina y confusa. Comete numerosos errores debido al pánico y la agitación mental. Pasa la vida actuando con imprudencia y violencia."
+    },
+
+    "eye31": {
+      "name": "Ojos de rinoceronte en reposo",
+      "description": "Cabeza redonda, ojos grandes, cejas gruesas, pelos largos dentro de las orejas y un cuerpo robusto. La persona es inteligente y capaz de alcanzar los cargos ministeriales más elevados. Posee riqueza y prestigio. Su vida es tan larga como la de un pino."
+    },
+
+    "eye30": {
+      "name": "Ojos de garceta",
+      "description": "Los ojos son amarillos y el cuerpo está excepcionalmente limpio. Los movimientos de la persona son vacilantes e inseguros. Las cejas están fruncidas, el cuerpo es alargado y las piernas delgadas. Incluso una gran fortuna acaba dando paso a la pobreza."
+    },
+
+    "eye29": {
+      "name": "Ojos de simio",
+      "description": "Los ojos son ligeramente amarillos y se abren hacia arriba. La persona mira frecuentemente al cielo y posee una mente ingeniosa pero desconfiada. Su reputación puede superar sus verdaderas capacidades. Tiene muchos hijos inteligentes, aunque podría acabar convirtiéndose en un artista de escaso reconocimiento."
+    },
+
+    "eye36": {
+      "name": "Ojos de ciervo",
+      "description": "Los ojos son oscuros y de contornos alargados. La persona camina rápidamente y posee un carácter firme. Valora la justicia y se retira a montañas y bosques solitarios. Disfruta de una prosperidad y una fortuna extraordinarias."
+    },
+
+    "eye35": {
+      "name": "Ojos de oso",
+      "description": "Las pupilas son redondas, aunque diferentes de las del cerdo. La persona posee una gran fuerza física, pero la utiliza de manera insensata y agresiva. Le cuesta permanecer sentada durante mucho tiempo y respira pesadamente. El último verso contiene una oscura referencia histórica a la destrucción del clan Ao."
+    },
+
+    "eye34": {
+      "name": "Ojos de camarón",
+      "description": "La persona es reflexiva y posee una apariencia llamativa. Transmite valentía y autoridad. Encuentra dificultades durante los años asociados al elemento fuego y alcanza el éxito durante los años asociados al agua. Aunque recibe honores en la madurez, no disfruta de una vida larga."
+    },
+
+    "eye33": {
+      "name": "Ojos de cangrejo",
+      "description": "Las pupilas sobresalen. La persona es obstinada y poco sensata, y siente una inclinación natural por vagar entre ríos y lagos. Incluso si tiene hijos, difícilmente podrá contar con su apoyo durante la vejez. Puede esperar pocas muestras de devoción filial."
+    },
+
+    "eye39": {
+      "name": "Ojos de golondrina",
+      "description": "Boca pequeña, labios rojos y movimientos frecuentes de la cabeza. Los ojos son profundos y el blanco y el negro están claramente diferenciados. La persona habla con rapidez y precisión y es digna de confianza. A pesar de su ingenio y esfuerzo, apenas consigue lo suficiente para alimentarse y vestirse."
+    },
+
+    "eye38": {
+      "name": "Ojos de perdiz",
+      "description": "Los ojos son de un tono amarillo rojizo y el rostro también presenta un color rojizo. La persona sacude la cabeza al caminar y carece de una presencia imponente. Tiene el cuerpo y las orejas pequeños y mira frecuentemente hacia el suelo. Le resulta difícil disfrutar de una vida abundante."
+    },
+
+    "eye37": {
+      "name": "Ojos de gato",
+      "description": "Pupilas amarillas y rostro ancho y redondeado. La persona es naturalmente amable y agradable. Disfruta de las comidas abundantes y de los alimentos frescos. Posee talento y fortaleza, y se le pueden confiar responsabilidades importantes. Las personas influyentes la favorecen y protegen durante toda su vida."
+    },
+
+
+    "nose4": {
+      "name": "Nariz de dragón",
+      "description": "La nariz es prominente y carnosa, con una punta bien proporcionada. Su raíz se eleva recta como el cuerno de un rinoceronte en reposo. El puente nasal está perfectamente alineado. La persona podría alcanzar las posiciones más elevadas de poder."
+    },
+
+    "nose3": {
+      "name": "Nariz de tigre",
+      "description": "La nariz es redondeada y armoniosa, y oculta las fosas nasales. Sus lados se integran suavemente. La raíz es ancha y el puente no presenta desviaciones. La persona disfruta de una riqueza, unos honores y una reputación excepcionales."
+    },
+
+    "nose2": {
+      "name": "Nariz de oveja extranjera",
+      "description": "Una nariz grande, con una punta carnosa y lados igualmente voluminosos. La raíz y el puente nasal no presentan crestas óseas visibles. La persona alcanza una posición muy distinguida. Su riqueza podría rivalizar con la de Shi Chong, personaje histórico famoso por su enorme fortuna."
+    },
+
+    "nose1": {
+      "name": "Nariz de león",
+      "description": "La raíz y el puente nasal son relativamente bajos y planos. La punta es grande y proporcionada con respecto a los lados. Cuando el rostro completo recuerda al de un león, indica verdadera riqueza y prestigio. De lo contrario, la aparente riqueza de la persona podría ser engañosa."
+    },
+
+    "nose8": {
+      "name": "Nariz de vesícula suspendida",
+      "description": "La nariz recuerda a una vesícula biliar suspendida. La punta es uniformemente redondeada y la raíz permanece recta y sin interrupciones. Los lados son pequeños y discretos. La riqueza y los honores llegan durante la plenitud de la vida."
+    },
+
+    "nose7": {
+      "name": "Nariz de rinoceronte en reposo",
+      "description": "El puente nasal se eleva hacia la frente. La raíz se extiende hacia arriba a través del espacio entre las cejas. Hay suficiente carne para cubrir el hueso sin resultar excesiva. Un espíritu claro acompaña el ascenso a los cargos ministeriales más altos."
+    },
+
+    "nose6": {
+      "name": "Nariz de buey",
+      "description": "La nariz es carnosa, equilibrada y ancha en la raíz. Ambos lados están claramente definidos. La parte central del puente nasal tiene una altura moderada y una estructura firme. La persona acumula una considerable riqueza y establece un hogar próspero."
+    },
+
+    "nose5": {
+      "name": "Nariz de bambú cortado",
+      "description": "La nariz recuerda a una sección de bambú y anuncia fama, riqueza y honores. La punta es recta y está bien centrada. La raíz es ligeramente suave y la parte central del puente nasal es carnosa. La persona establece un hogar próspero durante la madurez."
+    },
+
+    "nose12": {
+      "name": "Nariz de ajo",
+      "description": "La raíz y el puente nasal son bajos y relativamente pequeños. Los lados y la punta son carnosos. La persona siente poco afecto hacia sus hermanos, aunque carece de malas intenciones. Su hogar prospera durante la madurez y la vejez."
+    },
+
+    "nose11": {
+      "name": "Nariz de bolsa llena",
+      "description": "La nariz recuerda a una bolsa completamente llena. Sus lados son pequeños y las zonas alrededor de las fosas nasales son redondeadas y simétricas. La riqueza permanece abundante durante toda la vida. La persona obtiene un cargo distinguido y viste las túnicas oficiales."
+    },
+
+    "nose10": {
+      "name": "Nariz de mono",
+      "description": "La raíz y la parte central del puente nasal son planas y anchas. Los lados están claramente definidos. La punta es carnosa y rojiza, y las fosas nasales permanecen ocultas. Aunque disfruta de riqueza y prestigio, la persona podría mantener relaciones amorosas ilícitas."
+    },
+
+    "nose9": {
+      "name": "Nariz de pico de águila",
+      "description": "El puente nasal forma una cresta prominente y la punta es afilada. Se curva hacia los labios como el pico de un águila. Ambos lados de la nariz son cortos y estrechos. La persona es maliciosa, engañosa y cruel, hasta el punto de que se la compara con un ave que picotea la médula de los demás."
+    },
+
+    "nose16": {
+      "name": "Nariz de perro",
+      "description": "Una protuberancia ósea se eleva en la parte central del puente nasal. Las zonas alrededor de la punta, los lados y las fosas nasales parecen hundidas. La persona posee cierto sentido de la justicia. Sin embargo, al enfrentarse a la pobreza, podría recurrir al robo."
+    },
+
+    "nose15": {
+      "name": "Nariz de carpín",
+      "description": "La parte central del puente nasal se eleva como el lomo de un pez. La raíz es estrecha y la punta cuelga hacia abajo. La persona carece del afecto de sus familiares y muestra el blanco de los ojos. Pasa la vida luchando en soledad para conseguir alimento y vestido."
+    },
+
+    "nose14": {
+      "name": "Nariz de tres curvas",
+      "description": "Una nariz con tres dobleces recibe el nombre de Fanyin. Una nariz con tres curvaturas se denomina Fuyin. Fanyin anuncia destrucción y pérdidas, mientras que Fuyin presagia tristeza y lágrimas interminables."
+    },
+
+    "nose13": {
+      "name": "Nariz de hoja de espada",
+      "description": "El puente nasal sobresale como el lomo de una espada. La punta tiene poca carne y las fosas nasales están muy cerradas. La persona se distancia de sus hermanos y pierde a sus hijos. Su vida está llena de trabajo agotador y soledad."
+    },
+
+    "nose20": {
+      "name": "Nariz torcida y hundida",
+      "description": "El puente nasal es bajo y hundido, y la raíz es pequeña. La punta y los lados apenas son visibles. Incluso si la persona consigue evitar la muerte prematura y la pobreza, continúa sufriendo a causa de las enfermedades."
+    },
+
+    "nose19": {
+      "name": "Nariz de pico solitario",
+      "description": "Una nariz grande, con poca carne y las fosas nasales expuestas. Ambos pómulos son bajos y pequeños, haciendo que la nariz se eleve como una montaña solitaria. A pesar de su tamaño, la persona no consigue acumular riqueza. Convertirse en monje budista o sacerdote taoísta podría permitirle escapar de la tristeza."
+    },
+
+    "nose18": {
+      "name": "Nariz de cresta expuesta",
+      "description": "Una nariz delgada, con el puente nasal prominente y la raíz pequeña. La apariencia es áspera y el espíritu apagado. Al igual que las plantas se marchitan sin tierra fértil, la prosperidad no puede mantenerse. Incluso una vida estable estará marcada por la soledad y la pobreza."
+    },
+
+    "nose17": {
+      "name": "Nariz de fosas expuestas",
+      "description": "Las fosas nasales son grandes, la nariz es alta y sus aberturas alargadas. En el hogar faltan alimentos y ropa. La persona atraviesa dificultades y trabaja constantemente. Finalmente muere lejos de su tierra natal."
+    },
+
+    "nose24": {
+      "name": "Nariz de ciervo de agua",
+      "description": "Una nariz pequeña con la punta afilada y las fosas nasales expuestas. La piel circundante está muy tensa. La persona tiene dificultades para conservar las propiedades heredadas y experimenta numerosos obstáculos y contratiempos."
+    },
+
+    "nose23": {
+      "name": "Nariz de orangután",
+      "description": "El puente nasal es alto, las cejas y los ojos están muy próximos y el pelo es áspero. El rostro es ancho, los labios se elevan hacia arriba y el cuerpo es robusto. La persona es generosa y posee grandes virtudes. Se convierte en una figura distinguida y heroica."
+    },
+
+    "nose22": {
+      "name": "Nariz de ciervo",
+      "description": "La nariz es carnosa y simétrica, con una punta especialmente redondeada. La persona es generosa, ágil, justa y bondadosa. Se sobresalta con facilidad y cambia frecuentemente de postura. Su fortuna y prosperidad aumentan de manera natural."
+    },
+
+    "nose21": {
+      "name": "Nariz de simio",
+      "description": "Las fosas nasales son pequeñas y la boca algo puntiaguda. La persona es imprudente, inquieta y carece de dignidad. Aunque es inteligente, se enfada fácilmente y vive rodeada de preocupaciones. A menudo extiende la mano para recoger flores y frutos."
+    },
+
+
+    "mouth4": {
+      "name": "Boca en forma del carácter 四",
+      "description": "Las comisuras están bien definidas y los labios mantienen un equilibrio uniforme. Ambos extremos se elevan ligeramente. La persona es inteligente y posee grandes conocimientos y talento. Alcanza la riqueza, el prestigio y el privilegio de vestir las túnicas púrpuras de los altos funcionarios."
+    },
+
+    "mouth3": {
+      "name": "Boca cuadrada",
+      "description": "Los labios están alineados uniformemente y ocultan los dientes. Son de un rojo brillante como el cinabrio. Incluso al sonreír, los dientes blancos permanecen ocultos. La persona disfruta de riqueza, honores y prosperidad."
+    },
+
+    "mouth2": {
+      "name": "Boca de luna ascendente",
+      "description": "La boca se curva hacia arriba como una luna creciente. Los dientes son blancos y los labios rojos. La persona posee amplios conocimientos literarios y una excelente reputación. Finalmente pasa a formar parte de los funcionarios de la corte imperial."
+    },
+
+    "mouth1": {
+      "name": "Boca de arco curvado",
+      "description": "La boca recuerda a un arco al que acaban de colocar la cuerda. Ambos labios son carnosos, gruesos y de un rojo intenso. La persona tiene un espíritu claro y una vitalidad fresca. Sus talentos reciben reconocimiento y le proporcionan prosperidad y buena fortuna."
+    },
+
+    "mouth8": {
+      "name": "Boca de buey",
+      "description": "Ambos labios son gruesos y consistentes. La persona disfruta de abundante alimento y vestido durante toda su vida. Bajo una apariencia algo ruda se esconde una mente ingeniosa. Disfruta de prosperidad, salud y bendiciones duraderas."
+    },
+
+    "mouth7": {
+      "name": "Boca de dragón",
+      "description": "Ambos labios son carnosos y simétricos. Las comisuras están excepcionalmente bien definidas. La persona es capaz de ordenar a otros que se reúnan o se dispersen y sabe ejercer la autoridad según las circunstancias. Podría alcanzar la excepcional distinción de llevar un cinturón de jade."
+    },
+
+    "mouth6": {
+      "name": "Boca de tigre",
+      "description": "La boca es grande y ancha, aunque se cierra de manera ordenada. Se dice que es suficientemente grande para contener un puño. Incluso sin alcanzar una posición noble, la persona se vuelve extremadamente rica. Acumula jade y oro y disfruta de la vida."
+    },
+
+    "mouth5": {
+      "name": "Boca de oveja",
+      "description": "La boca carece de vello facial y tiene una forma alargada y puntiaguda. Ambos labios son finos y se consideraban poco atractivos. La persona come de una manera que recuerda a un perro. Experimenta pobreza, una posición social baja y repetidas desgracias."
+    },
+
+    "mouth12": {
+      "name": "Boca de cerdo",
+      "description": "El labio superior es largo, áspero y ancho. El inferior es pequeño y puntiagudo, y la saliva se acumula en las comisuras. La persona engaña y calumnia a los demás y posee un corazón peligroso. Su vida podría terminar en mitad de un viaje."
+    },
+
+    "mouth11": {
+      "name": "Boca que sopla el fuego",
+      "description": "La boca permanece abierta como si estuviera soplando sobre el fuego. Los labios sobresalen y resulta difícil conseguir alimento y vestido. La persona suele experimentar pobreza y una muerte prematura. Incluso las ventajas heredadas acaban desapareciendo."
+    },
+
+    "mouth10": {
+      "name": "Boca arrugada",
+      "description": "Las arrugas de los labios crean la apariencia de alguien que está llorando. Incluso si vive muchos años, la persona permanece sola. La comodidad de los primeros años da paso al declive durante la vejez. Incluso un hijo único podría morir prematuramente."
+    },
+
+    "mouth9": {
+      "name": "Boca de cereza",
+      "description": "Los labios son rojos como el colorete. Los dientes están muy juntos, como semillas de granada. La sonrisa recuerda a una flor de loto sostenida entre los labios y transmite delicadeza y felicidad. La persona posee una inteligencia excepcional y podría vestir las túnicas púrpuras de los altos funcionarios."
+    },
+
+    "mouth16": {
+      "name": "Boca de mono",
+      "description": "Los labios largos son favorables. Resulta especialmente deseable que el surco entre la nariz y el labio superior recuerde al bambú partido. La persona disfruta de provisiones abundantes durante toda su vida. Posee la longevidad de una grulla y una tortuga, además de salud y felicidad."
+    },
+
+    "mouth15": {
+      "name": "Boca de pez gato",
+      "description": "La boca es ancha y sus comisuras son bajas y puntiagudas. Los labios son finos y poco redondeados. La persona experimenta pobreza y una posición social baja. Su vida podría terminar de manera inesperada."
+    },
+
+    "mouth14": {
+      "name": "Boca de carpín",
+      "description": "La boca es pequeña. La persona lucha durante toda su vida para conseguir suficiente alimento y vestido. Su vitalidad está debilitada y su espíritu agotado. Experimenta la ruina económica y vaga de un lugar a otro sin un hogar estable."
+    },
+
+    "mouth13": {
+      "name": "Boca de barco volcado",
+      "description": "Las comisuras recuerdan a un barco volcado y dañado. Los labios presentan un color oscuro y apagado, parecido al de la carne de res. La persona podría acabar viviendo de la mendicidad. Su vida está llena de pobreza y dificultades."
+    },
+
+
+    "ear4": {
+      "name": "Orejas de metal",
+      "description": "Las orejas se elevan aproximadamente una pulgada china por encima de las cejas. Los bordes superiores son pequeños, las orejas más pálidas que el rostro y los lóbulos cuelgan hacia abajo. La persona alcanza riqueza y fama tanto dentro como fuera de la corte imperial. Sin embargo, la pérdida de sus hijos podría traerle soledad durante la vejez."
+    },
+
+    "ear3": {
+      "name": "Orejas de madera",
+      "description": "Los bordes exteriores sobresalen, mientras que los contornos interiores se orientan en la dirección opuesta. Los vínculos familiares son débiles. La persona tiene dificultades para mantener a su familia. Si los demás rasgos faciales son favorables, lleva una vida corriente. De lo contrario, cae en la pobreza."
+    },
+
+    "ear2": {
+      "name": "Orejas de agua",
+      "description": "Las orejas son gruesas, redondeadas y se sitúan por encima de las cejas. Permanecen pegadas a la cabeza y poseen lóbulos colgantes. Su textura es firme y presentan un brillo rojizo saludable. La persona alcanza una posición distinguida y una vida próspera."
+    },
+
+    "ear1": {
+      "name": "Orejas de fuego",
+      "description": "Las orejas se elevan por encima de las cejas. Sus bordes superiores son puntiagudos y los contornos interiores se vuelven hacia fuera. Incluso los lóbulos colgantes ofrecen pocas ventajas. Si se combinan con determinadas formas de la nariz y los párpados inferiores, la persona podría vivir muchos años pero llegar a la vejez sin hijos."
+    },
+
+    "ear8": {
+      "name": "Orejas de tierra",
+      "description": "Las orejas son firmes, gruesas, grandes y carnosas. Un tono rojizo saludable resulta especialmente favorable. La persona disfruta de riqueza duradera, prestigio y relaciones familiares armoniosas. Incluso con el cabello blanco, conserva una apariencia juvenil."
+    },
+
+    "ear7": {
+      "name": "Orejas de ficha de juego",
+      "description": "Las orejas son redondas y sus contornos interiores y exteriores se sostienen mutuamente. La persona construye un hogar próspero mediante su propio esfuerzo. Incluso con una herencia modesta, consigue crear su propia fortuna. Durante la madurez podría poseer una riqueza comparable a la del legendario comerciante Tao Zhu."
+    },
+
+    "ear6": {
+      "name": "Orejas de tigre",
+      "description": "Las orejas son pequeñas y sus contornos interiores y exteriores están incompletos. Resulta especialmente notable que no sean visibles al mirar el rostro de frente. La persona disfruta asumiendo riesgos. Podría alcanzar una posición distinguida y poseer una presencia imponente."
+    },
+
+    "ear5": {
+      "name": "Orejas de pluma de flecha",
+      "description": "Las partes superiores se elevan considerablemente por encima de las cejas. Las inferiores recuerdan a las plumas de una flecha y carecen de lóbulos colgantes. Incluso una enorme fortuna heredada podría ser despilfarrada. La persona acaba vagando de un lugar a otro."
+    },
+
+    "ear12": {
+      "name": "Orejas de cerdo",
+      "description": "El borde exterior está presente, pero el contorno interior es poco definido. Las orejas pueden ser gruesas y orientarse hacia delante o hacia atrás, a veces con lóbulos colgantes. Incluso la riqueza y el prestigio ofrecen una protección limitada. La vejez trae numerosos peligros y desgracias."
+    },
+
+    "ear11": {
+      "name": "Orejas bajas e invertidas",
+      "description": "Las orejas están situadas en una posición baja, con los contornos interiores invertidos y los bordes abiertos. La persona experimenta soledad y pérdidas económicas durante la infancia. La riqueza familiar desaparece gradualmente. Podría acabar muriendo sin nadie que se ocupe de su entierro."
+    },
+
+    "ear10": {
+      "name": "Orejas que llegan a los hombros",
+      "description": "Las orejas son gruesas y carnosas, y sus lóbulos cuelgan hacia los hombros. Se elevan por encima de las cejas y poseen un color brillante y saludable. Junto con una cabeza redondeada y una frente luminosa, crean una apariencia extraordinaria. La persona podría incluso alcanzar la dignidad imperial."
+    },
+
+    "ear9": {
+      "name": "Orejas pegadas a la cabeza",
+      "description": "Ambas orejas permanecen muy cerca del cráneo, con contornos interiores y exteriores firmes. Su relación con las cejas y los ojos indica una capacidad excepcional. Los familiares y hermanos de la persona alcanzan riqueza y prestigio. Su buena reputación perdura durante generaciones."
+    },
+
+    "ear16": {
+      "name": "Orejas en flor",
+      "description": "Los bordes exteriores se abren como flores y son excepcionalmente delgados. Incluso cuando los huesos subyacentes son prominentes, ofrecen pocos beneficios. La persona podría perder una enorme fortuna. La vejez trae pobreza y decadencia."
+    },
+
+    "ear15": {
+      "name": "Orejas que atrapan el viento",
+      "description": "Ambas orejas sobresalen hacia delante como si atraparan el viento. La persona pierde tanto su propia riqueza como las propiedades heredadas de sus antepasados. La juventud es cómoda, pero el declive comienza durante la madurez. La vejez transcurre en soledad y pobreza."
+    },
+
+    "ear14": {
+      "name": "Orejas de rata",
+      "description": "Las orejas se elevan de forma pronunciada y sus raíces son puntiagudas e invertidas. Incluso cuando se sitúan por encima de los ojos, no traen prosperidad. La persona comete pequeños robos repetidamente. Sus últimos años traen la ruina y un posible encarcelamiento."
+    },
+
+    "ear13": {
+      "name": "Orejas de burro",
+      "description": "Los contornos interiores y exteriores están presentes y las orejas pueden ser gruesas. Sin embargo, su suavidad, debilidad y lóbulos colgantes se consideraban desfavorables. La persona experimenta pobreza y sufrimiento. Sus últimos años están marcados por el fracaso y la incertidumbre."
+    }
+
+  }
+}
