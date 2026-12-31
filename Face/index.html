@@ -1,7 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-    <script src="JS/features.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Depicting Characteristics</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="JS/features.js" defer></script>
     <script src="JS/questions.js" defer></script>
     <script src="JS/scoring.js" defer></script>
     <script src="JS/portrait.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/meanings.js" defer></script>
     <script src="JS/main.js" defer></script>
 </head>
+
+<body>
+
+    <!-- Language selector -->
+
+<div class="language-panel">
+
+  <img src="../images/Face/translateicon.png"
+       alt=""
+       class="language-icon">
+
+  <select id="languageSelect" aria-label="Language">
+    <option value="en">English</option>
+    <option value="ko">한국어</option>
+    <option value="zh">中文</option>
+    <option value="ja">日本語</option>
+  </select>
+
+</div>
+
+
+  <!-- Main page -->
+
+<section id="home">
+
+  <div class="preview-panel">
+
+    <div id="preview" aria-hidden="true"></div>
+
+    <button id="pauseButton">Play</button>
+
+  </div>
+
+  <div class="intro-panel">
+
+    <h1>
+      Depicting<br>
+      Characteristics
+    </h1>
+
+    <p>
+  A portrait generated from your personality,
+  using facial illustrations from
+  <i>Sancai Tuhui</i> (三才圖會, 1609).
+</p>
+
+    <button id="startButton">Start →</button>
+
+  </div>
+  <!-- Original book illustrations -->
+
+<div class="book-panel" aria-hidden="true">
+
+  <div id="bookTrack"></div>
+
+</div>
+
+
+</section>
+
+<!-- Questionnaire page -->
+
+<section id="quiz" hidden>
+
+  <!-- Generated portrait -->
+
+  <div id="matches" role="img"></div>
+
+
+  <!-- Questions -->
+
+  <div id="questionnaire">
+
+    <div id="progress"></div>
+
+    <h2 id="questionText" tabindex="-1"></h2>
+
+    <div id="options"></div>
+
+  </div>
+
+
+  <!-- Final result -->
+
+  <div id="result" hidden>
+
+    <h2 id="resultTitle" tabindex="-1">
+      Your Portrait
+    </h2>
+
+    <div id="featureNames"></div>
+
+    <p class="historical-note">
+    <i>Sancai Tuhui</i> (三才圖會, 1609)<br>
+    The Human Body, Volume VII
+    </p>
+
+    <button id="restartButton">
+      Try again →
+    </button>
+
+  </div>
+
+
+  <!-- Progress bar -->
+
+  <progress id="bar" value="0" max="22"
+            aria-label="Questionnaire progress">
+  </progress>
+
+</section>
+
+
+</body>
+</html>

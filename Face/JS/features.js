@@ -389,7 +389,17 @@ const noses = [
   new FacialFeature("Garlic Nose", "nose", 12, {
     financialComfort: 0.75
   }),
+    new FacialFeature("Dog Nose", "nose", 16, {
+    financialComfort: 0.25
+    }),
 
+    new FacialFeature("Sword-Blade Nose", "nose", 13, {
+    financialComfort: 0.25
+    }),
+
+    new FacialFeature("Crooked and Sunken Nose", "nose", 20, {
+    financialComfort: 0.25
+    }),
   new FacialFeature("Filled Bag Nose", "nose", 11, {
     financialComfort: 1,
     socialStatus: 0.75
@@ -405,7 +415,7 @@ const noses = [
     kindness: 0
   }),
 
-  new FacialFeature("Dog Nose", "nose", 16, {}),
+
 
   new FacialFeature("Crucian Carp Nose", "nose", 15, {
     financialComfort: 0
@@ -413,9 +423,8 @@ const noses = [
 
   new FacialFeature("Three-Bend Nose", "nose", 14, {}),
 
-  new FacialFeature("Sword-Blade Nose", "nose", 13, {}),
 
-  new FacialFeature("Crooked and Sunken Nose", "nose", 20, {}),
+
 
   new FacialFeature("Solitary Peak Nose", "nose", 19, {
     financialComfort: 0.25

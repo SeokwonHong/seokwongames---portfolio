@@ -1,0 +1,718 @@
+{
+  "features": {
+    "eyebrows4": {
+      "name": "Ghost Eyebrows",
+      "description": "Coarse eyebrows pressing heavily upon the eyes indicate an unkind heart. Such a person pretends to practise kindness and righteousness while secretly harbouring malicious intentions. They have little interest in honest occupations and constantly think of supporting themselves through theft.",
+      "scan": "eyebrows1",
+      "column": 3
+    },
+    "eyebrows3": {
+      "name": "Scattered Eyebrows",
+      "description": "Throughout life, wealth repeatedly rises and falls. There is enough money for ordinary needs, yet little remains. The person appears friendly outwardly but is emotionally distant inside. Their fortune fluctuates, leaving them continually dissatisfied.",
+      "scan": "eyebrows1",
+      "column": 2
+    },
+    "eyebrows2": {
+      "name": "Pale and Thin Eyebrows",
+      "description": "Short, sparse eyebrows accompanied by long eyes. In youth, the person's apparent wealth is greater than their actual possessions. Even with favourable facial features, prosperity does not last. A dull spirit and clouded vitality indicate death away from home.",
+      "scan": "eyebrows1",
+      "column": 1
+    },
+    "eyebrows1": {
+      "name": "Broom Eyebrows",
+      "description": "The eyebrows begin neatly and gradually spread outward. Brothers lack affection for one another and harbour jealousy and deceit. One or two may leave no descendants. In old age, wealth declines.",
+      "scan": "eyebrows1",
+      "column": 0
+    },
+    "eyebrows8": {
+      "name": "Sharp Knife Eyebrows",
+      "description": "Coarse and threatening eyebrows indicate a cunning and dangerous heart. The person pretends to be friendly when meeting others. They are stubborn, ambitious and violent. Their conduct may eventually lead to punishment and death.",
+      "scan": "eyebrows2",
+      "column": 3
+    },
+    "eyebrows7": {
+      "name": "Eight-Shaped Eyebrows",
+      "description": "The inner ends are sparse, while the outer ends spread downward over the region of marriage. Even after several marriages, a lasting union remains difficult. There is enough wealth for life, but the person must eventually depend upon an adopted child.",
+      "scan": "eyebrows2",
+      "column": 2
+    },
+    "eyebrows6": {
+      "name": "Arhat Eyebrows",
+      "description": "These eyebrows are considered highly unfavourable. Marriage and children come late, and early life is difficult. Only after taking a concubine in later life may the person have a son. Their principal wife remains childless, and loneliness follows.",
+      "scan": "eyebrows2",
+      "column": 1
+    },
+    "eyebrows5": {
+      "name": "Dragon Eyebrows",
+      "description": "Elegant, curved eyebrows with relatively sparse hairs. Six or seven brothers may all attain positions at the imperial court. Both parents enjoy long lives and honour. The person rises above ordinary people and becomes exceptional.",
+      "scan": "eyebrows2",
+      "column": 0
+    },
+    "eyebrows12": {
+      "name": "Willow-Leaf Eyebrows",
+      "description": "The eyebrows are somewhat coarse, yet refinement can be found within their roughness. Relationships with relatives are distant, and children arrive late. The person is loyal and trustworthy toward friends. With the support of influential people, they achieve prosperity and fame.",
+      "scan": "eyebrows3",
+      "column": 3
+    },
+    "eyebrows11": {
+      "name": "Sword Eyebrows",
+      "description": "Long and elegant eyebrows resembling the outline of a mountain forest. The person possesses authority, intelligence and the ability to assist a ruler. Even if born poor, they soon attain honourable distinction. Their descendants continue to prosper.",
+      "scan": "eyebrows3",
+      "column": 2
+    },
+    "eyebrows10": {
+      "name": "Lion Eyebrows",
+      "description": "Coarse, thick eyebrows are favourable when accompanied by prominently positioned eyes. Success comes relatively late. If the three divisions of the face harmonize with the appearance of a lion, wealth and honour become especially brilliant in old age.",
+      "scan": "eyebrows3",
+      "column": 1
+    },
+    "eyebrows9": {
+      "name": "Neat at the Beginning, Sparse at the End",
+      "description": "The eyebrows begin clearly and become scattered toward the ends, retaining a sense of refinement. Fame and wealth remain ordinary during youth. In middle and later life, both reputation and material success improve. The person's achievements bring honour to the household.",
+      "scan": "eyebrows3",
+      "column": 0
+    },
+    "eyebrows16": {
+      "name": "Light and Refined Eyebrows",
+      "description": "Elegant, curved and long eyebrows with slightly sparse ends. The person rises rapidly and gains recognition in the imperial capital. They enjoy prosperity and harmonious relationships with siblings. Friendships remain as sincere as when they first began.",
+      "scan": "eyebrows4",
+      "column": 3
+    },
+    "eyebrows15": {
+      "name": "Short and Refined Eyebrows",
+      "description": "Short, elegant eyebrows indicate longevity. Two distinguished members of the family may achieve scholarly success together. The person always keeps promises made to friends. Their children also possess loyalty, filial devotion, kindness and integrity.",
+      "scan": "eyebrows4",
+      "column": 2
+    },
+    "eyebrows14": {
+      "name": "Spiral Eyebrows",
+      "description": "Eyebrows resembling a spiralling shell are rarely seen. They are particularly suitable for someone who exercises authority. They are unfavourable for ordinary people, yet especially fitting for heroic military officials.",
+      "scan": "eyebrows4",
+      "column": 1
+    },
+    "eyebrows13": {
+      "name": "Straight-Line Eyebrows",
+      "description": "The hairs are clear and evenly arranged from beginning to end. The person enjoys remarkable wealth, honour and longevity. They achieve success in the examinations at an early age. Husband and wife remain respectful toward one another until their hair turns white.",
+      "scan": "eyebrows4",
+      "column": 0
+    },
+    "eyebrows20": {
+      "name": "Resting Silkworm Eyebrows",
+      "description": "Gracefully curved eyebrows indicate a clever mind. The person understands how to adapt to circumstances and is pleasant to others. They may achieve first place in the examinations at a young age. However, relationships between siblings may lack affection.",
+      "scan": "eyebrows5",
+      "column": 3
+    },
+    "eyebrows19": {
+      "name": "Crescent-Moon Eyebrows",
+      "description": "Clear eyebrows and elegant eyes are especially favourable. It is even better when the eyebrow ends reach toward the temples. Brothers live harmoniously and enjoy wealth and distinction. The person eventually passes the examinations and serves at the imperial court.",
+      "scan": "eyebrows5",
+      "column": 2
+    },
+    "eyebrows18": {
+      "name": "Tiger Eyebrows",
+      "description": "Although these eyebrows are coarse, they possess natural authority. The person is courageous, ambitious and capable of great achievements. Even without great wealth, they eventually attain high status. They enjoy a long life, although their siblings may suffer misfortune.",
+      "scan": "eyebrows5",
+      "column": 1
+    },
+    "eyebrows17": {
+      "name": "Small Broom Eyebrows",
+      "description": "The eyebrows appear thick and large, yet the individual hairs are fine. They extend toward the temples without becoming dry at the ends. Brothers become estranged and travel in opposite directions. Misfortune among close relatives is difficult to avoid.",
+      "scan": "eyebrows5",
+      "column": 0
+    },
+    "eyebrows24": {
+      "name": "Broad and Short Eyebrows",
+      "description": "Short, elegant eyebrows with clear hairs and slightly yellow ends. It is particularly favourable when the inner hairs stand upright. Money comes and goes, making savings difficult. The person has talented children, a harmonious marriage and capable siblings.",
+      "scan": "eyebrows6",
+      "column": 3
+    },
+    "eyebrows23": {
+      "name": "Elegant Eyebrows",
+      "description": "Long, graceful eyebrows extending toward the temples and hairline. The person is intelligent and succeeds in the examinations early. Younger brothers are respectful and elder brothers affectionate. The family earns a good reputation.",
+      "scan": "eyebrows6",
+      "column": 2
+    },
+    "eyebrows22": {
+      "name": "Interrupted Eyebrows",
+      "description": "Pale or yellowish eyebrows containing tangled or interrupted hairs. Brothers become estranged or suffer misfortune. Wealth repeatedly increases and declines. The mother dies first, followed by the father.",
+      "scan": "eyebrows6",
+      "column": 1
+    },
+    "eyebrows21": {
+      "name": "Crossing Eyebrows",
+      "description": "These eyebrows are considered particularly unlucky. The person may be imprisoned during middle or later life. The household falls into ruin, affecting both elder and younger brothers. The father and mother become separated, one in the west and the other in the east.",
+      "scan": "eyebrows6",
+      "column": 0
+    },
+    "eye4": {
+      "name": "Dragon Eyes",
+      "description": "The black and white portions are clearly distinguished, and the eyes possess a brilliant spirit. The contours are long, the eyes large and their vitality contained within. Such eyes predict extraordinary wealth and distinction. The person may eventually assist an enlightened emperor.",
+      "scan": "eyes1",
+      "column": 3
+    },
+    "eye3": {
+      "name": "Phoenix Eyes",
+      "description": "Long and graceful eyes naturally indicate noble status. Their light is elegant and their spirit clear. The person is intelligent and wise, achieving fame and official recognition. They surpass even the most talented individuals.",
+      "scan": "eyes1",
+      "column": 2
+    },
+    "eye2": {
+      "name": "Monkey Eyes",
+      "description": "The dark pupils turn upward, and the surrounding contours rise sharply. The eyes move cleverly and appropriately. If these characteristics are complete, the person enjoys genuine wealth and distinction. They are fond of fruit and tend to lower their head while sitting.",
+      "scan": "eyes1",
+      "column": 1
+    },
+    "eye1": {
+      "name": "Tortoise Eyes",
+      "description": "Round pupils conceal a refined spirit. Several delicate lines appear above the eyes. The person enjoys peace, health, longevity and abundant provisions. These blessings extend to their descendants.",
+      "scan": "eyes1",
+      "column": 0
+    },
+    "eye8": {
+      "name": "Elephant Eyes",
+      "description": "The upper and lower contours are graceful. The eyes are narrow and long. The person is kind and gentle. Wealth and honour arrive at the appropriate time, followed by a long and peaceful life.",
+      "scan": "eyes2",
+      "column": 3
+    },
+    "eye7": {
+      "name": "Magpie Eyes",
+      "description": "Elegant, elongated markings appear above the eyes. The person is honest, dependable and loyal throughout life. Early success may appear ordinary. Later life becomes increasingly prosperous.",
+      "scan": "eyes2",
+      "column": 2
+    },
+    "eye6": {
+      "name": "Lion Eyes",
+      "description": "Large and imposing eyes accompany a somewhat wild temperament. Coarse eyebrows give this appearance additional dignity. The person neither seeks excessive wealth nor governs cruelly. They practise benevolent government and enjoy wealth, health and longevity.",
+      "scan": "eyes2",
+      "column": 1
+    },
+    "eye5": {
+      "name": "Tiger Eyes",
+      "description": "Large eyes with pale golden-yellow irises. The pupils may be short or round. The person is strong-willed, serious and steady. They enjoy wealth and honour throughout life, although their children may suffer misfortune.",
+      "scan": "eyes2",
+      "column": 0
+    },
+    "eye12": {
+      "name": "Ox Eyes",
+      "description": "The eyes are large and round. Their vision appears somewhat indistinct at both near and distant objects. The person accumulates enormous wealth. Their lifespan is long, and their prosperity continues until death.",
+      "scan": "eyes3",
+      "column": 3
+    },
+    "eye11": {
+      "name": "Peacock Eyes",
+      "description": "The contours are clear and the pupils dark and shining. There is more coloured iris than white. The person is fierce and strong-willed, yet values cleanliness and personal integrity. Their prosperity continues throughout life, and their name becomes widely known.",
+      "scan": "eyes3",
+      "column": 2
+    },
+    "eye10": {
+      "name": "Mandarin Duck Eyes",
+      "description": "The eyes are elegant, moist and slightly reddish. They are round, somewhat prominent and possess a romantic charm. Husband and wife enjoy affection and harmony. However, great wealth and status may encourage excessive sexual indulgence.",
+      "scan": "eyes3",
+      "column": 1
+    },
+    "eye9": {
+      "name": "Singing Phoenix Eyes",
+      "description": "The upper contours rise distinctly. The person looks steadily while keeping their inner spirit concealed. In middle age, they encounter influential people. They bring glory to their ancestors and transform the fortunes of their household.",
+      "scan": "eyes3",
+      "column": 0
+    },
+    "eye16": {
+      "name": "Sleeping Phoenix Eyes",
+      "description": "The gaze is level and direct. The person's smile is gentle, and their appearance naturally refined. They are tolerant and generous toward others. Their wealth and distinction are worthy of admiration.",
+      "scan": "eyes4",
+      "column": 3
+    },
+    "eye15": {
+      "name": "Auspicious Phoenix Eyes",
+      "description": "Both eyes are clear, with evenly balanced corners. The contours are long and elegant, carrying the suggestion of a slight smile. The eyes possess a steady and luminous spirit. The person's literary reputation reaches the highest institutions of the imperial court.",
+      "scan": "eyes4",
+      "column": 2
+    },
+    "eye14": {
+      "name": "Wild Goose Eyes",
+      "description": "The pupils resemble black lacquer tinged with golden yellow. The upper and lower contours are both long. The person becomes a respectful and composed official. Their siblings also earn distinguished reputations.",
+      "scan": "eyes4",
+      "column": 1
+    },
+    "eye13": {
+      "name": "Yin-Yang Eyes",
+      "description": "The two eyes differ in size and appearance. Although bright, they look sideways at others. The person says one thing while thinking another and lacks sincerity. They accumulate wealth through cunning schemes and spend little.",
+      "scan": "eyes4",
+      "column": 0
+    },
+    "eye20": {
+      "name": "Crane-Shaped Eyes",
+      "description": "The upper contours extend gracefully toward the temples. The black and white portions are clearly separated. The person looks directly ahead and is naturally likeable. They possess broad understanding, distinction and honour.",
+      "scan": "eyes5",
+      "column": 3
+    },
+    "eye19": {
+      "name": "Goose Eyes",
+      "description": "Several graceful lines extend toward the temples. The gaze is clear and the spirit enduring. The dark portion is greater than the white. The person is kind-hearted and enjoys lasting prosperity and a peaceful old age.",
+      "scan": "eyes5",
+      "column": 2
+    },
+    "eye18": {
+      "name": "Peach-Blossom Eyes",
+      "description": "Peach-blossom eyes are considered unfavourable for both men and women. The person smiles at everyone they meet, their eyes shining with a captivating watery light. Their eyelids appear moist, and they glance sideways. They devote themselves to pleasure, amusement and romantic encounters.",
+      "scan": "eyes5",
+      "column": 1
+    },
+    "eye17": {
+      "name": "Drunken Eyes",
+      "description": "Red and yellow colours mix within the eyes, producing an unstable shine. The person appears intoxicated or bewildered, with a confused mind. The text associates these eyes with sexual indulgence in women and premature death in men. Even Buddhist monks and Daoist priests are said to become sexually undisciplined.",
+      "scan": "eyes5",
+      "column": 0
+    },
+    "eye24": {
+      "name": "Crane Eyes",
+      "description": "The eyes are elegant and spirited, with clearly distinguished black and white. Their inner vitality remains concealed. The person possesses towering ambition and achieves fame. They may eventually become a senior minister.",
+      "scan": "eyes6",
+      "column": 3
+    },
+    "eye23": {
+      "name": "Sheep Eyes",
+      "description": "The pupils are pale and slightly yellow. Their spirit is unclear, and the eyes appear covered by a thin veil. Even when ancestral wealth exists, the person cannot enjoy it. Poverty follows during middle and later life.",
+      "scan": "eyes6",
+      "column": 2
+    },
+    "eye22": {
+      "name": "Fish Eyes",
+      "description": "The eyes protrude and appear dull and watery. The gaze seems to drift across both near and distant objects. These eyes are associated with premature death. The verse particularly warns of death during infancy.",
+      "scan": "eyes6",
+      "column": 1
+    },
+    "eye21": {
+      "name": "Horse Eyes",
+      "description": "The eyelids are broad and triangular, with exposed pupils. Even without sadness, the area beneath the eyes remains wet. A thin face and stretched skin make the appearance less favourable. The person experiences hardship involving their wife and children and spends life constantly occupied.",
+      "scan": "eyes6",
+      "column": 0
+    },
+    "eye28": {
+      "name": "Pig Eyes",
+      "description": "The whites are clouded, the pupils exposed and the dark portions hazy. The eyelids are thick and loose. The person possesses a violent and fierce temperament. Even wealth and distinction cannot protect them from punishment for serious crimes.",
+      "scan": "eyes7",
+      "column": 3
+    },
+    "eye27": {
+      "name": "Snake Eyes",
+      "description": "The person's heart is said to be as poisonous as a snake. The eyes are reddish, round and exposed, with fine red markings. They are extremely cunning and deceptive, resembling wolves and tigers. The verse even describes a son who strikes his own father.",
+      "scan": "eyes7",
+      "column": 2
+    },
+    "eye26": {
+      "name": "Pigeon Eyes",
+      "description": "The eyes are yellow, small, prominent and round. The person shakes their head, moves their knees and sits at an angle. Both men and women are associated with sexual excess. They display little sincerity and considerable falsehood.",
+      "scan": "eyes7",
+      "column": 1
+    },
+    "eye25": {
+      "name": "Luan Bird Eyes",
+      "description": "The tip of the nose is large and round, while the eyes are slightly elongated. The person walks quickly and speaks pleasantly. They attain distinction, remain close to the ruler and receive important responsibilities. The verse compares their favour at court to that enjoyed by the celebrated white parrot known as the Snow-Robed Maiden.",
+      "scan": "eyes7",
+      "column": 0
+    },
+    "eye32": {
+      "name": "Wolf Eyes",
+      "description": "The pupils are yellow, and the gaze appears almost deranged. The person is greedy, mean and confused. They make numerous mistakes through panic and mental disorder. Their life is spent in recklessness and violence.",
+      "scan": "eyes8",
+      "column": 3
+    },
+    "eye31": {
+      "name": "Resting Rhinoceros Eyes",
+      "description": "A round head, large eyes, thick eyebrows, long hairs inside the ears and a substantial body. The person is intelligent and capable of reaching the highest ministerial positions. They possess wealth and honour. Their lifespan is as enduring as a pine tree.",
+      "scan": "eyes8",
+      "column": 2
+    },
+    "eye30": {
+      "name": "Egret Eyes",
+      "description": "The eyes are yellow and the body exceptionally clean. The person's movements are swaying and hesitant. The eyebrows are contracted, the body elongated and the legs thin. Even great wealth eventually gives way to poverty.",
+      "scan": "eyes8",
+      "column": 1
+    },
+    "eye29": {
+      "name": "Ape Eyes",
+      "description": "The eyes are slightly yellow and open upward. The person looks upward frequently, possessing a clever but suspicious mind. Their reputation may exceed their actual abilities. They have many intelligent children but may eventually become entertainers of little distinction.",
+      "scan": "eyes8",
+      "column": 0
+    },
+    "eye36": {
+      "name": "Deer Eyes",
+      "description": "The eyes are dark, with long contours. The person walks swiftly and possesses a firm temperament. They value righteousness and withdraw into secluded mountains and forests. Their blessings and prosperity are extraordinary.",
+      "scan": "eyes9",
+      "column": 3
+    },
+    "eye35": {
+      "name": "Bear Eyes",
+      "description": "The pupils are round, although different from those of a pig. The person possesses great physical strength but uses it with foolish aggression. They cannot remain seated for long and breathe heavily. The final line contains an obscure historical allusion concerning the destruction of the Ao clan.",
+      "scan": "eyes9",
+      "column": 2
+    },
+    "eye34": {
+      "name": "Shrimp Eyes",
+      "description": "The person is thoughtful and has a striking appearance. They display a courageous and commanding presence. They encounter difficulties during years associated with Fire and achieve success during years associated with Water. Although honour arrives in later life, longevity does not follow.",
+      "scan": "eyes9",
+      "column": 1
+    },
+    "eye33": {
+      "name": "Crab Eyes",
+      "description": "The pupils protrude. The person is stubborn and foolish, naturally fond of wandering among rivers and lakes. Even if they have children, they cannot expect their support in old age. They should have little expectation of filial devotion.",
+      "scan": "eyes9",
+      "column": 0
+    },
+    "eye39": {
+      "name": "Swallow Eyes",
+      "description": "A small mouth, red lips and frequent movements of the head. The eyes are deep-set, with clear black and white portions. The person speaks quickly and precisely while remaining trustworthy. Despite their cleverness and hard work, they achieve little beyond sufficient food and clothing.",
+      "scan": "eyes10",
+      "column": 3
+    },
+    "eye38": {
+      "name": "Partridge Eyes",
+      "description": "The eyes are reddish-yellow, and the face carries a reddish complexion. The person shakes their head while walking and lacks an imposing appearance. They have a small body and small ears and frequently look toward the ground. They struggle to enjoy abundance throughout life.",
+      "scan": "eyes10",
+      "column": 2
+    },
+    "eye37": {
+      "name": "Cat Eyes",
+      "description": "Yellow pupils and a broad, rounded face. The person is naturally gentle and agreeable, fond of satisfying meals and fresh food. They possess talent and strength and can be trusted with responsibilities. Influential people favour and protect them throughout life.",
+      "scan": "eyes10",
+      "column": 1
+    },
+    "nose4": {
+      "name": "Dragon Nose",
+      "description": "The nose is full and prominent, with a well-proportioned tip. Its root rises straight upward like the horn of a resting rhinoceros. The bridge is straight and properly aligned. The person may attain the highest positions of authority.",
+      "scan": "nose1",
+      "column": 3
+    },
+    "nose3": {
+      "name": "Tiger Nose",
+      "description": "The nose is rounded and harmonious, concealing the nostrils. Its sides are smoothly integrated. The root is broad, and the bridge has no deviation. The person enjoys exceptional wealth, honour and reputation.",
+      "scan": "nose1",
+      "column": 2
+    },
+    "nose2": {
+      "name": "Foreign Sheep Nose",
+      "description": "A large nose with a full tip and equally substantial sides. The root and bridge display no exposed ridge. The person achieves great distinction. Their wealth may rival that of Shi Chong, a historical figure famous for enormous riches.",
+      "scan": "nose1",
+      "column": 1
+    },
+    "nose1": {
+      "name": "Lion Nose",
+      "description": "The root and bridge are relatively low and flat. The tip is large and proportionate to the sides. When accompanied by a complete lion-like appearance, it indicates genuine wealth and distinction. Otherwise, the person's apparent wealth may be misleading.",
+      "scan": "nose1",
+      "column": 0
+    },
+    "nose8": {
+      "name": "Hanging Gallbladder Nose",
+      "description": "The nose resembles a suspended gallbladder. The tip is evenly rounded, and the root remains uninterrupted and straight. The sides are small and subtle. Wealth and honour arrive during the prime of life.",
+      "scan": "nose2",
+      "column": 3
+    },
+    "nose7": {
+      "name": "Resting Rhinoceros Nose",
+      "description": "The bridge rises toward the forehead. The root extends upward through the space between the eyebrows. There is sufficient flesh to conceal the bone without excessive fullness. A clear spirit accompanies advancement to the highest ministerial positions.",
+      "scan": "nose2",
+      "column": 2
+    },
+    "nose6": {
+      "name": "Ox Nose",
+      "description": "The nose is full, balanced and broad at the root. Both sides are clearly defined. The middle bridge is neither excessively high nor weak. The person accumulates considerable wealth and establishes a prosperous household.",
+      "scan": "nose2",
+      "column": 1
+    },
+    "nose5": {
+      "name": "Cut Bamboo-Tube Nose",
+      "description": "Resembling a section of bamboo, the nose indicates fame, wealth and honour. The tip is straight and evenly positioned. The root is slightly soft and the middle bridge full. The person establishes a prosperous household in middle age.",
+      "scan": "nose2",
+      "column": 0
+    },
+    "nose12": {
+      "name": "Garlic Nose",
+      "description": "The root and bridge are low and relatively small. The sides and tip are full. The person has little affection between siblings yet possesses no malicious intentions. Their household prospers during middle and later life.",
+      "scan": "nose3",
+      "column": 3
+    },
+    "nose11": {
+      "name": "Filled Bag Nose",
+      "description": "The nose resembles a filled pouch. Its sides are small, while the nostril areas are rounded and symmetrical. Wealth remains abundant throughout life. The person achieves official distinction and wears the robes of office.",
+      "scan": "nose3",
+      "column": 2
+    },
+    "nose10": {
+      "name": "Monkey Nose",
+      "description": "The root and middle bridge are flat and broad. The sides are clearly distinguished. The tip is full and reddish, with concealed nostrils. Although wealthy and distinguished, the person may engage in illicit relationships.",
+      "scan": "nose3",
+      "column": 1
+    },
+    "nose9": {
+      "name": "Eagle-Beak Nose",
+      "description": "The bridge forms an exposed ridge and the tip is pointed. It curves toward the lips like the beak of an eagle. Both sides of the nose are short and contracted. The person is malicious, deceitful and cruel, figuratively pecking at the very marrow of others.",
+      "scan": "nose3",
+      "column": 0
+    },
+    "nose16": {
+      "name": "Dog Nose",
+      "description": "A bony prominence rises along the middle bridge. The areas surrounding the tip, sides and nostrils appear hollow. The person possesses a sense of righteousness. However, they may resort to theft when facing poverty.",
+      "scan": "nose4",
+      "column": 3
+    },
+    "nose15": {
+      "name": "Crucian Carp Nose",
+      "description": "The middle bridge rises like the back of a fish. The root is narrow and the tip hangs downward. The person lacks affection from relatives, and the whites of their eyes are exposed. They spend life struggling alone for food and clothing.",
+      "scan": "nose4",
+      "column": 2
+    },
+    "nose14": {
+      "name": "Three-Bend Nose",
+      "description": "A nose with three bends is called Fanyin. A nose with three curves is called Fuyin. Fanyin predicts destruction and loss. Fuyin predicts sorrow and endless tears.",
+      "scan": "nose4",
+      "column": 1
+    },
+    "nose13": {
+      "name": "Sword-Blade Nose",
+      "description": "The bridge protrudes like the back of a blade. The tip lacks flesh, and the nostrils are closed tightly. The person becomes estranged from siblings and loses their children. Life is filled with labour and loneliness.",
+      "scan": "nose4",
+      "column": 0
+    },
+    "nose20": {
+      "name": "Crooked and Sunken Nose",
+      "description": "The bridge is low and depressed, and the root is small. The tip and sides are only slightly visible. Even if premature death and poverty are avoided, the person remains troubled by illness.",
+      "scan": "nose5",
+      "column": 3
+    },
+    "nose19": {
+      "name": "Solitary Peak Nose",
+      "description": "A large, fleshless nose with exposed nostrils. Both cheekbones are low and small, making the nose stand alone like a mountain peak. Despite its size, the person cannot accumulate wealth. Becoming a Buddhist monk or Daoist priest may allow them to escape sorrow.",
+      "scan": "nose5",
+      "column": 2
+    },
+    "nose18": {
+      "name": "Exposed-Ridge Nose",
+      "description": "A thin nose with an exposed bridge and a small root. The appearance is coarse, and the spirit dull. Just as plants wither without nourishing soil, prosperity cannot be sustained. Even a stable life remains lonely and poor.",
+      "scan": "nose5",
+      "column": 1
+    },
+    "nose17": {
+      "name": "Exposed-Nostril Nose",
+      "description": "The nostrils are large, the nose high and its openings elongated. The household lacks sufficient food and clothing. The person experiences hardship and constant labour. They eventually die away from their homeland.",
+      "scan": "nose5",
+      "column": 0
+    },
+    "nose24": {
+      "name": "Water Deer Nose",
+      "description": "A small nose with a pointed tip and exposed nostrils. The surrounding flesh is stretched tightly. The person struggles to preserve inherited property. They experience repeated difficulties and setbacks.",
+      "scan": "nose6",
+      "column": 3
+    },
+    "nose23": {
+      "name": "Orangutan Nose",
+      "description": "The bridge is high, the eyebrows and eyes close together, and the hair coarse. The face is broad, the lips turned upward and the body substantial. The person is generous and possesses considerable virtue. They become a distinguished and heroic individual.",
+      "scan": "nose6",
+      "column": 2
+    },
+    "nose22": {
+      "name": "Deer Nose",
+      "description": "The nose is full and symmetrical, with a particularly rounded tip. The person is generous, quick-moving, righteous and kind. They are easily startled and frequently change their posture. Their blessings and prosperity naturally increase.",
+      "scan": "nose6",
+      "column": 1
+    },
+    "nose21": {
+      "name": "Ape Nose",
+      "description": "The nostrils are small and the mouth rather pointed. The person is reckless, restless and lacking in dignity. Although intelligent, they are easily angered and troubled by worries. They frequently reach out to pick flowers and fruit.",
+      "scan": "nose6",
+      "column": 0
+    },
+    "mouth4": {
+      "name": "Four-Shaped Mouth",
+      "description": "The corners are clear and the lips evenly balanced. Both ends turn slightly upward. The person is intelligent and possesses considerable learning and talent. They achieve wealth, distinction and the privilege of wearing purple official robes.",
+      "scan": "mouth1",
+      "column": 3
+    },
+    "mouth3": {
+      "name": "Square Mouth",
+      "description": "The lips are evenly aligned and conceal the teeth. They are bright red like cinnabar. Even when smiling, the white teeth remain concealed. The person enjoys wealth, honour and prosperity.",
+      "scan": "mouth1",
+      "column": 2
+    },
+    "mouth2": {
+      "name": "Upward-Facing Moon Mouth",
+      "description": "The mouth curves upward like a crescent moon. The teeth are white and the lips red. The person possesses extensive literary knowledge and an excellent reputation. They eventually join the ranks of imperial officials.",
+      "scan": "mouth1",
+      "column": 1
+    },
+    "mouth1": {
+      "name": "Curved Bow Mouth",
+      "description": "The mouth resembles a bow newly fitted with a string. Both lips are full, thick and vividly red. The person's spirit is clear and their vitality refreshing. Their talents are recognized, bringing prosperity and natural blessings.",
+      "scan": "mouth1",
+      "column": 0
+    },
+    "mouth8": {
+      "name": "Ox Mouth",
+      "description": "Both lips are thick and substantial. The person enjoys abundant food and clothing throughout life. Beneath a somewhat rough appearance lies a clever mind. They enjoy prosperity, health and lasting blessings.",
+      "scan": "mouth2",
+      "column": 3
+    },
+    "mouth7": {
+      "name": "Dragon Mouth",
+      "description": "Both lips are full and symmetrical. The corners possess exceptional clarity. The person can command others to gather or disperse and understands how to exercise authority according to circumstances. They may attain the rare distinction of wearing a jade belt.",
+      "scan": "mouth2",
+      "column": 2
+    },
+    "mouth6": {
+      "name": "Tiger Mouth",
+      "description": "The mouth is broad and large, yet closes neatly. It is said to be large enough to accommodate a fist. Even without noble status, the person becomes extremely wealthy. They accumulate jade and gold and enjoy life.",
+      "scan": "mouth2",
+      "column": 1
+    },
+    "mouth5": {
+      "name": "Sheep Mouth",
+      "description": "The mouth lacks facial hair and is long and pointed. Both lips are thin and considered unattractive. The person eats in a manner resembling a dog. They experience poverty, low status and repeated misfortune.",
+      "scan": "mouth2",
+      "column": 0
+    },
+    "mouth12": {
+      "name": "Pig Mouth",
+      "description": "The upper lip is long, coarse and broad. The lower lip is small and pointed, with saliva gathering at the corners. The person deceives and slanders others and possesses a dangerous heart. Their life may end halfway through a journey.",
+      "scan": "mouth7",
+      "column": 3
+    },
+    "mouth11": {
+      "name": "Fire-Blowing Mouth",
+      "description": "The mouth remains open as though blowing upon a fire. The lips protrude, and obtaining food and clothing is difficult. Such a person frequently experiences poverty and premature death. Even inherited advantages eventually disappear.",
+      "scan": "mouth7",
+      "column": 2
+    },
+    "mouth10": {
+      "name": "Wrinkled Mouth",
+      "description": "Wrinkles on the lips create the appearance of someone crying. Even with a long life, the person remains lonely. Early comfort gives way to decline in old age. Even an only son may die prematurely.",
+      "scan": "mouth7",
+      "column": 1
+    },
+    "mouth9": {
+      "name": "Cherry Mouth",
+      "description": "The lips are red like rouge. The teeth are closely arranged like pomegranate seeds. The smile resembles a lotus held within the mouth, conveying gentleness and happiness. The person possesses exceptional intelligence and may wear the purple robes of high office.",
+      "scan": "mouth7",
+      "column": 0
+    },
+    "mouth16": {
+      "name": "Monkey Mouth",
+      "description": "Long lips are favourable. A philtrum resembling split bamboo is especially desirable. The person enjoys abundant provisions throughout life. They possess the longevity of a crane and tortoise, together with health and happiness.",
+      "scan": "nose7",
+      "column": 3
+    },
+    "mouth15": {
+      "name": "Catfish Mouth",
+      "description": "The mouth is wide, with low and pointed corners. The lips are thin and insufficiently rounded. The person experiences poverty and low social standing. Their life may end unexpectedly.",
+      "scan": "nose7",
+      "column": 2
+    },
+    "mouth14": {
+      "name": "Crucian Carp Mouth",
+      "description": "The mouth is small. The person struggles to obtain adequate food and clothing throughout life. Their vitality is clouded and their spirit exhausted. They experience financial ruin and wander without a stable home.",
+      "scan": "nose7",
+      "column": 1
+    },
+    "mouth13": {
+      "name": "Capsized Boat Mouth",
+      "description": "The corners resemble an overturned and damaged boat. The lips possess a dark, dull colour resembling beef. The person may become a beggar. Their life is filled with poverty and hardship.",
+      "scan": "nose7",
+      "column": 0
+    },
+    "ear4": {
+      "name": "Metal Ears",
+      "description": "The ears rise approximately one Chinese inch above the eyebrows. The upper rims are small, the ears paler than the face and the earlobes hanging downward. The person becomes wealthy and famous both within and beyond the imperial court. However, the loss of children may bring loneliness in old age.",
+      "scan": "ear1",
+      "column": 3
+    },
+    "ear3": {
+      "name": "Wood Ears",
+      "description": "The outer rims project outward, while the inner contours turn in the opposite direction. Relationships with relatives are weak. The person struggles to provide for the household. With otherwise favourable facial features, they live an ordinary life. Otherwise, poverty follows.",
+      "scan": "ear1",
+      "column": 2
+    },
+    "ear2": {
+      "name": "Water Ears",
+      "description": "The ears are thick, rounded and positioned above the eyebrows. They lie close to the head and possess hanging earlobes. Their texture is firm, with a healthy reddish shine. The person becomes a distinguished and prosperous individual.",
+      "scan": "ear1",
+      "column": 1
+    },
+    "ear1": {
+      "name": "Fire Ears",
+      "description": "The ears rise above the eyebrows. Their upper rims are pointed, and the inner contours turn outward. Even hanging earlobes offer little advantage. If accompanied by particular formations of the nose and lower eyelids, the person may live long but have no children in old age.",
+      "scan": "ear1",
+      "column": 0
+    },
+    "ear8": {
+      "name": "Earth Ears",
+      "description": "The ears are firm, thick, large and fleshy. A healthy reddish complexion is particularly favourable. The person enjoys lasting wealth, distinction and harmonious family relationships. Even with white hair, they retain a youthful appearance.",
+      "scan": "ear2",
+      "column": 3
+    },
+    "ear7": {
+      "name": "Board-Game Piece Ears",
+      "description": "The ears are round, with the inner and outer contours supporting one another. The person builds a prosperous household through their own efforts. Even with an ordinary inheritance, they establish their own fortune. By middle age, they may possess wealth comparable to that of the legendary merchant Tao Zhu.",
+      "scan": "ear2",
+      "column": 2
+    },
+    "ear6": {
+      "name": "Tiger Ears",
+      "description": "The ears are small, with incomplete inner and outer contours. It is particularly remarkable when they cannot be seen from the front. The person enjoys taking risks. They may achieve distinction and possess an imposing presence.",
+      "scan": "ear2",
+      "column": 1
+    },
+    "ear5": {
+      "name": "Arrow-Feather Ears",
+      "description": "The upper portions rise considerably above the eyebrows. The lower portions resemble arrow feathers and lack hanging earlobes. Even enormous inherited wealth can be squandered. The person eventually wanders from place to place.",
+      "scan": "ear2",
+      "column": 0
+    },
+    "ear12": {
+      "name": "Pig Ears",
+      "description": "The outer rim is present, while the inner contour is indistinct. The ears may be thick and face forward or backward, sometimes possessing hanging lobes. Even wealth and honour provide limited protection. Old age brings numerous dangers and disasters.",
+      "scan": "ear3",
+      "column": 3
+    },
+    "ear11": {
+      "name": "Low and Reversed Ears",
+      "description": "The ears are positioned low, with reversed inner contours and open rims. The person experiences loneliness and financial loss during childhood. Family wealth gradually disappears. They may eventually die without anyone to arrange their burial.",
+      "scan": "ear3",
+      "column": 2
+    },
+    "ear10": {
+      "name": "Shoulder-Reaching Ears",
+      "description": "The ears are thick and full, with lobes hanging toward the shoulders. They extend above the eyebrows and possess a bright, healthy complexion. Together with a rounded head and lustrous forehead, they create an extraordinary appearance. Such a person may attain imperial dignity.",
+      "scan": "ear3",
+      "column": 1
+    },
+    "ear9": {
+      "name": "Ears Close to the Head",
+      "description": "Both ears lie close against the skull, with firm inner and outer contours. Their relationship to the eyebrows and eyes indicates exceptional ability. The person's relatives and siblings become wealthy and distinguished. Their good reputation survives for generations.",
+      "scan": "ear3",
+      "column": 0
+    },
+    "ear16": {
+      "name": "Flowering Ears",
+      "description": "The outer rims spread apart like opening flowers and are unusually thin. There is little benefit even when the underlying bones are prominent. The person may lose an enormous fortune. Old age brings poverty and decline.",
+      "scan": "ear4",
+      "column": 3
+    },
+    "ear15": {
+      "name": "Wind-Catching Ears",
+      "description": "Both ears project forward as though catching the wind. The person loses personal wealth and ancestral property. Youth is comfortable, but decline begins in middle age. Old age is spent in loneliness and poverty.",
+      "scan": "ear4",
+      "column": 2
+    },
+    "ear14": {
+      "name": "Rat Ears",
+      "description": "The ears rise sharply, with pointed and reversed roots. Even when positioned above the eyes, they do not bring prosperity. The person repeatedly engages in petty theft. Their later years bring ruin and possible imprisonment.",
+      "scan": "ear4",
+      "column": 1
+    },
+    "ear13": {
+      "name": "Donkey Ears",
+      "description": "Both inner and outer contours are present, and the ears may be thick. However, their softness, weakness and hanging lobes are considered unfavourable. The person experiences poverty and suffering. Later life brings failure and uncertainty.",
+      "scan": "ear4",
+      "column": 0
+    }
+  }
+}
