@@ -122,3 +122,31 @@ function matchFace(profile) {
 
   return face;
 }
+
+// Get the three strongest characteristics
+
+function getTopCharacteristics(scores) {
+
+  return Object.entries(scores)
+
+    .map(([name, value]) => ({
+
+      name: name,
+
+      value: value,
+
+      strength: Math.abs(value - 0.5) * 2
+
+    }))
+
+    // Exclude neutral characteristics
+    .filter(trait => trait.strength > 0)
+
+    // Strongest characteristics first
+    .sort((a, b) => b.strength - a.strength)
+
+    // Select three
+    .slice(0, 3);
+
+}
+

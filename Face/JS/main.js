@@ -125,26 +125,92 @@ let previousFace = {};
 function randomPortrait() {
 
   const face = {};
+  let top = [];
 
-  for (const [part, list] of Object.entries(facialFeatures)) {
+  // Generate a face with three meaningful characteristics
 
-    // Exclude the previously displayed feature
-    const available = list.filter(
-      feature => feature !== previousFace[part]
-    );
+  for (let attempt = 0; attempt < 40; attempt++) {
 
-    face[part] = available[
-      Math.floor(Math.random() * available.length)
-    ];
+    for (const [part, list] of Object.entries(facialFeatures)) {
+
+      const available = list.filter(
+        feature => feature !== previousFace[part]
+      );
+
+      face[part] = available[
+        Math.floor(Math.random() * available.length)
+      ];
+
+    }
+
+
+    // Calculate characteristics from facial features
+
+    const scores = {};
+
+    for (const key of Object.keys(englishTraits)) {
+
+      const values = Object.values(face)
+        .map(feature => feature[key])
+        .filter(value => value != null);
+
+      if (values.length) {
+
+        scores[key] =
+          values.reduce((a, b) => a + b, 0) / values.length;
+
+      }
+
+    }
+
+    top = getTopCharacteristics(scores);
+
+    if (top.length === 3) break;
+
   }
 
   previousFace = face;
+
+
+  // Draw portrait
 
   const frame = document.createElement("div");
 
   drawPortrait(face, frame);
 
+
+  // Characteristic capsules
+
+  const row = document.createElement("div");
+
+  row.className = "preview-traits";
+
+  frame.append(row);
+
+
+  // Translate characteristics
+
+  frame.updateTraits = () => {
+
+    row.replaceChildren(...top.map(({ name, value }) => {
+
+      const pill = document.createElement("span");
+
+      pill.className = "trait-capsule";
+
+      const pair =
+        lang.traits?.[name] ?? englishTraits[name];
+
+      pill.textContent = pair[value < 0.5 ? 0 : 1];
+
+      return pill;
+
+    }));
+
+  };
+
   return frame;
+
 }
 
 
@@ -173,7 +239,9 @@ async function rotateFace() {
   }
 
   // Change portrait
-  preview.replaceChildren(nextFrame);
+  nextFrame.updateTraits();
+
+preview.replaceChildren(nextFrame);
 
   // Fade in
   preview.animate(

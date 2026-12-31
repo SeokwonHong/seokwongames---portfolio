@@ -13,10 +13,10 @@ const englishNote = note.innerHTML;
 // Update displayed text
 
 function refreshText() {
-
+   byId("preview").firstElementChild?.updateTraits();
   // Project title
 
-  const title = lang.title ?? "Depicting\nCharacteristics";
+  const title = lang.title ?? "Drawing\nPersonality";
 
   document.querySelector(".intro-panel h1").innerText = title;
 
@@ -130,4 +130,71 @@ selector.onchange = async () => {
 
     console.error(error);
   }
+};
+
+// English characteristic labels
+// [Low value, High value]
+
+const englishTraits = {
+
+  generosity: [
+    "Frugal",
+    "Generous"
+  ],
+
+  boldness: [
+    "Cautious",
+    "Brave"
+  ],
+
+  integrity: [
+    "Dishonest",
+    "Honest"
+  ],
+
+  intelligence: [
+    "Less analytical",
+    "Analytical"
+  ],
+
+  loyalty: [
+    "Uncommitted",
+    "Loyal"
+  ],
+
+  ambition: [
+    "Content",
+    "Ambitious"
+  ],
+
+  kindness: [
+    "Indifferent",
+    "Compassionate"
+  ],
+
+  selfControl: [
+    "Impulsive",
+    "Disciplined"
+  ],
+
+  diligence: [
+    "Procrastinating",
+    "Hardworking"
+  ],
+
+  leadership: [
+    "Follower",
+    "Leader"
+  ],
+
+  financialComfort: [
+    "Financially struggling",
+    "Financially comfortable"
+  ],
+
+  socialStatus: [
+    "Low social standing",
+    "Highly respected"
+  ]
+
 };

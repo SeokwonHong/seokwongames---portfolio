@@ -57,7 +57,7 @@ function drawPortrait(face, portrait = document.getElementById("matches")) {
     } else if (face.noses?.imageNumber === 23) {
 
     // Orangutan Nose
-    add(face.noses, 50, 50, 31, 42);
+    add(face.noses, 52.7, 52, 42, 42);
 
     } else {
 

@@ -43,6 +43,22 @@
     "自分が属する集団の中で、周囲から尊敬される立場にいる。"
   ],
 
+  "traits": {
+  "generosity": ["倹約家", "気前が良い"],
+  "boldness": ["慎重", "勇敢"],
+  "integrity": ["不誠実", "誠実"],
+  "intelligence": ["分析が苦手", "分析的"],
+  "loyalty": ["献身性が低い", "義理堅い"],
+  "ambition": ["現状に満足", "野心的"],
+  "kindness": ["無関心", "思いやりがある"],
+  "selfControl": ["衝動的", "自制心が強い"],
+  "diligence": ["先延ばしにしがち", "勤勉"],
+  "leadership": ["従うタイプ", "指導力がある"],
+  "financialComfort": ["経済的に苦しい", "経済的に余裕がある"],
+  "socialStatus": ["社会的地位が低い", "尊敬されている"]
+},
+
+
   "features": {
 
     "eyebrows4": {

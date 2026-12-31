@@ -43,6 +43,22 @@
     "我在自己所属的群体中拥有受人尊重的地位。"
   ],
 
+  "traits": {
+  "generosity": ["节俭", "慷慨"],
+  "boldness": ["谨慎", "勇敢"],
+  "integrity": ["不诚实", "诚实"],
+  "intelligence": ["不善分析", "善于分析"],
+  "loyalty": ["缺乏奉献精神", "忠诚"],
+  "ambition": ["安于现状", "志向远大"],
+  "kindness": ["冷漠", "富有同情心"],
+  "selfControl": ["冲动", "自律"],
+  "diligence": ["习惯拖延", "勤奋"],
+  "leadership": ["追随者", "领导者"],
+  "financialComfort": ["经济困难", "经济宽裕"],
+  "socialStatus": ["社会地位较低", "受人尊敬"]
+},
+
+
   "features": {
 
     "eyebrows4": {

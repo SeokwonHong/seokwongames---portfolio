@@ -43,6 +43,21 @@
     "나는 내가 속한 공동체에서 존중받는 위치에 있다."
   ],
 
+  "traits": {
+  "generosity": ["검소함", "관대함"],
+  "boldness": ["신중함", "용감함"],
+  "integrity": ["정직하지 않음", "정직함"],
+  "intelligence": ["분석적이지 않음", "분석적임"],
+  "loyalty": ["헌신적이지 않음", "의리 있음"],
+  "ambition": ["현실에 만족함", "야망이 큼"],
+  "kindness": ["무관심함", "자비로움"],
+  "selfControl": ["충동적임", "절제력이 강함"],
+  "diligence": ["미루는 성향", "근면함"],
+  "leadership": ["따르는 성향", "지도력이 있음"],
+  "financialComfort": ["경제적으로 어려움", "경제적으로 여유로움"],
+  "socialStatus": ["사회적 지위가 낮음", "존경받는 위치"]
+},
+
   "features": {
 
   "eyebrows4": {

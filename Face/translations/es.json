@@ -43,6 +43,23 @@
     "Ocupo una posición respetada dentro de mi comunidad."
   ],
 
+  "traits": {
+  "generosity": ["Ahorrativo", "Generoso"],
+  "boldness": ["Cauteloso", "Valiente"],
+  "integrity": ["Deshonesto", "Honesto"],
+  "intelligence": ["Poco analítico", "Analítico"],
+  "loyalty": ["Poco comprometido", "Leal"],
+  "ambition": ["Conforme", "Ambicioso"],
+  "kindness": ["Indiferente", "Compasivo"],
+  "selfControl": ["Impulsivo", "Disciplinado"],
+  "diligence": ["Procrastinador", "Trabajador"],
+  "leadership": ["Seguidor", "Líder"],
+  "financialComfort": ["Dificultades económicas", "Estabilidad económica"],
+  "socialStatus": ["Posición social baja", "Muy respetado"]
+},
+
+
+
   "features": {
 
     "eyebrows4": {

@@ -1,6 +1,12 @@
 async function showMeanings(face) {
+
   lastFace = face;
+
+  showCharacteristics();
+
   const list = document.getElementById("featureNames");
+
+  
 
   const items = Object.values(face);
 
@@ -95,4 +101,45 @@ async function showMeanings(face) {
     console.error(error);
 
   }
+}
+
+// Display dominant characteristics
+
+function showCharacteristics() {
+
+  const scores = calculateScores(answers);
+
+  const top = getTopCharacteristics(scores);
+
+  const labels = lang.traits ?? englishTraits;
+
+  const names = top.map(trait => {
+
+    const pair =
+      labels[trait.name] ?? englishTraits[trait.name];
+
+    return trait.value < 0.5
+      ? pair[0]
+      : pair[1];
+
+  });
+
+  const panel =
+    document.getElementById("characteristics");
+
+  panel.replaceChildren();
+
+names.forEach(name => {
+
+  const capsule = document.createElement("span");
+
+  capsule.className = "trait-capsule";
+  capsule.textContent = name;
+
+  panel.append(capsule);
+
+});
+
+  panel.hidden = names.length === 0;
+
 }
